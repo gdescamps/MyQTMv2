@@ -1,0 +1,962 @@
+tv,code,name,isin,isin_cc,ex,sector,mcap_MEUR,turnover_kEUR_j,liquide,bourso_pea,place_hors_pays
+VIE:CAI,CAI.VI,CA Immobilien Anlagen AG,AT0000641352,AT,VI,Real Estate,1908.0,961.0,True,,False
+VIE:WIE,WIE.VI,Wienerberger AG,AT0000831706,AT,VI,Materials,1789.0,7218.0,True,,False
+SIX:AMS,AMS.SW,Ams AG,AT0000A3EPA4,AT,SW,Information Technology,1624.0,11816.0,True,,True
+VIE:MMK,MMK.VI,Mayr-Melnhof Karton AG,AT0000938204,AT,VI,Materials,1448.0,1121.0,True,,False
+VIE:POS,POS.VI,PORR AG,AT0000609607,AT,VI,Industrials,1296.0,1882.0,True,,False
+VIE:KTN,KTN.VI,Kontron AG,AT0000A0E9W5,AT,VI,Technology,1177.0,28.0,False,,False
+VIE:AMAG,AMAG.VI,AMAG Austria Metall AG,AT00000AMAG3,AT,VI,Materials,1136.0,28.0,False,,False
+VIE:BMAG,BMAG.VI,Bajaj Mobility AG,AT0000KTMI02,AT,VI,Consumer Cyclical,1066.0,382.0,True,,False
+VIE:PAL,PAL.VI,Palfinger AG,AT0000758305,AT,VI,Industrials,1049.0,1088.0,True,,False
+VIE:BKS,BKS.VI,BKS Bank AG,AT0000624705,AT,VI,Financials,1006.0,9.0,False,,False
+VIE:FQT,FQT.VI,Frequentis AG,ATFREQUENT09,AT,VI,Information Technology,864.0,421.0,True,,False
+VIE:LNZ,LNZ.VI,Lenzing Aktiengesellschaft,AT0000644505,AT,VI,Materials,822.0,1260.0,True,,False
+VIE:AGR,AGR.VI,AGRANA Beteiligungs-Aktiengesellschaft,AT000AGRANA3,AT,VI,Consumer Staples,747.0,80.0,False,,False
+VIE:ETS,ETS.VI,EuroTeleSites AG,AT000000ETS9,AT,VI,Communication Services,746.0,18.0,False,,False
+VIE:FACC,FACC.VI,Facc AG,AT00000FACC2,AT,VI,Industrials,625.0,493.0,True,,False
+VIE:ROS,ROS.VI,Rosenbauer International AG,AT0000922554,AT,VI,Industrials,620.0,125.0,False,,False
+VIE:ADKO,ADKO.VI,Addiko Bank AG,AT000ADDIKO0,AT,VI,Financials,474.0,7.0,False,,False
+VIE:SBO,SBO.VI,Schoeller-Bleckmann Oilfield Equipment Aktiengesellschaft,AT0000946652,AT,VI,Energy,465.0,557.0,True,,False
+VIE:SEM,SEM.VI,Semperit Aktiengesellschaft Holding,AT0000785555,AT,VI,Industrials,355.0,112.0,False,,False
+VIE:BHD,BHD.VI,Burgenland Holding Aktiengesellschaft,AT0000640552,AT,VI,Utilities,250.0,0.0,False,,False
+VIE:MAN,MAN.VI,Josef Manner & Comp. AG,AT0000728209,AT,VI,Consumer Staples,193.0,0.0,False,,False
+VIE:4X0,4X0.VI,Steyr Motors AG,AT0000A3FW25,AT,VI,Industrials,186.0,32.0,False,,False
+XETR:FAA,FAA.XETRA,Fabasoft AG,AT0000785407,AT,XETRA,Information Technology,174.0,142.0,False,,False
+VIE:FKA,FKA.VI,Frauenthal Holding AG,AT0000762406,AT,VI,Industrials,168.0,0.0,False,,False
+VIE:ZAG,ZAG.VI,Zumtobel Group AG,AT0000837307,AT,VI,Industrials,166.0,62.0,False,,False
+EURONEXT:VGP,VGP.BR,VGP NV,BE0003878957,BE,BR,Real Estate,1991.0,1643.0,True,,False
+EURONEXT:LKFT,LKFT.AS,LAKEFRONT BIOTHERAPEUTICS NV       ,BE0003818359,BE,AS,Healthcare,1989.0,1988.0,True,,False
+EURONEXT:BEKB,BEKB.BR,NV Bekaert SA,BE0974258874,BE,BR,Industrials,1982.0,1339.0,True,,False
+EURONEXT:GIMB,GIMB.BR,GIMV NV,BE0003699130,BE,BR,Financials,1851.0,1218.0,True,,False
+EURONEXT:SOLV,SOLV.BR,Solvac S.A.,BE0003545531,BE,BR,Materials,1838.0,138.0,False,,False
+EURONEXT:FAGR,FAGR.BR,Fagron NV,BE0003874915,BE,BR,Health Care,1776.0,2182.0,True,,False
+EURONEXT:MONT,MONT.BR,Montea C.V.A.,BE0003853703,BE,BR,Real Estate,1647.0,1562.0,True,,False
+EURONEXT:OBEL,OBEL.BR,Orange Belgium SA,BE0003735496,BE,BR,Communication Services,1497.0,20.0,False,,False
+EURONEXT:FLUX,FLUX.BR,Fluxys Belgium,BE0974265945,BE,BR,Energy,1461.0,40.0,False,,False
+EURONEXT:SPA,SPA.BR,Société de Services de Participations de Direction et d'Elaboration,BE0003798155,BE,BR,Consumer Staples,1395.0,6.0,False,,False
+EURONEXT:KIN,KIN.BR,Kinepolis Group NV,BE0974274061,BE,BR,Communication Services,1345.0,2033.0,True,,False
+EURONEXT:XIOR,XIOR.BR,Xior Student Housing NV,BE0974288202,BE,BR,Real Estate,1202.0,1258.0,True,,False
+EURONEXT:SIP,SIP.BR,Sipef NV,BE0003898187,BE,BR,Consumer Staples,1133.0,333.0,True,,False
+EURONEXT:BE0941244536,BE0941244536.BR,Etex NV,BE0941244536,BE,BR,Industrials,1118.0,90.0,False,,False
+EURONEXT:ENRGY,ENRGY.BR,EnergyVision NV,BE0974499312,BE,BR,Utilities,1092.0,222.0,True,,False
+EURONEXT:TESB,TESB.BR,Tessenderlo,BE0003555639,BE,BR,Materials,1018.0,330.0,True,,False
+EURONEXT:RET,RET.BR,Retail Estates - Sicafi,BE0003720340,BE,BR,Real Estate,977.0,546.0,True,,False
+EURONEXT:EXM,EXM.BR,Exmar NV,BE0003808251,BE,BR,Energy,887.0,14.0,False,,False
+EURONEXT:RECT,RECT.BR,Recticel,BE0003656676,BE,BR,Materials,734.0,539.0,True,,False
+EURONEXT:JEN,JEN.BR,Jensen-Group NV,BE0003858751,BE,BR,Industrials,707.0,185.0,False,,False
+EURONEXT:XFAB,XFAB.PA,X Fab Silicon Foundries EV,BE0974310428,BE,PA,Information Technology,675.0,1879.0,True,,False
+EURONEXT:WEHB,WEHB.BR,Wereldhav B-Sicafi,BE0003724383,BE,BR,Real Estate,595.0,83.0,False,,False
+EURONEXT:CPINV,CPINV.BR,Care Property Invest NV,BE0974273055,BE,BR,Real Estate,546.0,453.0,True,,False
+EURONEXT:FLOB,FLOB.BR,Floridienne,BE0003215143,BE,BR,Consumer Staples,538.0,16.0,False,,False
+EURONEXT:TINC,TINC.BR,TINC Comm VA,BE0974282148,BE,BR,Financials,512.0,187.0,False,,False
+EURONEXT:BAR,BAR.BR,Barco NV,BE0974362940,BE,BR,Information Technology,510.0,606.0,True,,False
+EURONEXT:IBAB,IBAB.BR,Ion Beam Applications SA,BE0003766806,BE,BR,Health Care,499.0,229.0,True,,False
+EURONEXT:NEXTA,NEXTA.BR,Nextensa NV,BE0003770840,BE,BR,Real Estate,463.0,30.0,False,,False
+EURONEXT:VASTB,VASTB.BR,Vastned Retail Belgium,BE0003754687,BE,BR,Real Estate,462.0,169.0,False,,False
+EURONEXT:COMB,COMB.BR,Compagnie du Bois Sauvage SA,BE0003592038,BE,BR,Financials,460.0,135.0,False,,False
+EURONEXT:ASCE,ASCE.BR,Ascencio (D),BE0003856730,BE,BR,Real Estate,371.0,182.0,False,,False
+EURONEXT:HOMI,HOMI.BR,Home Invest Belgium - Sifi,BE0974409410,BE,BR,Real Estate,367.0,146.0,False,,False
+EURONEXT:VAN,VAN.BR,Van de Velde NV,BE0003839561,BE,BR,Consumer Discretionary,365.0,63.0,False,,False
+EURONEXT:DECB,DECB.BR,Deceuninck,BE0003789063,BE,BR,Industrials,338.0,197.0,False,,False
+EURONEXT:MOUR,MOUR.BR,Moury Construct SA,BE0003602134,BE,BR,Industrials,270.0,36.0,False,,False
+EURONEXT:CFEB,CFEB.BR,Compagnie d Entreprises CFE SA,BE0003883031,BE,BR,Industrials,268.0,15.0,False,,False
+EURONEXT:CAMB,CAMB.BR,Campine,BE0003825420,BE,BR,Materials,253.0,42.0,False,,False
+EURONEXT:EVS,EVS.BR,EVS Broadcast Equipment SA,BE0003820371,BE,BR,Information Technology,237.0,589.0,True,,False
+EURONEXT:ECONB,ECONB.BR,Econocom Group SA/NV,BE0974313455,BE,BR,Information Technology,218.0,67.0,False,,False
+EURONEXT:IMMO,IMMO.BR,Immobel,BE0003599108,BE,BR,Real Estate,178.0,45.0,False,,False
+EURONEXT:BPOST,BPOST.BR,Bpost NV,BE0974268972,BE,BR,Industrials,173.0,266.0,True,,False
+EURONEXT:ROCK,ROCK.BR,Whitestone Group,BE0974401334,BE,BR,Industrials,171.0,1.0,False,,False
+EURONEXT:COBH,COBH.BR,Brouwerij Handelsmaatschappij NV,BE0003519270,BE,BR,Consumer Staples,165.0,8.0,False,,False
+XETR:ELG,ELG.XETRA,Elmos Semiconductor SE,DE0005677108,DE,XETRA,Information Technology,1987.0,3240.0,True,,False
+XETR:MVV1,MVV1.XETRA,MVV Energie AG,DE000A0H52F5,DE,XETRA,Utilities,1984.0,6.0,False,,False
+XETR:WAF,WAF.XETRA,Siltronic AG,DE000WAF3001,DE,XETRA,Information Technology,1815.0,7079.0,True,,False
+XETR:S92,S92.XETRA,SMA Solar Technology AG,DE000A0DJ6J9,DE,XETRA,Information Technology,1775.0,5378.0,True,,False
+XETR:DMP,DMP.XETRA,Dermapharm Holding SE,DE000A2GS5D8,DE,XETRA,Health Care,1731.0,808.0,True,,False
+XETR:VBK,VBK.XETRA,VERBIO Vereinigte BioEnergie AG,DE000A0JL9W6,DE,XETRA,Materials,1637.0,2584.0,True,,False
+XETR:ACT,ACT.XETRA,AlzChem Group AG,DE000A2YNT30,DE,XETRA,Materials,1618.0,2697.0,True,,False
+XETR:DEZ,DEZ.XETRA,Deutz AG,DE0006305006,DE,XETRA,Industrials,1608.0,8832.0,True,,False
+XETR:HHFA,HHFA.XETRA,Hamburger Hafen Und Logistik A-SP,DE000A0S8488,DE,XETRA,Industrials,1602.0,16.0,False,,False
+XETR:PFV,PFV.XETRA,Pfeiffer Vacuum Technology O.N.,DE0006916604,DE,XETRA,Industrials,1583.0,202.0,True,,False
+XETR:KSB,KSB.XETRA,KSB SE & Co. KGaA,DE0006292006,DE,XETRA,Industrials,1580.0,59.0,False,,False
+XETR:DRW8,DRW8.XETRA,Drägerwerk AG & Co. KGaA,DE0005550602,DE,XETRA,Health Care,1557.0,266.0,True,,False
+XETR:VH2,VH2.XETRA,Friedrich Vorwerk Group SE,DE000A255F11,DE,XETRA,Energy,1505.0,2052.0,True,,False
+XETR:HBH,HBH.XETRA,Hornbach Holding VZO O.N.,DE0006083405,DE,XETRA,Consumer Discretionary,1485.0,1018.0,True,,False
+XETR:KSB3,KSB3.XETRA,KSB SE & Co. KGaA,DE0006292030,DE,XETRA,Industrials,1482.0,987.0,True,,False
+XETR:NBG6,NBG6.XETRA,NÜRNBERGER Beteiligungs-AG,DE0008435967,DE,XETRA,Financials,1422.0,0.0,False,,False
+XETR:AOF,AOF.XETRA,ATOSS Software SE,DE0005104400,DE,XETRA,Information Technology,1408.0,1719.0,True,,False
+XETR:WAC,WAC.XETRA,Wacker Neuson SE,DE000WACK012,DE,XETRA,Industrials,1401.0,1120.0,True,,False
+XETR:MLP,MLP.XETRA,MLP SE,DE0006569908,DE,XETRA,Financials,1282.0,958.0,True,,False
+XETR:YSN,YSN.XETRA,secunet Security Networks Aktiengesellschaft,DE0007276503,DE,XETRA,Information Technology,1256.0,1369.0,True,,False
+XETR:WUW,WUW.XETRA,Wüstenrot & Württembergische AG,DE0008051004,DE,XETRA,Financials,1248.0,391.0,True,,False
+XETR:DEQ,DEQ.XETRA,Deutsche EuroShop AG,DE0007480204,DE,XETRA,Real Estate,1226.0,93.0,False,,False
+XETR:PFSE,PFSE.XETRA,PFISTERER Holding SE,DE000PFSE212,DE,XETRA,Industrials,1205.0,2736.0,True,,False
+XETR:DUE,DUE.XETRA,Dürr Aktiengesellschaft,DE0005565204,DE,XETRA,Industrials,1139.0,2026.0,True,,False
+XETR:LXS,LXS.XETRA,LANXESS Aktiengesellschaft,DE0005470405,DE,XETRA,Materials,1116.0,6667.0,True,,False
+XETR:GXI,GXI.XETRA,Gerresheimer AG,DE000A0LD6E6,DE,XETRA,Health Care,1090.0,3802.0,True,,False
+XETR:ADV,ADV.XETRA,Adtran Networks SE,DE0005103006,DE,XETRA,Information Technology,1083.0,117.0,False,,False
+EURONEXT:MLHK,MLHK.PA,H&K AG,DE000A11Q133,DE,PA,Industrials,1064.0,7.0,False,,False
+XETR:CHG,CHG.XETRA,Chapters Group AG,DE0006618309,DE,XETRA,Industrials,1061.0,765.0,True,,False
+XETR:SFQ,SFQ.XETRA,SAF-Holland SE,DE000SAFH001,DE,XETRA,Consumer Discretionary,1053.0,1715.0,True,,False
+XETR:MBB,MBB.XETRA,MBB INDUSTRIES,DE000A0ETBQ4,DE,XETRA,Industrials,1045.0,455.0,True,,False
+XETR:NCH2,NCH2.XETRA,thyssenkrupp nucera AG & Co. KGaA,DE000NCA0001,DE,XETRA,Industrials,1022.0,353.0,True,,False
+XETR:JST,JST.XETRA,JOST Werke AG,DE000JST4000,DE,XETRA,Consumer Discretionary,985.0,1131.0,True,,False
+XETR:RHK,RHK.XETRA,RHÖN-KLINIKUM Aktiengesellschaft,DE0007042301,DE,XETRA,Health Care,977.0,4.0,False,,False
+XETR:NA9,NA9.XETRA,Nagarro SE,DE000A3H2200,DE,XETRA,Industrials,973.0,885.0,True,,False
+XETR:VOS,VOS.XETRA,Vossloh AG,DE0007667107,DE,XETRA,Industrials,958.0,1520.0,True,,False
+XETR:INH,INH.XETRA,Indus Holding AG,DE0006200108,DE,XETRA,Industrials,955.0,1151.0,True,,False
+XETR:SMHN,SMHN.XETRA,SÜSS MicroTec SE,DE000A1K0235,DE,XETRA,Information Technology,943.0,5616.0,True,,False
+XETR:EUZ,EUZ.XETRA,Eckert & Ziegler Strahlen- und Medizintechnik AG,DE0005659700,DE,XETRA,Health Care,934.0,1208.0,True,,False
+XETR:TIMA,TIMA.XETRA,ZEAL Network SE,DE000ZEAL241,DE,XETRA,Consumer Discretionary,857.0,52.0,False,,False
+XETR:DOU,DOU.XETRA,Douglas AG,DE000BEAU1Y4,DE,XETRA,Consumer Cyclical,850.0,569.0,True,,False
+XETR:2GB,2GB.XETRA,2G Energy AG,DE000A0HL8N9,DE,XETRA,Industrials,808.0,2370.0,True,,False
+XETR:V1NC,V1NC.XETRA,VINCORION SE,DE000VNC0014,DE,XETRA,Industrials,800.0,1132.0,True,,False
+XETR:BSL,BSL.XETRA,Basler AG,DE0005102008,DE,XETRA,Consumer Discretionary,760.0,704.0,True,,False
+XETR:TMV,TMV.XETRA,TeamViewer AG,DE000A2YN900,DE,XETRA,Information Technology,758.0,4001.0,True,,False
+XETR:EIN,EIN.XETRA,Einhell Germany AG,DE000A40ESU3,DE,XETRA,Industrials,748.0,175.0,False,,False
+XETR:GFT,GFT.XETRA,GFT Technologies SE,DE0005800601,DE,XETRA,Industrials,744.0,1730.0,True,,False
+XETR:PSM,PSM.XETRA,Prosiebensat 1 Media AG,DE000PSM7770,DE,XETRA,Communication Services,740.0,478.0,True,,False
+XETR:CWC,CWC.XETRA,CEWE Stiftung & Co. KGaA,DE0005403901,DE,XETRA,Consumer Discretionary,732.0,854.0,True,,False
+XETR:PSAN,PSAN.XETRA,PSI Software AG,DE000A0Z1JH9,DE,XETRA,Information Technology,728.0,9.0,False,,False
+XETR:BYW,BYW.XETRA,BayWa Aktiengesellschaft,DE0005194005,DE,XETRA,Industrials,722.0,0.0,False,,False
+XETR:MUX,MUX.XETRA,Mutares SE & Co. KGaA,DE000A2NB650,DE,XETRA,Financials,708.0,813.0,True,,False
+XETR:SHF,SHF.XETRA,SNP Schneider-Neureither & Partner SE,DE0007203705,DE,XETRA,Industrials,690.0,47.0,False,,False
+XETR:STO3,STO3.XETRA,Sto SE & Co. KGaA,DE0007274136,DE,XETRA,Industrials,680.0,274.0,True,,False
+XETR:PAT,PAT.XETRA,Patrizia AG,DE000PAT1AG3,DE,XETRA,Real Estate,672.0,336.0,True,,False
+XETR:HYQ,HYQ.XETRA,Hypoport SE,DE0005493365,DE,XETRA,Financials,617.0,1583.0,True,,False
+XETR:MUB,MUB.XETRA,Mühlbauer Holding AG,DE0006627201,DE,XETRA,Information Technology,607.0,3.0,False,,False
+XETR:SGL,SGL.XETRA,SGL Carbon SE,DE0007235301,DE,XETRA,Materials,604.0,1158.0,True,,False
+XETR:COK,COK.XETRA,Cancom SE,DE0005419105,DE,XETRA,Industrials,598.0,2046.0,True,,False
+XETR:PCZ,PCZ.XETRA,ProCredit Holding AG & Co KGaA,DE0006223407,DE,XETRA,Financials,589.0,346.0,True,,False
+XETR:TPE,TPE.XETRA,PVA TePla AG,DE0007461006,DE,XETRA,Industrials,560.0,2217.0,True,,False
+XETR:EVT,EVT.XETRA,Evotec SE,DE0005664809,DE,XETRA,Health Care,555.0,2980.0,True,,False
+XETR:MUM,MUM.XETRA,Mensch und Maschine Software SE,DE0006580806,DE,XETRA,Information Technology,554.0,338.0,True,,False
+XETR:SIS,SIS.XETRA,First Sensor AG,DE0007201907,DE,XETRA,Information Technology,527.0,8.0,False,,False
+XETR:ADN1,ADN1.XETRA,Adesso SE,DE000A0Z23Q5,DE,XETRA,Industrials,525.0,641.0,True,,False
+XETR:GLJ,GLJ.XETRA,Grenke AG,DE000A161N30,DE,XETRA,Financials,505.0,787.0,True,,False
+XETR:IVU,IVU.XETRA,IVU Traffic Technologies AG,DE0007448508,DE,XETRA,Information Technology,462.0,277.0,True,,False
+XETR:1INN,1INN.XETRA,innoscripta SE,DE000A40QVM8,DE,XETRA,Technology,450.0,586.0,True,,False
+XETR:HFG,HFG.XETRA,HelloFresh SE,DE000A161408,DE,XETRA,Consumer Discretionary,419.0,2457.0,True,,False
+XETR:WSU,WSU.XETRA,WashTec AG,DE0007507501,DE,XETRA,Industrials,413.0,186.0,False,,False
+XETR:ZIL2,ZIL2.XETRA,Elringklinger AG NA O.N.,DE0007856023,DE,XETRA,Consumer Discretionary,404.0,68.0,False,,False
+XETR:NOEJ,NOEJ.XETRA,Norma Group AG NA O.N.,DE000A1H8BV3,DE,XETRA,Industrials,399.0,1134.0,True,,False
+XETR:PNE3,PNE3.XETRA,PNE AG,DE000A0JBPG2,DE,XETRA,Utilities,391.0,271.0,True,,False
+XETR:IXX,IXX.XETRA,init innovation in traffic systems SE,DE0005759807,DE,XETRA,Industrials,363.0,203.0,True,,False
+XETR:STM,STM.XETRA,Stabilus SE,DE000STAB1L8,DE,XETRA,Industrials,363.0,660.0,True,,False
+XETR:A1OS,A1OS.XETRA,All For One Steeb AG,DE0005110001,DE,XETRA,Industrials,363.0,101.0,False,,False
+XETR:DR0,DR0.XETRA,Deutsche Rohstoff AG,DE000A0XYG76,DE,XETRA,Energy,361.0,816.0,True,,False
+XETR:M12,M12.XETRA,M1 Kliniken AG,DE000A0STSQ8,DE,XETRA,Health Care,356.0,45.0,False,,False
+XETR:BIJ,BIJ.XETRA,Bijou Brigitte modische Accessoires Aktiengesellschaft,DE0005229504,DE,XETRA,Consumer Discretionary,350.0,82.0,False,,False
+XETR:DBAN,DBAN.XETRA,Deutsche Beteiligungs AG,DE000A1TNUT7,DE,XETRA,Financials,349.0,246.0,True,,False
+XETR:PBB,PBB.XETRA,Deutsche Pfandbriefbank AG,DE0008019001,DE,XETRA,Financials,348.0,727.0,True,,False
+XETR:BVB,BVB.XETRA,Borussia Dortmund GmbH & Co KGaA,DE0005493092,DE,XETRA,Communication Services,347.0,244.0,True,,False
+XETR:BWB,BWB.XETRA,Baader Bank Aktiengesellschaft,DE0005088108,DE,XETRA,Information Technology,337.0,15.0,False,,False
+XETR:UZU,UZU.XETRA,Uzin Utz AG,DE0007551509,DE,XETRA,Materials,336.0,16.0,False,,False
+XETR:HABA,HABA.XETRA,Hamborner REIT AG,DE000A3H2333,DE,XETRA,Real Estate,331.0,275.0,True,,False
+XETR:SBS,SBS.XETRA,Stratec SE,DE000STRA555,DE,XETRA,Health Care,325.0,279.0,True,,False
+XETR:HDD,HDD.XETRA,Heidelberger Druckmaschinen Aktiengesellschaft,DE0007314007,DE,XETRA,Industrials,324.0,554.0,True,,False
+XETR:EKT,EKT.XETRA,Energiekontor AG,DE0005313506,DE,XETRA,Utilities,311.0,418.0,True,,False
+XETR:ERAG,ERAG.XETRA,Ernst Russ AG,DE000A161077,DE,XETRA,Industrials,305.0,55.0,False,,False
+XETR:F3C,F3C.XETRA,SFC Energy AG,DE0007568578,DE,XETRA,Industrials,305.0,822.0,True,,False
+XETR:VIB3,VIB3.XETRA,Villeroy & Boch AG,DE0007657231,DE,XETRA,Industrials,292.0,96.0,False,,False
+XETR:ILM1,ILM1.XETRA,Medios AG,DE000A1MMCC8,DE,XETRA,Health Care,278.0,308.0,True,,False
+XETR:XTP,XTP.XETRA,Sino AG,DE0005765507,DE,XETRA,Information Technology,276.0,25.0,False,,False
+XETR:O4B,O4B.XETRA,OVB Holding AG,DE0006286560,DE,XETRA,Information Technology,269.0,1.0,False,,False
+XETR:WEW,WEW.XETRA,Westwing Group AG,DE000A2N4H07,DE,XETRA,Consumer Discretionary,262.0,256.0,True,,False
+XETR:2HRA,2HRA.XETRA,H&R GmbH & Co. KGaA,DE000A2E4T77,DE,XETRA,Materials,258.0,28.0,False,,False
+XETR:MED,MED.XETRA,MEDICLIN Aktiengesellschaft,DE0006595101,DE,XETRA,Health Care,256.0,16.0,False,,False
+XETR:ETG,ETG.XETRA,EnviTec Biogas AG,DE000A0MVLS8,DE,XETRA,Utilities,254.0,23.0,False,,False
+XETR:FYB,FYB.XETRA,Formycon AG,DE000A1EWVY8,DE,XETRA,Health Care,251.0,60.0,False,,False
+XETR:INS,INS.XETRA,Instone Real Estate Group AG,DE000A2NBX80,DE,XETRA,Real Estate,243.0,79.0,False,,False
+XETR:JDC,JDC.XETRA,JDC Group AG,DE000A0B9N37,DE,XETRA,Financials,241.0,162.0,False,,False
+XETR:D77,D77.XETRA,Neon Equity AG,DE000A3DW408,DE,XETRA,Financials,240.0,6.0,False,,False
+XETR:SNG,SNG.XETRA,Singulus Technologies AG,DE000A1681X5,DE,XETRA,Industrials,236.0,290.0,True,,False
+XETR:ST5,ST5.XETRA,STEICO SE,DE000A0LR936,DE,XETRA,Materials,232.0,90.0,False,,False
+XETR:LPK,LPK.XETRA,LPKF Laser & Electronics AG,DE0006450000,DE,XETRA,Industrials,220.0,2064.0,True,,False
+XETR:BYW6,BYW6.XETRA,BayWa AktienGesellschaft Vink.N,DE0005194062,DE,XETRA,Industrials,211.0,23.0,False,,False
+XETR:Z29,Z29.XETRA,029 GROUP SE INH O.N.,DE000A2LQ2D0,DE,XETRA,Financials,205.0,0.0,False,,False
+XETR:NF4,NF4.XETRA,Netfonds AG,DE000A1MME74,DE,XETRA,Financials,188.0,0.0,False,,False
+XETR:MPCG,MPCG.XETRA,MPC Oceanic Group AG,DE000A1TNWJ4,DE,XETRA,Financials,180.0,44.0,False,,False
+XETR:LIK,LIK.XETRA,Limes Schlosskliniken AG,DE000A0JDBC7,DE,XETRA,Health Care,176.0,27.0,False,,False
+XETR:VVV3,VVV3.XETRA,ÖKOWORLD AG,DE0005408686,DE,XETRA,Financials,173.0,20.0,False,,False
+XETR:TTR1,TTR1.XETRA,technotrans SE,DE000A0XYGA7,DE,XETRA,Industrials,171.0,153.0,False,,False
+XETR:BKHT,BKHT.XETRA,Brockhaus Capital Mgmt AG,DE000A2GSU42,DE,XETRA,Financials,167.0,182.0,False,,False
+XETR:AAG,AAG.XETRA,Aumann AG,DE000A2DAM03,DE,XETRA,Industrials,165.0,394.0,True,,False
+XETR:4DS,4DS.XETRA,Daldrup & Söhne Aktiengesellschaft,DE0007830572,DE,XETRA,Energy,159.0,44.0,False,,False
+XETR:M7U,M7U.XETRA,Nynomic AG,DE000A0MSN11,DE,XETRA,Information Technology,158.0,402.0,True,,False
+XETR:UBK,UBK.XETRA,UmweltBank AG,DE0005570808,DE,XETRA,Financials,153.0,14.0,False,,False
+XETR:AEIN,AEIN.XETRA,Allgeier SE,DE000A2GS633,DE,XETRA,Industrials,152.0,65.0,False,,False
+OSL:CADLR,CADLR.OL,Cadeler As,DK0061412772,DK,OL,Industrials,1904.0,1971.0,True,,False
+OMXCOP:PAAL_B,PAAL-B.CO,Per Aarsleff Holding A/S,DK0060700516,DK,CO,Industrials,1760.0,2299.0,True,,False
+OMXCOP:BIOMAR,BIOMAR.CO,BioMar Group A/S,DK0064867972,DK,CO,Consumer Defensive,1660.0,1172.0,True,,False
+OMXCOP:CHEMM,CHEMM.CO,ChemoMetec A/S,DK0060055861,DK,CO,Health Care,1575.0,4187.0,True,,False
+OMXCOP:JDAN,JDAN.CO,Jeudan,DK0061282464,DK,CO,Real Estate,1499.0,38.0,False,,False
+OMXCOP:DNORD,DNORD.CO,Dampskibsselskabet Norden AS,DK0060083210,DK,CO,Industrials,1317.0,2751.0,True,,False
+OMXCOP:SJF,SJF.CO,SJF Bank A/S,DK0060670776,DK,CO,Financial Services,1157.0,1245.0,True,,False
+OMXCOP:DFDS,DFDS.CO,DFDS A/S,DK0060655629,DK,CO,Industrials,1137.0,1011.0,True,,False
+OMXCOP:STG,STG.CO,Scandinavian Tobacco Group A/S,DK0060696300,DK,CO,Consumer Staples,938.0,838.0,True,,False
+OMXCOP:NTG,NTG.CO,NTG Nordic Transport Group A/S,DK0061141215,DK,CO,Industrials,883.0,1267.0,True,,False
+OMXCOP:SPG,SPG.CO,SP Group A/S,DK0061027356,DK,CO,Materials,732.0,712.0,True,,False
+OMXCOP:LASP,LASP.CO,Laan & Spar Bank AS,DK0010201532,DK,CO,Financials,669.0,21.0,False,,False
+OMXCOP:GUBRA,GUBRA.CO,Gubra A/S,DK0062266474,DK,CO,Health Care,668.0,1610.0,True,,False
+OMXCOP:IG,IG.CO,InstallatørGruppen A/S,DK0064982565,DK,CO,Industrials,529.0,277.0,True,,False
+OMXCOP:SKJE,SKJE.CO,Skjern Bank A/S,DK0010295922,DK,CO,Financials,520.0,691.0,True,,False
+OMXCOP:TIV,TIV.CO,Tivoli A/S,DK0060726743,DK,CO,Consumer Discretionary,473.0,57.0,False,,False
+OMXCOP:DAB,DAB.CO,Danske Andelskassers Bank A/S,DK0060299063,DK,CO,Financials,457.0,25.0,False,,False
+OMXCOP:DJUR,DJUR.CO,Djurslands Bank,DK0060136273,DK,CO,Financials,428.0,245.0,True,,False
+OMXCOP:MATAS,MATAS.CO,Matas A/S,DK0060497295,DK,CO,Consumer Discretionary,404.0,906.0,True,,False
+OMXCOP:MTHH,MTHH.CO,MT Hoejgaard Holding A/S,DK0010255975,DK,CO,Industrials,344.0,210.0,True,,False
+OMXCOP:PARKEN,PARKEN.CO,PARKEN Sport & Entertainment,DK0010237643,DK,CO,Consumer Discretionary,340.0,65.0,False,,False
+OMXCOP:BETCO_DKK,BETCO-DKK.CO,Better Collective A/S,DK0060952240,DK,CO,Technology,329.0,280.0,True,,False
+OMXCOP:GRLA,GRLA.CO,Groenlandsbanken AS,DK0010230630,DK,CO,Financials,329.0,273.0,True,,False
+OMXCOP:AOJ_B,AOJ-B.CO,Broedrene A&O Johansen A/S Series B,DK0061686714,DK,CO,Industrials,308.0,385.0,True,,False
+OMXCOP:CBRAIN,CBRAIN.CO,cBrain A/S,DK0060030286,DK,CO,Information Technology,273.0,589.0,True,,False
+OMXCOP:KRE,KRE.CO,Kreditbanken A/S,DK0010253764,DK,CO,Financials,228.0,44.0,False,,False
+OMXCOP:FYNBK,FYNBK.CO,Fynske Bank A/S,DK0060520377,DK,CO,Financials,224.0,27.0,False,,False
+OMXCOP:SOLAR_B,SOLAR-B.CO,Solar A/S,DK0010274844,DK,CO,Information Technology,217.0,248.0,True,,False
+OMXCOP:HH,HH.CO,H+H International A/S,DK0015202451,DK,CO,Materials,212.0,173.0,False,,False
+OMXCOP:BO,BO.CO,Bang & Olufsen,DK0010218429,DK,CO,Consumer Discretionary,210.0,183.0,False,,False
+OMXCOP:GYLD_A,GYLD-A.CO,Gyldendal A/S,DK0010247527,DK,CO,Communication Services,160.0,0.0,False,,False
+OMXCOP:COLUM,COLUM.CO,Columbus A/S,DK0010268366,DK,CO,Information Technology,153.0,34.0,False,,False
+OMXCOP:FLUG_B,FLUG-B.CO,Flügger group A/S,DK0010218189,DK,CO,Materials,152.0,14.0,False,,False
+BME:GRE,GRE.MC,Grenergy Renovables S.A,ES0105079000,ES,MC,Industrials,1906.0,4616.0,True,,False
+BME:HOME,HOME.MC,Neinor Homes SLU,ES0105251005,ES,MC,Consumer Discretionary,1870.0,3986.0,True,,False
+BME:MVC,MVC.MC,Metrovacesa SA,ES0105122024,ES,MC,Real Estate,1771.0,873.0,True,,False
+BME:PSG,PSG.MC,Prosegur,ES0175438003,ES,MC,Industrials,1653.0,450.0,True,,False
+BME:GEST,GEST.MC,Gestamp Automocion SA,ES0105223004,ES,MC,Consumer Discretionary,1619.0,566.0,True,,False
+BME:ART,ART.MC,Arteche Lantegi Elkartea SA,ES0105521001,ES,MC,Information Technology,1608.0,681.0,True,,False
+BME:FAE,FAE.MC,Faes Farma SA,ES0134950F36,ES,MC,Health Care,1576.0,622.0,True,,False
+BME:RLIA,RLIA.MC,Realia,ES0173908015,ES,MC,Real Estate,1473.0,7.0,False,,False
+BME:A3M,A3M.MC,Atresmedia Corporación de Medios de Comunicación S.A.,ES0109427734,ES,MC,Communication Services,1398.0,1860.0,True,,False
+BME:YCPS,YCPS.MC,Castellana Properties Socimi,ES0105360004,ES,MC,Real Estate,1396.0,0.0,False,,False
+BME:LDA,LDA.MC,Linea Directa Aseguradora SA Compania de Seguros y Reaseguros,ES0105546008,ES,MC,Financials,1383.0,555.0,True,,False
+BME:YEPSA,YEPSA.MC,Emperador Properties SOCIMI S.A.,ES0105685004,ES,MC,Real Estate,1287.0,0.0,False,,False
+BME:YGMP,YGMP.MC,GMP Property SOCIMI SA,ES0105134011,ES,MC,Real Estate,1205.0,0.0,False,,False
+BME:PHM,PHM.MC,Pharma Mar S.A.,ES0169501022,ES,MC,Health Care,1160.0,1974.0,True,,False
+BME:AEDAS,AEDAS.MC,Aedas Homes SL,ES0105287009,ES,MC,Real Estate,1038.0,43.0,False,,False
+BME:CASH,CASH.MC,Prosegur Cash S.A,ES0105229001,ES,MC,Industrials,1024.0,153.0,False,,False
+BME:YVIV,YVIV.MC,Vivenio Residencial SOCIMI S.A.,ES0105384004,ES,MC,Real Estate,968.0,0.0,False,,False
+BME:COXG,COXG.MC,Cox ABG Group SA,ES0105848008,ES,MC,Utilities,933.0,53.0,False,,False
+BME:R4,R4.MC,Renta 4 Banco S.A,ES0173358039,ES,MC,Financials,875.0,23.0,False,,False
+BME:CBAV,CBAV.MC,Clinica Baviera,ES0119037010,ES,MC,Health Care,863.0,73.0,False,,False
+EURONEXT:MLMTP,MLMTP.PA,Montepino Logistica SOCIMI S.A.,ES0105549002,ES,PA,Real Estate,860.0,2.0,False,,False
+BME:TSK,TSK.MC,"TSK Electrónica y Electricidad, S.A.",ES0105394003,ES,MC,Industrials,768.0,835.0,True,,False
+BME:YZBL,YZBL.MC,Zambal Spain Socimi SA,ES0105080008,ES,MC,Real Estate,591.0,0.0,False,,False
+BME:ENC,ENC.MC,ENCE Energía y Celulosa S.A,ES0130625512,ES,MC,Materials,537.0,545.0,True,,False
+BME:OHLA,OHLA.MC,Obrascon Huarte Lain SA,ES0142090317,ES,MC,Industrials,512.0,2093.0,True,,False
+BME:YATO,YATO.MC,Atom Hoteles Socimi,ES0105318002,ES,MC,Real Estate,507.0,4.0,False,,False
+BME:ADX,ADX.MC,Audax Renovables S.A.,ES0136463017,ES,MC,Utilities,496.0,207.0,True,,False
+BME:GSJ,GSJ.MC,Grupo Empresarial San Jose SA,ES0180918015,ES,MC,Industrials,471.0,290.0,True,,False
+BME:EAT,EAT.MC,AmRest Holdings SE,ES0105375002,ES,MC,Consumer Discretionary,470.0,14.0,False,,False
+BME:AMP,AMP.MC,Amper S.A.,ES0109260291,ES,MC,Information Technology,467.0,832.0,True,,False
+BME:EBROM,EBROM.MC,"EV MOTORS, S.A.",ES0105725008,ES,MC,Consumer Cyclical,465.0,21.0,False,,False
+BME:MCM,MCM.MC,Miquel y Costas & Miquel S.A.,ES0164180012,ES,MC,Materials,447.0,97.0,False,,False
+BME:YTST,YTST.MC,Testa Residencial SOCIMI S.A.,ES0105210019,ES,MC,Real Estate,429.0,0.0,False,,False
+BME:NXT,NXT.MC,Nueva Expresión Textil S.A.,ES0126962069,ES,MC,Consumer Discretionary,425.0,476.0,True,,False
+BME:DOM,DOM.MC,Global Dominion Access S.A,ES0105130001,ES,MC,Information Technology,409.0,486.0,True,,False
+BME:ALC,ALC.MC,Altia Consultores S.A.,ES0113312005,ES,MC,Information Technology,391.0,2.0,False,,False
+BME:YFID,YFID.MC,Fidere Patrimonio SOCIMI SA,ES0105071007,ES,MC,Real Estate,377.0,0.0,False,,False
+BME:TUB,TUB.MC,Tubacex S.A,ES0132945017,ES,MC,Materials,362.0,697.0,True,,False
+BME:CLR,CLR.MC,CLERHP Estructuras S.A,ES0105121000,ES,MC,Industrials,356.0,133.0,False,,False
+BME:ALNT,ALNT.MC,Alantra Partners S.A.,ES0126501131,ES,MC,Financials,334.0,108.0,False,,False
+BME:ARM,ARM.MC,Arima Real Estate SOCIMI SA,ES0105376000,ES,MC,Real Estate,318.0,11.0,False,,False
+BME:YVIT,YVIT.MC,Vitruvio Real Estate Socimi,ES0105139002,ES,MC,Real Estate,306.0,34.0,False,,False
+BME:ISUR,ISUR.MC,Inmobiliaria del Sur SA,ES0154653911,ES,MC,Real Estate,306.0,16.0,False,,False
+BME:TLGO,TLGO.MC,Talgo SA,ES0105065009,ES,MC,Industrials,298.0,221.0,True,,False
+BME:PRS,PRS.MC,Promotora de Informaciones SA,ES0171743901,ES,MC,Communication Services,296.0,18.0,False,,False
+BME:YSIL,YSIL.MC,Silicius Real Estate SOCIMI S.A.,ES0105569000,ES,MC,Real Estate,270.0,0.0,False,,False
+BME:AZK,AZK.MC,Azkoyen,ES0112458312,ES,MC,Industrials,251.0,135.0,False,,False
+BME:IZER,IZER.MC,Izertis Sa,ES0105449005,ES,MC,Information Technology,250.0,48.0,False,,False
+BME:NAT,NAT.MC,"Natac Natural Ingredients, S.A.",ES0171613005,ES,MC,Basic Materials,248.0,7.0,False,,False
+BME:SEC,SEC.MC,Secuoya Grupo de Comunicación S.A,ES0131703003,ES,MC,Communication Services,244.0,0.0,False,,False
+BME:RJF,RJF.MC,Laboratorio Reig Jofre S.A,ES0165359029,ES,MC,Health Care,213.0,12.0,False,,False
+BME:SOL,SOL.MC,Soltec Power Holdings S.A,ES0105513008,ES,MC,Information Technology,212.0,283.0,True,,False
+BME:PRM,PRM.MC,Prim S.A.,ES0170884417,ES,MC,Health Care,211.0,27.0,False,,False
+BME:YAI1,YAI1.MC,All Iron Re I Socimi Sa,ES0105495008,ES,MC,Real Estate,208.0,5.0,False,,False
+BME:ATRY,ATRY.MC,Atrys Health SL,ES0105148003,ES,MC,Health Care,205.0,63.0,False,,False
+BME:CEV,CEV.MC,Compania Espanola de Viviendas en Alquiler SA,ES0132955008,ES,MC,Real Estate,197.0,2.0,False,,False
+BME:YTRI,YTRI.MC,Trivium Real Estate Socimi SA,ES0105421004,ES,MC,Real Estate,193.0,0.0,False,,False
+BME:ORY,ORY.MC,Oryzon Genomics SA,ES0167733015,ES,MC,Health Care,192.0,308.0,True,,False
+BME:SQRL,SQRL.MC,Squirrel Media SA,ES0183304080,ES,MC,Information Technology,188.0,16.0,False,,False
+BME:ENER,ENER.MC,Grupo Ecoener S.A.,ES0105548004,ES,MC,Utilities,188.0,17.0,False,,False
+BME:YORE,YORE.MC,Olimpo Real Estate SA,ES0105224002,ES,MC,Real Estate,187.0,0.0,False,,False
+BME:IBG,IBG.MC,Iberpapel Gestion SA,ES0147561015,ES,MC,Materials,181.0,46.0,False,,False
+EURONEXT:ALUAV,ALUAV.PA,"Embention Sistemas Inteligentes, S.A.",ES0105639001,ES,PA,Technology,178.0,1.0,False,,False
+BME:ATSI,ATSI.MC,Aplicaciones y Tratamiento de Sistemas S.A.,ES0105691002,ES,MC,Information Technology,174.0,2.0,False,,False
+BME:YDOA,YDOA.MC,Inversiones Doalca SOCIMI SA,ES0105120002,ES,MC,Real Estate,164.0,0.0,False,,False
+BME:YEUR,YEUR.MC,Euro Cervantes SOCIMI SA,ES0105175006,ES,MC,Real Estate,159.0,0.0,False,,False
+BME:YLFG,YLFG.MC,La Finca Global Assets SOCIMI S.A.,ES0105432001,ES,MC,Real Estate,159.0,0.0,False,,False
+OMXHEX:TYRES,TYRES.HE,Nokian Renkaat Oyj,FI0009005318,FI,HE,Consumer Discretionary,1992.0,4016.0,True,,False
+OMXHEX:LUMO,LUMO.HE,LUMO KODIT OYJ,FI4000312251,FI,HE,Real Estate,1885.0,2619.0,True,,False
+OMXHEX:OUT1V,OUT1V.HE,Outokumpu Oyj,FI0009002422,FI,HE,Materials,1764.0,5066.0,True,,False
+OMXHEX:PUUILO,PUUILO.HE,Puuilo Oyj,FI4000507124,FI,HE,Consumer Discretionary,1564.0,1255.0,True,,False
+OMXHEX:SANOMA,SANOMA.HE,Sanoma Oyj,FI0009007694,FI,HE,Communication Services,1425.0,631.0,True,,False
+OMXHEX:METSA,METSA.HE,Metsa Board Oyj A,FI0009000640,FI,HE,Materials,1332.0,8.0,False,,False
+OMXHEX:ALMA,ALMA.HE,Alma Media Oyj,FI0009013114,FI,HE,Communication Services,1192.0,82.0,False,,False
+OMXHEX:FIA1S,FIA1S.HE,Finnair Oyj,FI4000567029,FI,HE,Industrials,1167.0,763.0,True,,False
+OMXHEX:BITTI,BITTI.HE,Bittium Oyj,FI0009007264,FI,HE,Information Technology,1166.0,2155.0,True,,False
+OMXHEX:FSKRS,FSKRS.HE,Fiskars Oyj Abp,FI0009000400,FI,HE,Consumer Discretionary,1064.0,221.0,True,,False
+OMXHEX:METSB,METSB.HE,Metsa Board Oyj B,FI0009000665,FI,HE,Materials,1060.0,594.0,True,,False
+OMXHEX:AKTIA,AKTIA.HE,Aktia Bank Abp,FI4000058870,FI,HE,Financials,884.0,363.0,True,,False
+OMXHEX:GRK,GRK.HE,GRK Infra,FI4000517966,FI,HE,Industrials,881.0,1439.0,True,,False
+OMXHEX:YIT,YIT.HE,YIT Oyj,FI0009800643,FI,HE,Industrials,854.0,1133.0,True,,False
+OMXHEX:QTCOM,QTCOM.HE,Qt Group Oyj,FI4000198031,FI,HE,Information Technology,803.0,1616.0,True,,False
+OMXHEX:SCANFL,SCANFL.HE,Scanfil Oyj,FI4000029905,FI,HE,Information Technology,802.0,73.0,False,,False
+OMXHEX:TTALO,TTALO.HE,Terveystalo Oy,FI4000252127,FI,HE,Health Care,780.0,1514.0,True,,False
+OMXHEX:HARVIA,HARVIA.HE,Harvia Oyj,FI4000306873,FI,HE,Consumer Discretionary,772.0,890.0,True,,False
+OMXHEX:ALBAV,ALBAV.HE,Alandsbanken Abp A,FI0009000103,FI,HE,Financials,667.0,13.0,False,,False
+OMXHEX:ALBBV,ALBBV.HE,Alandsbanken Abp B,FI0009001127,FI,HE,Financials,651.0,171.0,False,,False
+OMXHEX:FRAMERY,FRAMERY.HE,Framery Group,FI4000595756,FI,HE,Consumer Cyclical,605.0,233.0,True,,False
+OMXHEX:OLVAS,OLVAS.HE,Olvi Oyj A,FI0009900401,FI,HE,Consumer Staples,585.0,247.0,True,,False
+OMXHEX:OMASP,OMASP.HE,Oma Saastopankki Oyj,FI4000306733,FI,HE,Financials,573.0,70.0,False,,False
+OMXHEX:EVLI,EVLI.HE,Evli Pankki Oyj,FI4000513437,FI,HE,Financials,569.0,97.0,False,,False
+OMXHEX:CTY1S,CTY1S.HE,Citycon Oyj,FI4000369947,FI,HE,Real Estate,554.0,69.0,False,,False
+OMXHEX:PON1V,PON1V.HE,Ponsse Oyj 1,FI0009005078,FI,HE,Industrials,551.0,93.0,False,,False
+OMXHEX:POSTI,POSTI.HE,Posti Group Oyj,FI4000592159,FI,HE,Industrials,499.0,423.0,True,,False
+OMXHEX:MUSTI,MUSTI.HE,Musti Group Oyj,FI4000410758,FI,HE,Consumer Discretionary,482.0,6.0,False,,False
+OMXHEX:TALLINK,TALLINK.HE,AS Tallink Grupp,FI4000349378,FI,HE,Industrials,476.0,23.0,False,,False
+OMXHEX:ATRAV,ATRAV.HE,Atria Oyj A,FI0009006548,FI,HE,Consumer Staples,447.0,60.0,False,,False
+OMXHEX:LINDEX,LINDEX.HE,Lindex Group,FI0009000251,FI,HE,Consumer Cyclical,406.0,180.0,False,,False
+OMXHEX:ENENTO,ENENTO.HE,Enento Group Plc,FI4000123195,FI,HE,Industrials,386.0,242.0,True,,False
+OMXHEX:MEKKO,MEKKO.HE,Marimekko Oyj,FI0009007660,FI,HE,Consumer Discretionary,384.0,378.0,True,,False
+OMXHEX:REG1V,REG1V.HE,Revenio Group Corporation,FI0009010912,FI,HE,Health Care,379.0,906.0,True,,False
+OMXHEX:TOKMAN,TOKMAN.HE,Tokmanni Group Oyj,FI4000197934,FI,HE,Consumer Discretionary,373.0,710.0,True,,False
+OMXHEX:RAIKV,RAIKV.HE,Raisio Oyj,FI0009800395,FI,HE,Consumer Staples,356.0,12.0,False,,False
+OMXHEX:RAIVV,RAIVV.HE,Raisio Oyj Vaihto-osake,FI0009002943,FI,HE,Consumer Staples,355.0,307.0,True,,False
+OMXHEX:VIK1V,VIK1V.HE,Viking Line Abp,FI0009005250,FI,HE,Consumer Discretionary,332.0,14.0,False,,False
+OMXHEX:EQV1V,EQV1V.HE,eQ Oyj,FI0009009617,FI,HE,Financials,330.0,117.0,False,,False
+OMXHEX:KEMPOWR,KEMPOWR.HE,Kempower Oyj,FI4000513593,FI,HE,Industrials,313.0,545.0,True,,False
+OMXHEX:ANORA,ANORA.HE,Anora Group Oyj,FI4000292438,FI,HE,Consumer Staples,311.0,139.0,False,,False
+OMXHEX:PAMPALO,PAMPALO.HE,Endomines Finland Oyj,FI4000508023,FI,HE,Materials,300.0,369.0,True,,False
+OMXHEX:WISA,WISA.HE,Wisa Group Oyj,FI4000603345,FI,HE,Basic Materials,282.0,10630.0,True,,False
+OMXHEX:CAPMAN,CAPMAN.HE,CapMan Oyj B,FI0009009377,FI,HE,Financials,281.0,222.0,True,,False
+OMXHEX:ICP1V,ICP1V.HE,Incap Oyj,FI0009006407,FI,HE,Information Technology,275.0,234.0,True,,False
+OMXHEX:KREATE,KREATE.HE,Kreate Group Oyj,FI4000476866,FI,HE,Industrials,254.0,348.0,True,,False
+OMXHEX:LASTIK,LASTIK.HE,Lassila & Tikanoja,FI4000592472,FI,HE,Industrials,251.0,253.0,True,,False
+OMXHEX:UNITED,UNITED.HE,United Bankers Oyj,FI4000081427,FI,HE,Financials,248.0,26.0,False,,False
+OMXHEX:FSECURE,FSECURE.HE,F-SECURE OYJ,FI4000519236,FI,HE,Information Technology,245.0,284.0,True,,False
+OMXHEX:RELAIS,RELAIS.HE,Relais Group Oyj,FI4000391487,FI,HE,Consumer Discretionary,218.0,61.0,False,,False
+OMXHEX:ASPO,ASPO.HE,Aspo Oyj,FI0009008072,FI,HE,Industrials,212.0,68.0,False,,False
+OMXHEX:REMEDY,REMEDY.HE,Remedy Entertainment Oyj,FI4000251897,FI,HE,Communication Services,207.0,275.0,True,,False
+OMXHEX:TAALA,TAALA.HE,Taaleri Oyj,FI4000062195,FI,HE,Financials,201.0,122.0,False,,False
+OMXHEX:GOFORE,GOFORE.HE,Gofore Oyj,FI4000283130,FI,HE,Information Technology,195.0,196.0,False,,False
+OMXHEX:PIHLIS,PIHLIS.HE,Pihlajalinna Oy,FI4000092556,FI,HE,Health Care,191.0,217.0,True,,False
+OMXHEX:ETTE,ETTE.HE,Etteplan Oyj,FI0009008650,FI,HE,Industrials,186.0,9.0,False,,False
+OMXHEX:KOSKI,KOSKI.HE,Koskisen,FI4000533005,FI,HE,Materials,174.0,9.0,False,,False
+OMXHEX:REAKTOR,REAKTOR.HE,Reaktor Group Oyj,FI4000603105,FI,HE,Technology,172.0,39.0,False,,False
+OMXHEX:HKFOODS,HKFOODS.HE,HKFoods Oyj A,FI0009006308,FI,HE,Consumer Defensive,164.0,47.0,False,,False
+OMXHEX:VERK,VERK.HE,Verkkokauppa.com Oyj,FI4000049812,FI,HE,Consumer Discretionary,154.0,155.0,False,,False
+OMXHEX:NOHO,NOHO.HE,NoHo Partners Oyj,FI4000064332,FI,HE,Consumer Discretionary,152.0,45.0,False,,False
+EURONEXT:ALTA,ALTA.PA,Altarea SCA,FR0000033219,FR,PA,Real Estate,1830.0,789.0,True,,False
+EURONEXT:ALHG,ALHG.PA,Louis HachEtte Group SA,FR001400TL40,FR,PA,Industrials,1760.0,1215.0,True,,False
+EURONEXT:RBT,RBT.PA,Robertet SA,FR0000039091,FR,PA,Materials,1752.0,554.0,True,oui,False
+EURONEXT:ARG,ARG.PA,Argan SA,FR0010481960,FR,PA,Real Estate,1748.0,855.0,True,,False
+EURONEXT:PLNW,PLNW.PA,Planisware SAS,FR001400PFU4,FR,PA,Technology,1744.0,1448.0,True,,False
+EURONEXT:EMEIS,EMEIS.PA,EMEIS SA,FR001400NLM4,FR,PA,Healthcare,1708.0,1836.0,True,,False
+EURONEXT:CRBP2,CRBP2.PA,Caisse Regionale de Credit Agricole Mutuel Brie Picardie,FR0010483768,FR,PA,Financials,1675.0,242.0,True,,False
+EURONEXT:FRVIA,FRVIA.PA,Forvia SE,FR0000121147,FR,PA,Consumer Discretionary,1669.0,7405.0,True,,False
+EURONEXT:VIV,VIV.PA,Vivendi SA,FR0000127771,FR,PA,Communication Services,1654.0,2709.0,True,,False
+EURONEXT:STF,STF.PA,Stef SA,FR0000064271,FR,PA,Industrials,1631.0,174.0,False,,False
+EURONEXT:IPS,IPS.PA,Ipsos SA,FR0000073298,FR,PA,Industrials,1483.0,2320.0,True,,False
+EURONEXT:NANO,NANO.PA,Nanobiotix S.A,FR0011341205,FR,PA,Health Care,1440.0,4100.0,True,,False
+EURONEXT:MAU,MAU.PA,Etablissements Maurel et Prom SA,FR0000051070,FR,PA,Energy,1436.0,1378.0,True,oui,False
+EURONEXT:MMT,MMT.PA,Métropole Télévision S.A.,FR0000053225,FR,PA,Communication Services,1432.0,1101.0,True,oui,False
+EURONEXT:ANTIN,ANTIN.PA,Antin IP SA,FR0014005AL0,FR,PA,Financials,1363.0,231.0,True,,False
+EURONEXT:TFI,TFI.PA,Television Francaise 1 SA,FR0000054900,FR,PA,Communication Services,1355.0,1340.0,True,oui,False
+EURONEXT:PEUG,PEUG.PA,Peugeot Invest SA,FR0000064784,FR,PA,Financials,1348.0,368.0,True,oui,False
+EURONEXT:OPM,OPM.PA,OPmobility SE,FR0000124570,FR,PA,Consumer Discretionary,1344.0,1149.0,True,oui,False
+EURONEXT:CRLA,CRLA.PA,Caisse Regionale de Credit Agricole Mutuel du Languedoc,FR0010461053,FR,PA,Financials,1312.0,23.0,False,,False
+EURONEXT:DBG,DBG.PA,Derichebourg,FR0000053381,FR,PA,Industrials,1302.0,945.0,True,,False
+EURONEXT:VIL,VIL.PA,VIEL & Cie société anonyme,FR0000050049,FR,PA,Financials,1245.0,170.0,False,,False
+EURONEXT:CLARI,CLARI.PA,Clariane SE,FR0010386334,FR,PA,Health Care,1240.0,1192.0,True,oui,False
+EURONEXT:ELEC,ELEC.PA,Électricite de Strasbourg Société Anonyme,FR0000031023,FR,PA,Utilities,1212.0,221.0,True,oui,False
+EURONEXT:ICAD,ICAD.PA,Icade SA,FR0000035081,FR,PA,Real Estate,1151.0,1667.0,True,non,False
+EURONEXT:FREY,FREY.PA,Frey SA,FR0010588079,FR,PA,Real Estate,1066.0,1.0,False,,False
+EURONEXT:MEDCL,MEDCL.PA,Medincell SA,FR0004065605,FR,PA,Health Care,1046.0,1826.0,True,oui,False
+EURONEXT:VETO,VETO.PA,Vetoquinol,FR0004186856,FR,PA,Health Care,1029.0,407.0,True,,False
+EURONEXT:FNAC,FNAC.PA,Fnac Darty SA,FR0011476928,FR,PA,Consumer Discretionary,1025.0,188.0,False,,False
+EURONEXT:CDA,CDA.PA,Compagnie des Alpes S.A.,FR0000053324,FR,PA,Consumer Discretionary,997.0,663.0,True,,False
+EURONEXT:ERA,ERA.PA,Eramet SA,FR0000131757,FR,PA,Materials,989.0,1091.0,True,oui,False
+EURONEXT:AREIT,AREIT.PA,Altareit,FR0000039216,FR,PA,Real Estate,979.0,1.0,False,,False
+EURONEXT:NRO,NRO.PA,Neurones,FR0004050250,FR,PA,Information Technology,979.0,162.0,False,oui,False
+EURONEXT:NAE,NAE.PA,North Atlantic Energies,FR0000120669,FR,PA,Energy,963.0,640.0,True,,False
+EURONEXT:GDS,GDS.PA,Ramsay Generale De Sante,FR0000044471,FR,PA,Health Care,945.0,6.0,False,oui,False
+EURONEXT:MERY,MERY.PA,Mercialys SA,FR0010241638,FR,PA,Real Estate,927.0,1971.0,True,non,False
+EURONEXT:GLO,GLO.PA,GL Events SA,FR0000066672,FR,PA,Industrials,906.0,351.0,True,,False
+EURONEXT:MRN,MRN.PA,Mersen SA,FR0000039620,FR,PA,Industrials,901.0,1334.0,True,,False
+EURONEXT:WAVE,WAVE.PA,Wavestone S.A.,FR0013357621,FR,PA,Information Technology,869.0,667.0,True,,False
+EURONEXT:VAC,VAC.PA,Pierre et Vacances SA,FR0000073041,FR,PA,Consumer Discretionary,868.0,193.0,False,oui,False
+EURONEXT:MLPLC,MLPLC.PA,Placoplatre SA,FR0000030769,FR,PA,Industrials,836.0,0.0,False,,False
+EURONEXT:CRAP,CRAP.PA,Caisse Régionale de Crédit Agricole Mutuel Alpes Provence Société coopérative,FR0000044323,FR,PA,Financials,832.0,26.0,False,,False
+EURONEXT:LTA,LTA.PA,Altamir SCA,FR0000053837,FR,PA,Financials,828.0,5.0,False,,False
+EURONEXT:IVA,IVA.PA,Inventiva S.A,FR0013233012,FR,PA,Health Care,811.0,1667.0,True,oui,False
+EURONEXT:ALVDM,ALVDM.PA,Voyageurs du Monde SA,FR0004045847,FR,PA,Consumer Discretionary,805.0,53.0,False,,False
+EURONEXT:CRAV,CRAV.PA,Caisse régionale de Crédit Agricole Mutuel Atlantique Vendée,FR0000185506,FR,PA,Financials,794.0,48.0,False,,False
+EURONEXT:CRSU,CRSU.PA,Caisse Regionale De Credit Agricole Mutuel Sud Rhone Alpes,FR0000045346,FR,PA,Financials,778.0,24.0,False,oui,False
+EURONEXT:MTU,MTU.PA,Manitou BF S.A.,FR0000038606,FR,PA,Industrials,777.0,210.0,True,oui,False
+EURONEXT:SAVE,SAVE.PA,Savencia SA,FR0000120107,FR,PA,Consumer Staples,733.0,40.0,False,,False
+EURONEXT:LSS,LSS.PA,Lectra SA,FR0000065484,FR,PA,Information Technology,727.0,905.0,True,,False
+EURONEXT:CCN,CCN.PA,Caisse Regionale de Credit Agricole Mutuel de Normandie Seine SC,FR0000044364,FR,PA,Financials,725.0,27.0,False,,False
+EURONEXT:ALREE,ALREE.PA,REED SociÃ©tÃ© en commandite par actions,FR0011858190,FR,PA,Real Estate,721.0,0.0,False,,False
+EURONEXT:CRLO,CRLO.PA,Caisse Regionale de Credit Agricole Mutuel Loire HauteLoire,FR0000045239,FR,PA,Financials,702.0,19.0,False,oui,False
+EURONEXT:VIRI,VIRI.PA,Viridien,FR001400PVN6,FR,PA,Energy,680.0,2638.0,True,,False
+EURONEXT:DBV,DBV.PA,DBV Technologies S.A.,FR0010417345,FR,PA,Health Care,666.0,2094.0,True,,False
+EURONEXT:CRTO,CRTO.PA,Caisse Reg Cred Agric Mut Tourain Poitou,FR0000045304,FR,PA,Financials,662.0,32.0,False,,False
+EURONEXT:AUB,AUB.PA,Aubay Société Anonyme,FR0000063737,FR,PA,Information Technology,650.0,356.0,True,oui,False
+EURONEXT:EXPL,EXPL.PA,EPC Groupe,FR0014003AQ4,FR,PA,Materials,629.0,91.0,False,,False
+EURONEXT:UBI,UBI.PA,Ubisoft Entertainment,FR0000054470,FR,PA,Communication Services,627.0,2593.0,True,,False
+EURONEXT:SDG,SDG.PA,Synergie SE,FR0000032658,FR,PA,Industrials,627.0,22.0,False,,False
+EURONEXT:WLN,WLN.PA,Worldline SA,FR00140182K6,FR,PA,Industrials,626.0,3489.0,True,,False
+EURONEXT:SCHP,SCHP.PA,Seche Environnem.,FR0000039109,FR,PA,Industrials,624.0,334.0,True,,False
+EURONEXT:THEP,THEP.PA,Thermador Groupe SA,FR0013333432,FR,PA,Industrials,604.0,324.0,True,,False
+EURONEXT:BASS,BASS.PA,Bassac,FR0004023208,FR,PA,Real Estate,594.0,40.0,False,,False
+EURONEXT:CIV,CIV.PA,Caisse régionale de Crédit Agricole Mutuel d-Ille-et-Vilaine SC,FR0000045213,FR,PA,Financials,591.0,39.0,False,oui,False
+EURONEXT:WAGA,WAGA.PA,Waga Energy SA,FR0012532810,FR,PA,Industrials,587.0,10.0,False,,False
+EURONEXT:BUR,BUR.PA,Burelle S.A.,FR0000061137,FR,PA,Consumer Discretionary,563.0,25.0,False,,False
+EURONEXT:ASY,ASY.PA,Assystem S.A.,FR0000074148,FR,PA,Industrials,549.0,144.0,False,,False
+EURONEXT:LBIRD,LBIRD.PA,Lumibird SA,FR0000038242,FR,PA,Information Technology,547.0,676.0,True,oui,False
+EURONEXT:SBT,SBT.PA,Oeneo SA,FR0000052680,FR,PA,Consumer Staples,546.0,10.0,False,,False
+EURONEXT:GNFT,GNFT.PA,Genfit S.A.,FR0004163111,FR,PA,Health Care,536.0,3025.0,True,,False
+EURONEXT:CEN,CEN.PA,Groupe CRIT SA,FR0000036675,FR,PA,Industrials,524.0,40.0,False,oui,False
+EURONEXT:QDT,QDT.PA,Quadient SA,FR0000120560,FR,PA,Information Technology,515.0,610.0,True,,False
+EURONEXT:CMO,CMO.PA,Caisse Régionale de Crédit Agricole du Morbihan,FR0000045551,FR,PA,Financials,511.0,43.0,False,,False
+EURONEXT:VLTSA,VLTSA.PA,Voltalia SA,FR0011995588,FR,PA,Utilities,499.0,629.0,True,oui,False
+EURONEXT:VLA,VLA.PA,Valneva SE,FR0004056851,FR,PA,Health Care,489.0,996.0,True,,False
+EURONEXT:ELIOR,ELIOR.PA,Elior SCA,FR0011950732,FR,PA,Consumer Discretionary,482.0,621.0,True,,False
+EURONEXT:IDIP,IDIP.PA,IDI S.C.A.,FR0000051393,FR,PA,Financials,479.0,28.0,False,,False
+EURONEXT:ATO,ATO.PA,Atos SE,FR001400X2S4,FR,PA,Information Technology,475.0,3061.0,True,oui,False
+EURONEXT:FGA,FGA.PA,Figeac Aero SA,FR0011665280,FR,PA,Industrials,466.0,192.0,False,,False
+EURONEXT:NRG,NRG.PA,NRJ Group,FR0000121691,FR,PA,Communication Services,458.0,84.0,False,,False
+EURONEXT:LPE,LPE.PA,Laurent-Perrier,FR0006864484,FR,PA,Consumer Staples,456.0,50.0,False,,False
+EURONEXT:CAT31,CAT31.PA,Ca Toulouse 31 CCI,FR0000045544,FR,PA,Financials,445.0,51.0,False,,False
+EURONEXT:JCQ,JCQ.PA,Jacquet Metal Service SA,FR0000033904,FR,PA,Industrials,437.0,145.0,False,oui,False
+EURONEXT:FCMC,FCMC.PA,Ferm. Casino Mun. Canne,FR0000062101,FR,PA,Consumer Discretionary,426.0,8.0,False,,False
+EURONEXT:ALBOU,ALBOU.PA,Bourrelier Group SA,FR0000054421,FR,PA,Consumer Discretionary,417.0,0.0,False,,False
+EURONEXT:EQS,EQS.PA,Equasens S. A.,FR0012882389,FR,PA,Health Care,416.0,584.0,True,,False
+EURONEXT:AL2SI,AL2SI.PA,2CRSI S.A.,FR0013341781,FR,PA,Information Technology,414.0,5588.0,True,,False
+EURONEXT:BEN,BEN.PA,Bénéteau S.A.,FR0000035164,FR,PA,Consumer Discretionary,404.0,537.0,True,,False
+EURONEXT:KOF,KOF.PA,Kaufman Et Broad,FR0004007813,FR,PA,Consumer Discretionary,395.0,748.0,True,oui,False
+EURONEXT:ALSEM,ALSEM.PA,Semco Technologies Sas,FR0014010H01,FR,PA,Technology,390.0,730.0,True,,False
+EURONEXT:SAMS,SAMS.PA,Samse SA,FR0000060071,FR,PA,Consumer Discretionary,387.0,16.0,False,,False
+EURONEXT:ORIA,ORIA.PA,Fiducial Real Estate SA,FR0000060535,FR,PA,Real Estate,384.0,0.0,False,oui,False
+EURONEXT:ALGIL,ALGIL.PA,Groupe Guillin SA,FR0012819381,FR,PA,Materials,370.0,78.0,False,,False
+EURONEXT:MALT,MALT.PA,Malteries Franco-Belges Société Anonyme,FR0000030074,FR,PA,Consumer Staples,357.0,4.0,False,oui,False
+EURONEXT:ABCA,ABCA.PA,ABC arbitrage SA,FR0004040608,FR,PA,Financials,348.0,295.0,True,,False
+EURONEXT:INEA,INEA.PA,Fonciere Inea,FR0010341032,FR,PA,Real Estate,341.0,6.0,False,,False
+EURONEXT:PAT,PAT.PA,Patrimoine et Commerce SA,FR0011027135,FR,PA,Real Estate,333.0,8.0,False,,False
+EURONEXT:BOI,BOI.PA,Boiron SA,FR0000061129,FR,PA,Health Care,331.0,63.0,False,,False
+EURONEXT:SWP,SWP.PA,Sword Group S.E,FR0004180578,FR,PA,Information Technology,330.0,181.0,False,,False
+EURONEXT:SELER,SELER.PA,Selectirente,FR0004175842,FR,PA,Real Estate,329.0,1.0,False,non,False
+EURONEXT:GAM,GAM.PA,Gaumont SA,FR0000034894,FR,PA,Communication Services,327.0,2.0,False,,False
+EURONEXT:SMCP,SMCP.PA,Smcp SAS,FR0013214145,FR,PA,Consumer Discretionary,316.0,513.0,True,oui,False
+EURONEXT:MBWS,MBWS.PA,Marie Brizard Wine & Spirits,FR0000060873,FR,PA,Consumer Staples,310.0,10.0,False,,False
+EURONEXT:IMDA,IMDA.PA,Immobiliere Dassault SA,FR0000033243,FR,PA,Real Estate,304.0,19.0,False,non,False
+EURONEXT:ALBFR,ALBFR.PA,Sidetrade,FR0010202606,FR,PA,Information Technology,303.0,195.0,False,,False
+EURONEXT:TFF,TFF.PA,Tonnellerie Francois Freres SA,FR0013295789,FR,PA,Materials,294.0,26.0,False,,False
+EURONEXT:ARAMI,ARAMI.PA,Aramis SAS,FR0014003U94,FR,PA,Consumer Discretionary,293.0,77.0,False,,False
+EURONEXT:BON,BON.PA,Bonduelle S.C.A.,FR0000063935,FR,PA,Consumer Staples,282.0,91.0,False,,False
+EURONEXT:INF,INF.PA,Infotel SA,FR0000071797,FR,PA,Information Technology,282.0,170.0,False,,False
+EURONEXT:ALPER,ALPER.PA,Gérard Perrier Industrie S.A.,FR0000061459,FR,PA,Industrials,278.0,69.0,False,,False
+EURONEXT:BSD,BSD.PA,Bourse Direct SA,FR0000074254,FR,PA,Financials,276.0,18.0,False,,False
+EURONEXT:LNA,LNA.PA,LNA Sante SA,FR0004170017,FR,PA,Health Care,271.0,155.0,False,,False
+EURONEXT:ALVIO,ALVIO.PA,Valerio Therapeutics,FR0010095596,FR,PA,Health Care,266.0,261.0,True,oui,False
+EURONEXT:ALERS,ALERS.PA,Eurobio Scientific SA,FR0013240934,FR,PA,Health Care,265.0,25.0,False,,False
+EURONEXT:NXI,NXI.PA,Nexity,FR0010112524,FR,PA,Real Estate,250.0,1010.0,True,oui,False
+EURONEXT:PARRO,PARRO.PA,Parrot,FR0004038263,FR,PA,Information Technology,230.0,298.0,True,oui,False
+EURONEXT:MLCMB,MLCMB.PA,Compagnie Du Mont-Blanc,FR0000060428,FR,PA,Consumer Discretionary,227.0,5.0,False,,False
+EURONEXT:LIN,LIN.PA,Linedata Services S.A.,FR0004156297,FR,PA,Information Technology,227.0,20.0,False,,False
+EURONEXT:GPE,GPE.PA,Groupe Pizzorno Environnement SA,FR0010214064,FR,PA,Industrials,225.0,12.0,False,oui,False
+EURONEXT:ALMDT,ALMDT.PA,Mediantechn,FR0011049824,FR,PA,Health Care,208.0,426.0,True,oui,False
+EURONEXT:TNG,TNG.PA,Transgene SA,FR0005175080,FR,PA,Health Care,205.0,42.0,False,,False
+EURONEXT:ALCPB,ALCPB.PA,Capital B,FR0014019Y19,FR,PA,Technology,204.0,1264.0,True,oui,False
+EURONEXT:RBO,RBO.PA,Roche Bobois,FR0013344173,FR,PA,Consumer Discretionary,203.0,19.0,False,,False
+EURONEXT:SFPI,SFPI.PA,Groupe Sfpi,FR0004155000,FR,PA,Information Technology,176.0,18.0,False,oui,False
+EURONEXT:CRI,CRI.PA,Chargeurs S.A.,FR0000130692,FR,PA,Consumer Discretionary,174.0,45.0,False,,False
+EURONEXT:ALLAN,ALLAN.PA,Lanson BCC SA,FR0004027068,FR,PA,Consumer Staples,171.0,3.0,False,,False
+EURONEXT:ALSTW,ALSTW.PA,Streamwide,FR0010528059,FR,PA,Information Technology,171.0,15.0,False,,False
+EURONEXT:ALLHB,ALLHB.PA,Les Hotels Bav,FR0007080254,FR,PA,Consumer Discretionary,170.0,1.0,False,,False
+EURONEXT:ALEXA,ALEXA.PA,Exacompta Clairefontaine,FR0000064164,FR,PA,Materials,169.0,2.0,False,,False
+EURONEXT:AKW,AKW.PA,Akwel SA,FR0000053027,FR,PA,Consumer Discretionary,168.0,29.0,False,,False
+EURONEXT:ATEME,ATEME.PA,ATEME SA,FR0011992700,FR,PA,Information Technology,168.0,159.0,False,,False
+EURONEXT:ALVU,ALVU.PA,Vente Unique.com,FR0010766667,FR,PA,Consumer Discretionary,165.0,13.0,False,,False
+EURONEXT:PARP,PARP.PA,Groupe Partouche SA,FR0012612646,FR,PA,Consumer Discretionary,164.0,7.0,False,,False
+EURONEXT:ALLIX,ALLIX.PA,Wallix Group SA,FR0010131409,FR,PA,Information Technology,164.0,133.0,False,,False
+EURONEXT:ALDLT,ALDLT.PA,Delta Plus Group SA,FR0013283108,FR,PA,Industrials,158.0,58.0,False,oui,False
+EURONEXT:LAT,LAT.PA,Latécoère S.A.,FR001400JY13,FR,PA,Industrials,154.0,19.0,False,,False
+ATHEX:ADMIE,ADMIE.AT,Admie Holding S.A,GRS518003009,GR,AT,Utilities,1673.0,1348.0,True,,False
+ATHEX:ELHA,ELHA.AT,Elvalhalcor Hellenic Copper and Aluminium Industry S.A,GRS281003004,GR,AT,Industrials,1573.0,1905.0,True,,False
+ATHEX:EYDAP,EYDAP.AT,Athens Water Supply and Sewerage Company S.A,GRS359353000,GR,AT,Utilities,1476.0,907.0,True,,False
+ATHEX:KRI,KRI.AT,Kri-Kri Milk Industry S.A,GRS469003024,GR,AT,Consumer Staples,1250.0,1111.0,True,,False
+ATHEX:KARE,KARE.AT,Karelia Tobacco Company Inc,GRS120131008,GR,AT,Consumer Staples,1198.0,10.0,False,,False
+ATHEX:PPA,PPA.AT,Piraeus Port Authority S.A,GRS470003013,GR,AT,Industrials,1073.0,567.0,True,,False
+ATHEX:AEGN,AEGN.AT,Aegean Airlines S.A.,GRS495003006,GR,AT,Industrials,1030.0,626.0,True,,False
+ATHEX:LAMPS,LAMPS.AT,Lampsa Hellenic Hotels S.A,GRS128003001,GR,AT,Consumer Discretionary,1030.0,1.0,False,,False
+ATHEX:LAMDA,LAMDA.AT,LAMDA Development S.A.,GRS245213004,GR,AT,Real Estate,1029.0,1228.0,True,,False
+ATHEX:INKAT,INKAT.AT,Intracom Constructions Societe Anonyme Technical and Steel Constructions,GRS432003028,GR,AT,Industrials,1026.0,5742.0,True,,False
+ATHEX:PRODEA,PRODEA.AT,Prodea Real Estate Investment Co.,GRS509003018,GR,AT,Real Estate,786.0,112.0,False,,False
+ATHEX:QUEST,QUEST.AT,Quest Holdings S.A,GRS310003009,GR,AT,Information Technology,776.0,160.0,False,,False
+ATHEX:SAR,SAR.AT,Gr. Sarantis S.A.,GRS204003008,GR,AT,Consumer Staples,744.0,401.0,True,,False
+ATHEX:EXAE,EXAE.AT,Hellenic Exchanges - Athens Stock Exchange SA,GRS395363005,GR,AT,Financials,636.0,127.0,False,,False
+ATHEX:AVAX,AVAX.AT,Avax S.A,GRS213213002,GR,AT,Industrials,500.0,736.0,True,,False
+ATHEX:OTOEL,OTOEL.AT,Autohellas S.A.,GRS337003008,GR,AT,Consumer Discretionary,493.0,179.0,False,,False
+ATHEX:PLAKR,PLAKR.AT,Plastika Kritis S.A.,GRS326003019,GR,AT,Materials,416.0,4.0,False,,False
+ATHEX:ELLAKTOR,ELLAKTOR.AT,Ellaktor S.A,GRS191213008,GR,AT,Industrials,415.0,129.0,False,,False
+ATHEX:OLTH,OLTH.AT,Thessaloniki Port Authority SA,GRS427003009,GR,AT,Industrials,390.0,23.0,False,,False
+ATHEX:TRASTOR,TRASTOR.AT,Trastor Real Estate Investment Company SA,GRS487003006,GR,AT,Real Estate,359.0,91.0,False,,False
+ATHEX:ATTICA,ATTICA.AT,Attica Holdings S.A.,GRS144003001,GR,AT,Industrials,345.0,11.0,False,,False
+ATHEX:INTEK,INTEK.AT,Ideal Group S.A,GRS148003015,GR,AT,Information Technology,298.0,197.0,False,,False
+ATHEX:TELL,TELL.AT,Bank of Greece,GRS004013009,GR,AT,Financials,297.0,59.0,False,,False
+ATHEX:DIMAND,DIMAND.AT,Dimand S.A.,GRS525003000,GR,AT,Real Estate,263.0,208.0,True,,False
+ATHEX:INTRK,INTRK.AT,Intracom Holdings S.A.,GRS087003000,GR,AT,Information Technology,258.0,330.0,True,,False
+ATHEX:LAVI,LAVI.AT,Lavipharm S.A,GRS246073001,GR,AT,Health Care,252.0,60.0,False,,False
+ATHEX:PROF,PROF.AT,Profile Systems & Software SA,GRS472003011,GR,AT,Information Technology,247.0,351.0,True,,False
+ATHEX:TRESTATES,TRESTATES.AT,TRESTATES,GRS534003009,GR,AT,,233.0,69.0,False,,False
+ATHEX:PLAT,PLAT.AT,Thrace Plastics Holding and Commercial S.A,GRS239003007,GR,AT,Consumer Discretionary,207.0,129.0,False,,False
+ATHEX:FOYRK,FOYRK.AT,Fourlis Holdings S.A.,GRS096003009,GR,AT,Consumer Discretionary,201.0,185.0,False,,False
+ATHEX:ALMY,ALMY.AT,Alumil Aluminium Industry S.A,GRS289103004,GR,AT,Materials,184.0,100.0,False,,False
+ATHEX:EYAPS,EYAPS.AT,Thessaloniki Water Supply & Sewerage Co S.A,GRS428003008,GR,AT,Utilities,168.0,74.0,False,,False
+ATHEX:PREMIA,PREMIA.AT,Premia S.A.,GRS497003012,GR,AT,Real Estate,164.0,91.0,False,,False
+ATHEX:BRIQ,BRIQ.AT,BriQ Properties Real Estate Investment Company,GRS517003000,GR,AT,Real Estate,156.0,46.0,False,,False
+EURONEXT:C5H,C5H.IR,Cairn Homes PLC,IE00BWY4ZF18,IE,IR,Consumer Discretionary,1711.0,2132.0,True,,False
+EURONEXT:GVR,GVR.IR,Glenveagh Properties PLC,IE00BD6JX574,IE,IR,Consumer Discretionary,1228.0,2401.0,True,,False
+EURONEXT:IR5B,IR5B.IR,Irish Continental Group PLC,IE00BLP58571,IE,IR,Industrials,1184.0,647.0,True,,False
+EURONEXT:UPR,UPR.IR,Uniphar Group PLC,IE00BJ5FQX74,IE,IR,Health Care,1130.0,1097.0,True,,False
+EURONEXT:GRP,GRP.IR,Greencoat Renewables PLC,IE00BF2NR112,IE,IR,Industrials,883.0,665.0,True,,False
+EURONEXT:IRES,IRES.IR,Irish Residential Properties,IE00BJ34P519,IE,IR,Real Estate,715.0,1402.0,True,,False
+EURONEXT:EG7,EG7.IR,FBD Holdings PLC,IE0003290289,IE,IR,Financials,701.0,164.0,False,,False
+EURONEXT:OIZ,OIZ.IR,Origin Enterprises Plc,IE00B1WV4493,IE,IR,Consumer Staples,441.0,124.0,False,,False
+EURONEXT:KMR,KMR.IR,Kenmare Resources PLC,IE00BDC5DG00,IE,IR,Materials,270.0,2.0,False,,False
+EURONEXT:MIO,MIO.IR,Mincon Group plc,IE00BD64C665,IE,IR,Industrials,195.0,6.0,False,,False
+XETR:VRV,VRV.XETRA,"VERVE GROUP ME SE AEO-,01",IE000ZVY0237,IE,XETRA,Technology,168.0,60.0,False,,False
+OMXCOP:EMBLA,EMBLA.CO,Embla Medical hf,IS0000000040,IS,CO,Healthcare,1600.0,203.0,True,,False
+LSE:0BJP,0BJP.LSE,Webuild S.p.A.,IT0003865570,IT,LSE,Industrials,1775.0,215.0,True,,True
+LSE:0R40,0R40.LSE,Rai Way SpA,IT0005054967,IT,LSE,Industrials,1676.0,0.0,False,,True
+LSE:0QHK,0QHK.LSE,SeSa S.p.A,IT0004729759,IT,LSE,Energy,1365.0,2.0,False,,True
+LSE:0O5V,0O5V.LSE,Banco di Desio e della Brianza S.p.A.,IT0001041000,IT,LSE,Energy,1355.0,1.0,False,,True
+LSE:0RG1,0RG1.LSE,Technogym SpA,IT0005162406,IT,LSE,Industrials,1321.0,68.0,False,,True
+LSE:0QEP,0QEP.LSE,Maire Tecnimont SpA,IT0004931058,IT,LSE,Industrials,1288.0,20.0,False,,True
+LSE:0RH2,0RH2.LSE,El.En S.p.A.,IT0005453250,IT,LSE,Healthcare,1106.0,2.0,False,,True
+LSE:0FM1,0FM1.LSE,Piaggio & C,IT0003073266,IT,LSE,Industrials,1016.0,2.0,False,,True
+LSE:0RQV,0RQV.LSE,LU-VE S.p.A.,IT0005107492,IT,LSE,Energy,982.0,13.0,False,,True
+LSE:0QWN,0QWN.LSE,Fincantieri SpA,IT0001415246,IT,LSE,Industrials,943.0,1311.0,True,,True
+LSE:0H65,0H65.LSE,Juventus Football Club,IT0000336518,IT,LSE,Industrials,903.0,130.0,False,,True
+LSE:0STP,0STP.LSE,Immobiliare Grande Distribuzione SIIQ SpA,IT0005322612,IT,LSE,Industrials,444.0,0.0,False,,True
+LSE:0NLD,0NLD.LSE,TXT e-solutions S.p.A.,IT0001454435,IT,LSE,Industrials,409.0,2.0,False,,True
+LSE:0QIQ,0QIQ.LSE,Fila SpA,IT0004967292,IT,LSE,Industrials,392.0,19.0,False,,True
+LSE:0DUK,0DUK.LSE,Biesse,IT0003097257,IT,LSE,Industrials,367.0,0.0,False,,True
+LSE:0NJ5,0NJ5.LSE,Safilo Group,IT0004604762,IT,LSE,Industrials,364.0,0.0,False,,True
+LSE:0NFS,0NFS.LSE,Esprinet,IT0003850929,IT,LSE,Industrials,317.0,1.0,False,,True
+LSE:0YCG,0YCG.LSE,Orsero S.p.A.,IT0005138703,IT,LSE,Energy,298.0,0.0,False,,True
+LSE:0KHH,0KHH.LSE,Geox S.p.A,IT0003697080,IT,LSE,Industrials,268.0,0.0,False,,True
+LSE:0NV0,0NV0.LSE,Sogefi S.p.A.,IT0000076536,IT,LSE,Energy,245.0,0.0,False,,True
+XETR:NP5,NP5.XETRA,NEWRON PHARMACEUT. EO-20,IT0004147952,IT,XETRA,Healthcare,194.0,53.0,False,,False
+SIX:VPBN,VPBN.SW,VP Bank AG,LI0315487269,LI,SW,Financials,656.0,241.0,True,,True
+XETR:AT1,AT1.XETRA,Aroundtown SA,LU1673108939,LU,XETRA,Real Estate,1875.0,3701.0,True,,False
+EURONEXT:SESG,SESG.PA,SES S. A.,LU0088087324,LU,PA,Communication Services,1857.0,3684.0,True,,False
+LSE:0OGK,0OGK.LSE,Subsea 7 SA,LU0075646355,LU,LSE,Energy,1728.0,1169.0,True,,True
+XETR:TNIE,TNIE.XETRA,Tonies SE,LU2333563281,LU,XETRA,Consumer Discretionary,1648.0,2215.0,True,,False
+XETR:BFSA,BFSA.XETRA,Befesa SA,LU1704650164,LU,XETRA,Industrials,1580.0,2431.0,True,,False
+LSE:0QUL,0QUL.LSE,Stabilus S.A.,LU1066226637,LU,LSE,Industrials,1487.0,6.0,False,,True
+GPW:KER,KER.WAR,Kernel Holding SA,LU0327357389,LU,WAR,Consumer Staples,1353.0,38.0,False,,False
+XETR:GYC,GYC.XETRA,Grand City Properties SA,LU0775917882,LU,XETRA,Real Estate,1344.0,789.0,True,,False
+GPW:OPG,OPG.WAR,Cpi Fim SA,LU0122624777,LU,WAR,Real Estate,1134.0,0.0,False,,False
+XETR:TGHN,TGHN.XETRA,Logwin AG,LU1618151879,LU,XETRA,Industrials,818.0,7.0,False,,False
+BME:EDR,EDR.MC,eDreams Odigeo SA,LU1048328220,LU,MC,Consumer Discretionary,492.0,1630.0,True,,False
+GPW:IMC,IMC.WAR,IMC SA,LU0607203980,LU,WAR,Consumer Staples,172.0,11.0,False,,False
+XETR:HTG,HTG.XETRA,HomeToGo SE,LU2290523658,LU,XETRA,Communication Services,155.0,34.0,False,,False
+LSE:0EAW,0EAW.LSE,Kambi Group PLC Series B,MT0000780107,MT,LSE,Industrials,484.0,0.0,False,,True
+EURONEXT:BFIT,BFIT.AS,Basic Fit NV,NL0011872650,NL,AS,Consumer Discretionary,1971.0,4316.0,True,,False
+EURONEXT:TWEKA,TWEKA.AS,TKH Group NV,NL0000852523,NL,AS,Information Technology,1926.0,2558.0,True,,False
+EURONEXT:LIGHT,LIGHT.AS,Signify N.V.,NL0011821392,NL,AS,Industrials,1862.0,7690.0,True,,False
+EURONEXT:HAVAS,HAVAS.AS,HAVAS SA,NL0015002K83,NL,AS,Communication Services,1817.0,1165.0,True,,False
+EURONEXT:ECMPA,ECMPA.AS,Eurocommercial Properties N.V.,NL0015000K93,NL,AS,Real Estate,1545.0,1350.0,True,,False
+LSE:0RGI,0RGI.LSE,COSMO Pharmaceuticals SA,NL0011832936,NL,LSE,Industrials,1544.0,95.0,False,,True
+EURONEXT:CRBN,CRBN.AS,Corbion NV,NL0010583399,NL,AS,Materials,1532.0,2850.0,True,,False
+XETR:RDC,RDC.XETRA,Redcare Pharmacy NV,NL0012044747,NL,XETRA,Consumer Staples,1376.0,4893.0,True,,False
+EURONEXT:FAST,FAST.AS,Fastned B.V.,NL0013654809,NL,AS,Consumer Discretionary,1351.0,867.0,True,,False
+EURONEXT:FUR,FUR.AS,Fugro N.V.,NL00150003E1,NL,AS,Energy,950.0,2485.0,True,,False
+EURONEXT:OCI,OCI.AS,OCI NV,NL0010558797,NL,AS,Materials,863.0,795.0,True,,False
+EURONEXT:WHA,WHA.AS,Wereldhave NV,NL0000289213,NL,AS,Real Estate,853.0,1114.0,True,,False
+EURONEXT:AMG,AMG.AS,AMG Critical Materials N.V.,NL0000888691,NL,AS,Materials,841.0,4716.0,True,,False
+EURONEXT:PHARM,PHARM.AS,Pharming Group NV,NL0010391025,NL,AS,Health Care,822.0,6735.0,True,,False
+EURONEXT:ACOMO,ACOMO.AS,Amsterdam Commodities NV,NL0000313286,NL,AS,Consumer Staples,686.0,469.0,True,,False
+EURONEXT:NEDAP,NEDAP.AS,NV Nederlandsche Apparatenfabriek Nedap,NL0000371243,NL,AS,Information Technology,642.0,317.0,True,,False
+EURONEXT:FFARM,FFARM.AS,ForFarmers NV,NL0011832811,NL,AS,Consumer Staples,484.0,466.0,True,,False
+EURONEXT:TOM2,TOM2.AS,TomTom NV,NL0013332471,NL,AS,Consumer Discretionary,454.0,825.0,True,,False
+EURONEXT:PNL,PNL.AS,PostNL NV,NL0009739416,NL,AS,Industrials,418.0,1254.0,True,,False
+EURONEXT:SLIGR,SLIGR.AS,Sligro Food Group NV,NL0000817179,NL,AS,Consumer Staples,416.0,562.0,True,,False
+EURONEXT:BRNL,BRNL.AS,Brunel International NV,NL0010776944,NL,AS,Industrials,352.0,410.0,True,,False
+EURONEXT:NSI,NSI.AS,NSI NV,NL0012365084,NL,AS,Real Estate,340.0,639.0,True,,False
+EURONEXT:KENDR,KENDR.AS,Kendrion NV,NL0000852531,NL,AS,Consumer Discretionary,272.0,360.0,True,,False
+EURONEXT:HYDRA,HYDRA.AS,Hydratec Industries NV,NL0009391242,NL,AS,Industrials,265.0,20.0,False,,False
+EURONEXT:ENVI,ENVI.AS,Envipco Holding N.V.,NL0015000GX8,NL,AS,Industrials,245.0,203.0,True,,False
+EURONEXT:ALFEN,ALFEN.AS,Alfen Beheer BV,NL0012817175,NL,AS,Industrials,217.0,1621.0,True,,False
+EURONEXT:CMCOM,CMCOM.AS,CM.com NV,NL0012747059,NL,AS,Information Technology,186.0,75.0,False,,False
+GPW:AST,AST.WAR,Astarta Holding N.V.,NL0000686509,NL,WAR,Consumer Staples,173.0,59.0,False,,False
+OSL:AFG,AFG.OL,AF Gruppen ASA,NO0003078107,NO,OL,Industrials,1993.0,461.0,True,,False
+OSL:DNO,DNO.OL,Dno ASA,NO0003921009,NO,OL,Energy,1759.0,4566.0,True,,False
+OSL:KIT,KIT.OL,Kitron ASA,NO0003079709,NO,OL,Information Technology,1724.0,5432.0,True,,False
+OSL:ATEA,ATEA.OL,Atea ASA,NO0004822503,NO,OL,Information Technology,1600.0,947.0,True,,False
+OSL:NONG,NONG.OL,Sparebank 1 Nord-Norge,NO0006000801,NO,OL,Financials,1578.0,887.0,True,,False
+OSL:AKSO,AKSO.OL,Aker Solutions ASA,NO0010716582,NO,OL,Energy,1561.0,1417.0,True,,False
+OSL:AUSS,AUSS.OL,Austevoll Seafood ASA,NO0010073489,NO,OL,Consumer Staples,1535.0,819.0,True,,False
+OSL:ENTRA,ENTRA.OL,Entra ASA,NO0010716418,NO,OL,Real Estate,1524.0,723.0,True,,False
+OSL:BRG,BRG.OL,Borregaard ASA,NO0010657505,NO,OL,Materials,1328.0,985.0,True,,False
+OSL:SCATC,SCATC.OL,Scatec Solar OL,NO0010715139,NO,OL,Utilities,1209.0,4555.0,True,,False
+OSL:NAS,NAS.OL,Norwegian Air Shuttle ASA,NO0010196140,NO,OL,Industrials,1202.0,5916.0,True,,False
+OSL:BNOR,BNOR.OL,BlueNord ASA,NO0010379266,NO,OL,Energy,1189.0,5047.0,True,,False
+OSL:EPR,EPR.OL,Europris ASA,NO0010735343,NO,OL,Consumer Discretionary,1157.0,1293.0,True,,False
+OSL:BONHR,BONHR.OL,Bonheur,NO0003110603,NO,OL,Industrials,1054.0,444.0,True,,False
+OSL:MPCC,MPCC.OL,MPC Container Ships ASA,NO0010791353,NO,OL,Industrials,1043.0,3002.0,True,,False
+OSL:ELK,ELK.OL,Elkem ASA,NO0010816093,NO,OL,Materials,986.0,2514.0,True,,False
+OSL:COSH,COSH.OL,Constellation Oil Services Holding S.A.,NO0013597419,NO,OL,Energy,985.0,1286.0,True,,False
+OSL:NORBT,NORBT.OL,Norbit ASA,NO0010856511,NO,OL,Information Technology,978.0,1857.0,True,,False
+OSL:NORCO,NORCO.OL,Norconsult ASA,NO0013052209,NO,OL,Industrials,975.0,733.0,True,,False
+OSL:AFK,AFK.OL,Arendals Fossekompani ASA,NO0003572802,NO,OL,Utilities,888.0,73.0,False,,False
+OSL:ELO,ELO.OL,Elopak AS,NO0011002586,NO,OL,Materials,845.0,655.0,True,,False
+OSL:ODF,ODF.OL,Odfjell SE,NO0003399909,NO,OL,Industrials,801.0,521.0,True,,False
+OSL:SNTIA,SNTIA.OL,Sentia Asa,NO0013573014,NO,OL,Industrials,796.0,595.0,True,,False
+OSL:ODFB,ODFB.OL,Odfjell B,NO0003399917,NO,OL,Industrials,793.0,158.0,False,,False
+OSL:SATS,SATS.OL,Sats ASA,NO0010863285,NO,OL,Consumer Discretionary,748.0,1297.0,True,,False
+OSL:PEXIP,PEXIP.OL,Pexip Holding ASA,NO0010840507,NO,OL,Information Technology,619.0,870.0,True,,False
+OSL:ENDUR,ENDUR.OL,Endur ASA,NO0012555459,NO,OL,Industrials,618.0,1376.0,True,,False
+OSL:LINK,LINK.OL,Link Mobility Group Holding ASA,NO0010894231,NO,OL,Communication Services,608.0,1454.0,True,,False
+OSL:RING,RING.OL,Sparebank 1 Ringerike Hadeland,NO0006390400,NO,OL,Financials,595.0,14.0,False,,False
+LSE:0MTP,0MTP.LSE,IDEX Biometrics ASA,NO0013536078,NO,LSE,Energy,560.0,1.0,False,,True
+OSL:KCC,KCC.OL,Klaveness Combination Carriers ASA,NO0010833262,NO,OL,Industrials,548.0,877.0,True,,False
+OSL:KID,KID.OL,Kid ASA,NO0010743545,NO,OL,Consumer Discretionary,513.0,664.0,True,,False
+OSL:CLOUD,CLOUD.OL,Cloudberry Clean Energy As,NO0010876642,NO,OL,Utilities,512.0,180.0,False,,False
+OSL:AKVA,AKVA.OL,Akva Group,NO0003097503,NO,OL,Industrials,495.0,47.0,False,,False
+OSL:MEDI,MEDI.OL,Medistim ASA,NO0010159684,NO,OL,Health Care,490.0,272.0,True,,False
+OSL:SOFF,SOFF.OL,Solstad Offshore,NO0003080608,NO,OL,Energy,488.0,514.0,True,,False
+OSL:SOAG,SOAG.OL,Sparebank 1 Ostfold Akershus,NO0010285562,NO,OL,Financials,484.0,8.0,False,,False
+OSL:MORG,MORG.OL,Sparebanken Møre,NO0012483207,NO,OL,Financials,484.0,105.0,False,,False
+OSL:BOUV,BOUV.OL,Bouvet,NO0010360266,NO,OL,Information Technology,463.0,402.0,True,,False
+OSL:SMOP,SMOP.OL,Smartoptics Group AS,NO0011012502,NO,OL,Information Technology,458.0,772.0,True,,False
+OSL:ELMRA,ELMRA.OL,Elmera Group ASA,NO0010815673,NO,OL,Utilities,435.0,215.0,True,,False
+OSL:ZAP,ZAP.OL,Zaptec AS,NO0010713936,NO,OL,Consumer Discretionary,419.0,2032.0,True,,False
+OSL:OKEA,OKEA.OL,Okea ASA,NO0010816895,NO,OL,Energy,405.0,992.0,True,,False
+OSL:HELG,HELG.OL,Helgeland Sparebank,NO0010029804,NO,OL,Financials,401.0,29.0,False,,False
+OSL:MAS,MAS.OL,Masoval AS,NO0010974983,NO,OL,Consumer Staples,401.0,24.0,False,,False
+OSL:MORLD,MORLD.OL,MORELD AS,NO0013325506,NO,OL,Energy,397.0,503.0,True,,False
+OSL:BEWI,BEWI.OL,Bewi Asa,NO0010890965,NO,OL,Materials,390.0,83.0,False,,False
+OSL:PEN,PEN.OL,Panoro Energy ASA,NO0010564701,NO,OL,Energy,359.0,1625.0,True,,False
+OSL:BOHUS,BOHUS.OL,Bohus ASA,NO0013753343,NO,OL,Consumer Cyclical,338.0,217.0,True,,False
+OSL:CAMBI,CAMBI.OL,Cambi ASA,NO0010078850,NO,OL,Industrials,331.0,36.0,False,,False
+OSL:PARB,PARB.OL,Pareto Bank ASA,NO0010397581,NO,OL,Financials,325.0,463.0,True,,False
+OSL:ABG,ABG.OL,ABG Sundal Collier Holding ASA,NO0003021909,NO,OL,Financials,318.0,152.0,False,,False
+OSL:HEX,HEX.OL,Hexagon Composites ASA,NO0003067902,NO,OL,Industrials,316.0,1129.0,True,,False
+OSL:MULTI,MULTI.OL,Multiconsult AS,NO0010734338,NO,OL,Industrials,314.0,122.0,False,,False
+OSL:NEL,NEL.OL,Nel ASA,NO0010081235,NO,OL,Industrials,311.0,296.0,True,,False
+OSL:BRUT,BRUT.OL,Bruton Limited,NO0013036814,NO,OL,Industrials,300.0,871.0,True,,False
+LSE:0JI3,0JI3.LSE,Hunter Group ASA,NO0012953720,NO,LSE,Industrials,286.0,24.0,False,,True
+OSL:ACR,ACR.OL,Axactor SE,NO0010840515,NO,OL,Financials,286.0,168.0,False,,False
+OSL:ANDF,ANDF.OL,Andfjord Salmon AS,NO0010829765,NO,OL,Consumer Staples,267.0,32.0,False,,False
+OSL:NSKOG,NSKOG.OL,Norske Skog Asa,NO0010861115,NO,OL,Materials,262.0,868.0,True,,False
+OSL:GENO,GENO.OL,General Oceans ASA,NO0013713115,NO,OL,Technology,259.0,267.0,True,,False
+OSL:SBO,SBO.OL,Selvaag Bolig ASA,NO0010612450,NO,OL,Real Estate,253.0,53.0,False,,False
+OSL:POL,POL.OL,Polaris Media,NO0010466022,NO,OL,Communication Services,245.0,4.0,False,,False
+OSL:CRNA,CRNA.OL,Circio Holding ASA,NO0013033795,NO,OL,Health Care,230.0,3448.0,True,,False
+OSL:AKAST,AKAST.OL,Akastor ASA,NO0010215684,NO,OL,Energy,218.0,477.0,True,,False
+OSL:GSF,GSF.OL,Grieg Seafood ASA,NO0010365521,NO,OL,Consumer Staples,212.0,581.0,True,,False
+OSL:IWS,IWS.OL,Integrated Wind Solutions AS,NO0010955883,NO,OL,Utilities,205.0,14.0,False,,False
+OSL:PLT,PLT.OL,Polight ASA,NO0012535832,NO,OL,Information Technology,195.0,901.0,True,,False
+OSL:INSTA,INSTA.OL,Instabank ASA,NO0010762792,NO,OL,Financials,186.0,49.0,False,,False
+OSL:ZAL,ZAL.OL,Zalaris ASA,NO0010708910,NO,OL,Industrials,186.0,4.0,False,,False
+OSL:HUNT,HUNT.OL,Hunter Group ASA,NO0010283211,NO,OL,Energy,182.0,6300.0,True,,False
+OSL:NORDH,NORDH.OL,Nordhealth AS,NO0011002651,NO,OL,Health Care,176.0,5.0,False,,False
+OSL:SKUE,SKUE.OL,Skue Sparebank,NO0006001809,NO,OL,Financials,172.0,15.0,False,,False
+OSL:NOAP,NOAP.OL,Nordic Aqua Partners As,NO0012928805,NO,OL,Consumer Staples,170.0,11.0,False,,False
+OSL:NKR,NKR.OL,Nekkar Asa,NO0003049405,NO,OL,Industrials,169.0,133.0,False,,False
+OSL:NORAM,NORAM.OL,NorAm Drilling AS,NO0010360019,NO,OL,Energy,164.0,262.0,True,,False
+OSL:KOA,KOA.OL,Kongsberg Automotive Holding ASA,NO0003033102,NO,OL,Consumer Discretionary,163.0,230.0,True,,False
+OSL:REACH,REACH.OL,Reach Subsea,NO0003117202,NO,OL,Energy,160.0,108.0,False,,False
+GPW:CPS,CPS.WAR,Cyfrowy Polsat SA,PLCFRPT00013,PL,WAR,Communication Services,1704.0,2105.0,True,,False
+GPW:KRU,KRU.WAR,Kruk SA,PLKRK0000010,PL,WAR,Financials,1522.0,5146.0,True,,False
+GPW:DOM,DOM.WAR,Dom Development S.A.,PLDMDVL00012,PL,WAR,Real Estate,1510.0,389.0,True,,False
+GPW:DIA,DIA.WAR,Diagnostyka S.A.,PLDGNST00012,PL,WAR,Healthcare,1222.0,1055.0,True,,False
+GPW:NWG,NWG.WAR,Newag S.A.,PLNEWAG00012,PL,WAR,Industrials,999.0,298.0,True,,False
+GPW:GPW,GPW.WAR,Gielda Papierow Wartosciowych w Warszawie SA,PLGPW0000017,PL,WAR,Financials,982.0,1938.0,True,,False
+GPW:PEP,PEP.WAR,PolEnergia S.A.,PLPLSEP00013,PL,WAR,Utilities,942.0,46.0,False,,False
+GPW:GPP,GPP.WAR,Grupa Pracuj S.A.,PLGRPRC00015,PL,WAR,Industrials,923.0,159.0,False,,False
+GPW:DVL,DVL.WAR,Develia S.A,PLLCCRP00017,PL,WAR,Real Estate,915.0,529.0,True,,False
+GPW:APR,APR.WAR,Auto Partner SA,PLATPRT00018,PL,WAR,Consumer Discretionary,883.0,1069.0,True,,False
+GPW:ASE,ASE.WAR,Asseco South Eastern Europe S.A.,PLASSEE00014,PL,WAR,Information Technology,873.0,52.0,False,,False
+GPW:CBF,CBF.WAR,Cyber_Folks S.A.,PLR220000018,PL,WAR,Technology,837.0,798.0,True,,False
+GPW:JSW,JSW.WAR,Jastrzebska Spotka Weglowa SA,PLJSW0000015,PL,WAR,Materials,742.0,3550.0,True,,False
+GPW:NEU,NEU.WAR,Neuca S.A.,PLTRFRM00018,PL,WAR,Consumer Staples,740.0,293.0,True,,False
+GPW:ARH,ARH.WAR,Archicom S.A.,PLARHCM00016,PL,WAR,Real Estate,740.0,17.0,False,,False
+GPW:ROB,ROB.WAR,Robyg S.A.,PLROBYG00321,PL,WAR,Real Estate,719.0,82.0,False,,False
+GPW:SNT,SNT.WAR,Synektik S.A.,PLSNKTK00019,PL,WAR,Health Care,671.0,2042.0,True,,False
+GPW:ABS,ABS.WAR,Asseco Business Solutions S.A.,PLABS0000018,PL,WAR,Information Technology,658.0,28.0,False,,False
+GPW:VRC,VRC.WAR,Vercom SA,PLVRCM000016,PL,WAR,Information Technology,624.0,290.0,True,,False
+GPW:1AT,1AT.WAR,Atal SA,PLATAL000046,PL,WAR,Real Estate,619.0,124.0,False,,False
+GPW:GNS,GNS.WAR,NIEWIADÓW POLSKA GRUPA MILITARNA SPÓŁKA AKCYJNA,PLVNTCP00019,PL,WAR,Communication Services,547.0,672.0,True,,False
+GPW:ECH,ECH.WAR,Echo Investment SA,PLECHPS00019,PL,WAR,Real Estate,536.0,22.0,False,,False
+GPW:MLG,MLG.WAR,MLP Group S.A.,PLMLPGR00017,PL,WAR,Real Estate,529.0,18.0,False,,False
+GPW:SGN,SGN.WAR,Sygnity SA,PLCMPLD00016,PL,WAR,Information Technology,516.0,162.0,False,,False
+GPW:ABE,ABE.WAR,AB S.A.,PLAB00000019,PL,WAR,Information Technology,508.0,210.0,True,,False
+GPW:CRI,CRI.WAR,Creotech Instruments S.A.,PLCRTCH00017,PL,WAR,Industrials,494.0,1692.0,True,,False
+GPW:CMP,CMP.WAR,Comp SA,PLCMP0000017,PL,WAR,Information Technology,460.0,145.0,False,,False
+GPW:MNC,MNC.WAR,Mennica Polska S.A.,PLMNNCP00011,PL,WAR,Industrials,458.0,20.0,False,,False
+GPW:PXM,PXM.WAR,Polimex-Mostostal S.A.,PLMSTSD00019,PL,WAR,Industrials,442.0,751.0,True,,False
+GPW:RBW,RBW.WAR,Rainbow Tours SA,PLRNBWT00031,PL,WAR,Consumer Discretionary,430.0,606.0,True,,False
+GPW:PLW,PLW.WAR,PLAYWAY SA,PLPLAYW00015,PL,WAR,Communication Services,392.0,99.0,False,,False
+GPW:WPL,WPL.WAR,Wirtualna Polska Holding SA,PLWRTPL00027,PL,WAR,Information Technology,385.0,71.0,False,,False
+GPW:ATT,ATT.WAR,Grupa Azoty S.A.,PLZATRM00012,PL,WAR,Materials,379.0,1433.0,True,,False
+GPW:VOX,VOX.WAR,Voxel S.A.,PLVOXEL00014,PL,WAR,Health Care,374.0,260.0,True,,False
+GPW:MUR,MUR.WAR,Murapol S.A.,PLMURPL00190,PL,WAR,Consumer Cyclical,373.0,137.0,False,,False
+GPW:LBW,LBW.WAR,LUBAWA SA,PLLUBAW00013,PL,WAR,Industrials,362.0,537.0,True,,False
+GPW:MBR,MBR.WAR,Mo-Bruk SA,PLMOBRK00013,PL,WAR,Industrials,353.0,336.0,True,,False
+GPW:MCI,MCI.WAR,MCI Management SA,PLMCIMG00012,PL,WAR,Financials,345.0,27.0,False,,False
+GPW:TOR,TOR.WAR,Torpol SA,PLTORPL00016,PL,WAR,Industrials,330.0,230.0,True,,False
+GPW:TRK,TRK.WAR,Trakcja PRKiI S.A.,PLTRKPL00014,PL,WAR,Industrials,327.0,58.0,False,,False
+GPW:DIG,DIG.WAR,Digital Network S.A.,PL4FNMD00013,PL,WAR,Communication Services,314.0,1026.0,True,,False
+GPW:KGN,KGN.WAR,Kogeneracja SA,PLKGNRC00015,PL,WAR,Utilities,310.0,122.0,False,,False
+GPW:SEL,SEL.WAR,Selena FM S.A.,PLSELNA00010,PL,WAR,Materials,303.0,32.0,False,,False
+GPW:TAR,TAR.WAR,Tarczynski S.A.,PLTRCZN00016,PL,WAR,Consumer Staples,301.0,3.0,False,,False
+GPW:UNT,UNT.WAR,Unimot S.A,PLUNMOT00013,PL,WAR,Utilities,298.0,341.0,True,,False
+GPW:VRG,VRG.WAR,VRG SA,PLVSTLA00011,PL,WAR,Consumer Discretionary,298.0,30.0,False,,False
+GPW:GTC,GTC.WAR,Globe Trade Centre S.A.,PLGTC0000037,PL,WAR,Real Estate,297.0,2.0,False,,False
+GPW:PCR,PCR.WAR,PCC Rokita SA,PLPCCRK00076,PL,WAR,Materials,294.0,70.0,False,,False
+GPW:MRB,MRB.WAR,Mirbud SA,PLMRBUD00015,PL,WAR,Industrials,294.0,226.0,True,,False
+GPW:DBC,DBC.WAR,Firma Oponiarska DĘBICA SA,PLDEBCA00016,PL,WAR,Consumer Discretionary,288.0,50.0,False,,False
+GPW:STP,STP.WAR,Stalprodukt SA,PLSTLPD00017,PL,WAR,Materials,279.0,31.0,False,,False
+GPW:OPN,OPN.WAR,Oponeo.pl SA,PLOPNPL00013,PL,WAR,Consumer Discretionary,274.0,99.0,False,,False
+GPW:REX,REX.WAR,Rex Concepts S.A.,PLRXCNC00017,PL,WAR,Consumer Cyclical,251.0,10.0,False,,False
+GPW:DAD,DAD.WAR,Dadelo S.A.,PLDADEL00013,PL,WAR,Consumer Discretionary,249.0,179.0,False,,False
+GPW:SKA,SKA.WAR,Fabryka Farb i Lakierów ŚNIEŻKA SA,PLSNZKA00033,PL,WAR,Materials,244.0,6.0,False,,False
+GPW:TXT,TXT.WAR,Text S.A.,PLLVTSF00010,PL,WAR,Information Technology,234.0,532.0,True,,False
+GPW:BRS,BRS.WAR,Boryszew SA,PLBRSZW00011,PL,WAR,Industrials,233.0,102.0,False,,False
+GPW:TOA,TOA.WAR,Toya SA,PLTOYA000011,PL,WAR,Industrials,232.0,130.0,False,,False
+GPW:COG,COG.WAR,Cognor S.A.,PLCNTSL00014,PL,WAR,Materials,226.0,319.0,True,,False
+GPW:CRQ,CRQ.WAR,Creotech Quantum SA,PLCTHQM00018,PL,WAR,Industrials,223.0,465.0,True,,False
+GPW:BOS,BOS.WAR,Bank Ochrony Środowiska SA,PLBOS0000019,PL,WAR,Financials,221.0,30.0,False,,False
+GPW:ZEP,ZEP.WAR,Zespol Elektrowni Patnow Adamow Konin SA,PLZEPAK00012,PL,WAR,Utilities,221.0,35.0,False,,False
+GPW:WWL,WWL.WAR,WAWEL SA,PLWAWEL00013,PL,WAR,Consumer Staples,215.0,16.0,False,,False
+GPW:ENT,ENT.WAR,Enter Air S.A.,PLENTER00017,PL,WAR,Industrials,208.0,128.0,False,,False
+GPW:CLN,CLN.WAR,Celon Pharma SA,PLCLNPH00015,PL,WAR,Health Care,203.0,76.0,False,,False
+GPW:PCE,PCE.WAR,Grupa Azoty Zaklady Chemiczne Police SA,PLZCPLC00036,PL,WAR,Materials,200.0,3.0,False,,False
+GPW:ZAP,ZAP.WAR,Grupa Azoty Zaklady Azotowe Pulawy SA,PLZAPUL00057,PL,WAR,Materials,194.0,7.0,False,,False
+GPW:BST,BST.WAR,Best SA,PLBEST000010,PL,WAR,Financials,193.0,12.0,False,,False
+GPW:LWB,LWB.WAR,Lubelski Wegiel Bogdanka S.A.,PLLWBGD00016,PL,WAR,Energy,188.0,555.0,True,,False
+GPW:DCR,DCR.WAR,Decora SA,PLDECOR00013,PL,WAR,Consumer Discretionary,179.0,38.0,False,,False
+GPW:APT,APT.WAR,Apator S.A.,PLAPATR00018,PL,WAR,Industrials,176.0,55.0,False,,False
+GPW:WAS,WAS.WAR,Wasko S.A.,PLHOGA000041,PL,WAR,Communication Services,171.0,150.0,False,,False
+GPW:ACT,ACT.WAR,Action S.A.,PLACTIN00018,PL,WAR,Information Technology,164.0,106.0,False,,False
+GPW:DAT,DAT.WAR,Datawalk SA,PLPILAB00012,PL,WAR,Information Technology,162.0,244.0,True,,False
+GPW:OBL,OBL.WAR,Orzel Bialy S.A.,PLORZBL00013,PL,WAR,Industrials,160.0,0.0,False,,False
+GPW:EUR,EUR.WAR,Eurocash S.A.,PLEURCH00011,PL,WAR,Consumer Staples,156.0,320.0,True,,False
+EURONEXT:SEM,SEM.LS,Semapa,PTSEM0AM0004,PT,LS,Materials,1580.0,310.0,True,,False
+EURONEXT:EGL,EGL.LS,Mota-Engil SGPS S.A,PTMEN0AE0005,PT,LS,Industrials,1382.0,6626.0,True,,False
+EURONEXT:SNC,SNC.LS,Sonaecom SGPS,PTSNC0AM0006,PT,LS,Communication Services,893.0,3.0,False,,False
+EURONEXT:COR,COR.LS,Corticeira Amorim,PTCOR0AE0006,PT,LS,Materials,871.0,721.0,True,,False
+EURONEXT:ALTR,ALTR.LS,Altri SGPS SA,PTALT0AE0002,PT,LS,Materials,861.0,1008.0,True,,False
+EURONEXT:CTT,CTT.LS,CTT Correios de Portugal SA,PTCTT0AM0001,PT,LS,Industrials,622.0,2165.0,True,,False
+EURONEXT:IBS,IBS.LS,Ibersol SGPS,PTIBS0AM0008,PT,LS,Consumer Discretionary,421.0,181.0,False,,False
+EURONEXT:NBA,NBA.LS,Novabase SGPS,PTNBA0AM0006,PT,LS,Information Technology,267.0,6.0,False,,False
+EURONEXT:SCT,SCT.LS,Toyota Caetano,PTSCT0AP0018,PT,LS,Consumer Discretionary,245.0,0.0,False,,False
+EURONEXT:MAR,MAR.LS,Martifer SGPS S.A,PTMFR0AM0003,PT,LS,Industrials,224.0,4.0,False,,False
+EURONEXT:SCP,SCP.LS,Sporting Clube de Portugal - Futebol SAD,PTSCP0AM0001,PT,LS,Communication Services,198.0,0.0,False,,False
+EURONEXT:TDSA,TDSA.LS,Teixeira Duarte,PTTD10AM0000,PT,LS,Industrials,176.0,1514.0,True,,False
+EURONEXT:RAM,RAM.LS,Ramada Investimentos e Industria S.A,PTFRV0AE0004,PT,LS,Materials,172.0,7.0,False,,False
+EURONEXT:MCP,MCP.LS,Media Capital,PTGMC0AM0003,PT,LS,Communication Services,161.0,0.0,False,,False
+OMXSTO:ALIF_B,ALIF-B.ST,AddLife AB (publ),SE0014401378,SE,ST,Health Care,1997.0,1829.0,True,,False
+OMXSTO:EMBRAC_B,EMBRAC-B.ST,Embracer Group AB (publ),SE0023615885,SE,ST,Communication Services,1976.0,3887.0,True,,False
+OMXSTO:BILL,BILL.ST,Billerud AB,SE0000862997,SE,ST,Materials,1975.0,2768.0,True,,False
+OMXSTO:KINV_A,KINV-A.ST,Kinnevik Investment AB ser. A,SE0022060513,SE,ST,Industrials,1896.0,41.0,False,,False
+OMXSTO:BONEX,BONEX.ST,Bonesupport Holding AB,SE0009858152,SE,ST,Health Care,1881.0,6693.0,True,,False
+OMXSTO:FABG,FABG.ST,Fabege AB,SE0011166974,SE,ST,Real Estate,1876.0,3066.0,True,,False
+OMXSTO:AQ,AQ.ST,AQ Group AB,SE0022062196,SE,ST,Industrials,1861.0,1614.0,True,,False
+OMXSTO:KINV_B,KINV-B.ST,Kinnevik Investment AB ser. B,SE0022060521,SE,ST,Industrials,1779.0,5390.0,True,,False
+OMXSTO:STOR_B,STOR-B.ST,Storskogen Group AB Series B,SE0016797732,SE,ST,Industrials,1758.0,2156.0,True,,False
+OMXSTO:INTEA_B,INTEA-B.ST,Intea Fastigheter B,SE0017072259,SE,ST,Real Estate,1724.0,901.0,True,,False
+OMXSTO:ARION_SDB,ARION-SDB.ST,Arion banki hf,SE0010413567,SE,ST,Financials,1720.0,26.0,False,,False
+OMXSTO:HUSQ_B,HUSQ-B.ST,Husqvarna AB (publ),SE0001662230,SE,ST,Industrials,1701.0,3194.0,True,,False
+OMXSTO:NCC_B,NCC-B.ST,NCC AB (publ),SE0000117970,SE,ST,Industrials,1695.0,3436.0,True,,False
+OMXSTO:HUSQ_A,HUSQ-A.ST,Husqvarna AB (publ),SE0001662222,SE,ST,Industrials,1693.0,34.0,False,,False
+OMXSTO:NCC_A,NCC-A.ST,NCC AB (publ),SE0000118952,SE,ST,Industrials,1687.0,61.0,False,,False
+OMXSTO:BEIA_B,BEIA-B.ST,Beijer Alma AB (publ),SE0011090547,SE,ST,Industrials,1684.0,672.0,True,,False
+OMXSTO:ATT,ATT.ST,Attendo AB (publ),SE0007666110,SE,ST,Health Care,1663.0,2618.0,True,,False
+OMXSTO:SYSR,SYSR.ST,Systemair AB,SE0016609499,SE,ST,Industrials,1657.0,689.0,True,,False
+OMXSTO:HOFI,HOFI.ST,Hoist Finance AB,SE0006887063,SE,ST,Financials,1654.0,2133.0,True,,False
+OMXSTO:GRNG,GRNG.ST,Gränges AB (publ),SE0006288015,SE,ST,Materials,1634.0,1635.0,True,,False
+OMXSTO:CLA_B,CLA-B.ST,Cloetta AB (publ),SE0002626861,SE,ST,Consumer Staples,1630.0,1342.0,True,,False
+OMXSTO:PUBLI,PUBLI.ST,PPI PUBLIC PROPERTY INVEST,SE0028799411,SE,ST,Real Estate,1546.0,1770.0,True,,False
+OMXSTO:HACK,HACK.ST,Hacksaw,SE0025138357,SE,ST,Communication Services,1529.0,4968.0,True,,False
+OMXSTO:AMBEA,AMBEA.ST,Ambea AB,SE0009663826,SE,ST,Health Care,1469.0,2603.0,True,,False
+OMXSTO:SAGA_D,SAGA-D.ST,AB Sagax (publ),SE0009161052,SE,ST,Real Estate,1436.0,1401.0,True,,False
+OMXSTO:ALVO_SDB,ALVO-SDB.ST,Alvotech SDB,SE0025011463,SE,ST,Healthcare,1423.0,137.0,False,,False
+OMXSTO:SKIS_B,SKIS-B.ST,SkiStar AB (publ),SE0012141687,SE,ST,Consumer Discretionary,1408.0,545.0,True,,False
+OMXSTO:VITR,VITR.ST,Vitrolife AB,SE0011205202,SE,ST,Health Care,1407.0,1571.0,True,,False
+OMXSTO:PDX,PDX.ST,Paradox Interactive AB (publ),SE0008294953,SE,ST,Communication Services,1389.0,1476.0,True,,False
+OMXSTO:EPRO_B,EPRO-B.ST,Electrolux Professional AB (publ),SE0013747870,SE,ST,Industrials,1386.0,1091.0,True,,False
+OMXSTO:ALTRA,ALTRA.ST,Altra Fastigheter AB (publ),SE0011426428,SE,ST,Real Estate,1385.0,2004.0,True,,False
+OMXSTO:YUBICO,YUBICO.ST,Yubico AB,SE0015657788,SE,ST,Technology,1359.0,3190.0,True,,False
+OMXSTO:AVARDA,AVARDA.ST,AVARDA BANK,SE0025666969,SE,ST,Financial Services,1356.0,1000.0,True,,False
+OMXSTO:SILEX,SILEX.ST,Silex Microsystems AB,SE0028000190,SE,ST,Technology,1340.0,798.0,True,,False
+LSE:0RH1,0RH1.LSE,Kinnevik Investment AB ser. B,SE0015810247,SE,LSE,Industrials,1334.0,369.0,True,,True
+OMXSTO:AFRY,AFRY.ST,Afry AB,SE0005999836,SE,ST,Industrials,1319.0,1806.0,True,,False
+OMXSTO:NP3,NP3.ST,NP3 Fastigheter AB,SE0006342333,SE,ST,Real Estate,1292.0,730.0,True,,False
+OMXSTO:NCAB,NCAB.ST,NCAB Group,SE0017160773,SE,ST,Information Technology,1284.0,2283.0,True,,False
+OMXSTO:NOLA_B,NOLA-B.ST,Nolato AB (publ),SE0015962477,SE,ST,Materials,1278.0,844.0,True,,False
+OMXSTO:ATRLJ_B,ATRLJ-B.ST,Atrium Ljungberg AB (publ),SE0024320832,SE,ST,Real Estate,1260.0,1054.0,True,,False
+OMXSTO:RATO_A,RATO-A.ST,Ratos AB (publ),SE0000191090,SE,ST,Industrials,1256.0,4.0,False,,False
+OMXSTO:RATO_B,RATO-B.ST,Ratos AB (publ),SE0000111940,SE,ST,Industrials,1247.0,913.0,True,,False
+OMXSTO:NEWA_B,NEWA-B.ST,New Wave Group AB (publ),SE0020356970,SE,ST,Consumer Discretionary,1238.0,2184.0,True,,False
+OMXSTO:SCST,SCST.ST,Scandi Standard publ AB,SE0005999760,SE,ST,Consumer Staples,1228.0,593.0,True,,False
+OMXSTO:BILI_A,BILI-A.ST,Bilia AB (publ),SE0009921588,SE,ST,Consumer Discretionary,1227.0,927.0,True,,False
+OMXSTO:FPAR_D,FPAR-D.ST,FastPartner AB Series D,SE0013512514,SE,ST,Real Estate,1187.0,59.0,False,,False
+OMXSTO:BETS_B,BETS-B.ST,Betsson AB,SE0022726485,SE,ST,Consumer Discretionary,1179.0,3075.0,True,,False
+OMXSTO:ALIG,ALIG.ST,Alimak Hek Group AB,SE0007158910,SE,ST,Industrials,1156.0,668.0,True,,False
+OMXSTO:BIOG_B,BIOG-B.ST,BioGaia AB (publ),SE0017769995,SE,ST,Health Care,1150.0,1532.0,True,,False
+OMXSTO:SBB_D,SBB-D.ST,Samhaellsbyggnadsbolaget i Norden AB Series D,SE0011844091,SE,ST,Real Estate,1143.0,420.0,True,,False
+OMXSTO:MIPS,MIPS.ST,MIPS AB,SE0009216278,SE,ST,Consumer Discretionary,1117.0,3038.0,True,,False
+OMXSTO:VIT_B,VIT-B.ST,Vitec Software Group AB (publ),SE0007871363,SE,ST,Information Technology,1099.0,1956.0,True,,False
+OMXSTO:RUSTA,RUSTA.ST,Rusta AB (publ),SE0020848356,SE,ST,Consumer Cyclical,1098.0,1830.0,True,,False
+OMXSTO:MTG_B,MTG-B.ST,Modern Times Group Mtg AB,SE0018012494,SE,ST,Information Technology,1097.0,2527.0,True,,False
+OMXSTO:ACAD,ACAD.ST,AcadeMedia AB (publ),SE0007897079,SE,ST,Consumer Discretionary,1084.0,1175.0,True,,False
+OMXSTO:MTG_A,MTG-A.ST,Modern Times Group Mtg AB,SE0018012486,SE,ST,Communication Services,1083.0,0.0,False,,False
+OMXSTO:NORION,NORION.ST,Norion Bank,SE0017831795,SE,ST,Financial Services,1076.0,1755.0,True,,False
+OMXSTO:CRED_A,CRED-A.ST,Creades AB,SE0015661236,SE,ST,Industrials,1058.0,779.0,True,,False
+OMXSTO:INSTAL,INSTAL.ST,Instalco AB (publ),SE0017483506,SE,ST,Industrials,1056.0,1054.0,True,,False
+OMXSTO:INWI,INWI.ST,Inwido AB,SE0006220018,SE,ST,Industrials,1036.0,1357.0,True,,False
+OMXSTO:IVSO,IVSO.ST,Invisio Communications AB,SE0001200015,SE,ST,Industrials,1032.0,1401.0,True,,False
+OMXSTO:MILDEF,MILDEF.ST,MilDef Group AB,SE0016074249,SE,ST,Industrials,1031.0,5190.0,True,,False
+OMXSTO:VPLAY_A,VPLAY-A.ST,Viaplay Group AB Series A,SE0012324226,SE,ST,Communication Services,1003.0,0.0,False,,False
+OMXSTO:CIBUS,CIBUS.ST,Cibus Nordic Real Estate AB (publ),SE0010832204,SE,ST,Real Estate,994.0,3963.0,True,,False
+OMXSTO:SVOL_A,SVOL-A.ST,Svolder AB (publ),SE0017161441,SE,ST,Industrials,977.0,0.0,False,,False
+OMXSTO:APOTEA,APOTEA.ST,Apotea,SE0023313762,SE,ST,Healthcare,935.0,1340.0,True,,False
+OMXSTO:HANZA,HANZA.ST,Hanza AB,SE0005878543,SE,ST,Information Technology,916.0,1707.0,True,,False
+OMXSTO:SLP_B,SLP-B.ST,Swedish Logistic Property AB Series B,SE0017565476,SE,ST,Real Estate,910.0,940.0,True,,False
+OMXSTO:BOOZT,BOOZT.ST,Boozt AB,SE0009888738,SE,ST,Consumer Discretionary,899.0,1480.0,True,,False
+OMXSTO:LIAB,LIAB.ST,Lindab International AB,SE0001852419,SE,ST,Industrials,899.0,893.0,True,,False
+OMXSTO:SDIP_B,SDIP-B.ST,Sdiptech AB (publ),SE0003756758,SE,ST,Industrials,891.0,1226.0,True,,False
+OMXSTO:ARJO_B,ARJO-B.ST,Arjo AB (publ),SE0010468116,SE,ST,Health Care,889.0,794.0,True,,False
+OMXSTO:STORY_B,STORY-B.ST,Storytel AB (publ),SE0007439443,SE,ST,Communication Services,868.0,2240.0,True,,False
+OMXSTO:SVEAF_B,SVEAF-B.ST,SVEAFASTIGHETER CLASS B,SE0029856053,SE,ST,Real Estate,850.0,979.0,True,,False
+OMXSTO:TROAX,TROAX.ST,Troax Group AB,SE0012729366,SE,ST,Industrials,798.0,528.0,True,,False
+OMXSTO:INTEA_D,INTEA-D.ST,Intea Fastigheter D,SE0017072267,SE,ST,Real Estate,784.0,353.0,True,,False
+OMXSTO:HTRO,HTRO.ST,Hexatronic Group AB,SE0018040677,SE,ST,Industrials,783.0,4173.0,True,,False
+OMXSTO:SYNSAM,SYNSAM.ST,Synsam AB,SE0016829709,SE,ST,Health Care,782.0,843.0,True,,False
+OMXSTO:ANOD_B,ANOD-B.ST,Addnode Group AB (publ),SE0017885767,SE,ST,Information Technology,760.0,2033.0,True,,False
+OMXSTO:DIOS,DIOS.ST,Dios Fastigheter AB,SE0001634262,SE,ST,Real Estate,747.0,960.0,True,,False
+OMXSTO:JM,JM.ST,JM AB (publ),SE0000806994,SE,ST,Consumer Discretionary,747.0,2316.0,True,,False
+OMXSTO:ENGCON_B,ENGCON-B.ST,engcon AB Cl B,SE0017769847,SE,ST,Industrials,744.0,741.0,True,,False
+OMXSTO:MCAP,MCAP.ST,MedCap AB (publ),SE0009160872,SE,ST,Health Care,741.0,720.0,True,,False
+OMXSTO:KAR,KAR.ST,Karnov Group AB,SE0012323715,SE,ST,Industrials,717.0,805.0,True,,False
+OMXSTO:DOM,DOM.ST,Dometic Group AB (publ),SE0007691613,SE,ST,Consumer Discretionary,710.0,1516.0,True,,False
+OMXSTO:DYVOX,DYVOX.ST,Dynavox Group,SE0017105620,SE,ST,Healthcare,704.0,1338.0,True,,False
+OMXSTO:LOGI_B,LOGI-B.ST,Logistea AB Series B,SE0017131337,SE,ST,Real Estate,681.0,933.0,True,,False
+OMXSTO:VBG_B,VBG-B.ST,VBG Group AB (publ),SE0000115107,SE,ST,Industrials,664.0,511.0,True,,False
+OMXSTO:PLAZ_B,PLAZ-B.ST,Platzer Fastigheter Holding AB (publ),SE0004977692,SE,ST,Real Estate,656.0,706.0,True,,False
+OMXSTO:FPAR_A,FPAR-A.ST,FastPartner AB (publ),SE0013512506,SE,ST,Real Estate,649.0,337.0,True,,False
+OMXSTO:TRUE_B,TRUE-B.ST,Truecaller AB (publ),SE0016787071,SE,ST,Information Technology,638.0,2678.0,True,,False
+OMXSTO:ORES,ORES.ST,Investment AB Oresund,SE0008321608,SE,ST,Financials,635.0,539.0,True,,False
+OMXSTO:BERG_B,BERG-B.ST,Bergman & Beving AB (publ),SE0000101362,SE,ST,Industrials,628.0,428.0,True,,False
+OMXSTO:SVOL_B,SVOL-B.ST,Svolder AB (publ),SE0017161458,SE,ST,Industrials,605.0,779.0,True,,False
+OMXSTO:MMGR_B,MMGR-B.ST,Momentum Group AB (publ),SE0017562523,SE,ST,Industrials,599.0,361.0,True,,False
+OMXSTO:BAHN_B,BAHN-B.ST,Bahnhof AB Series B,SE0010442418,SE,ST,Communication Services,598.0,535.0,True,,False
+OMXSTO:VISC,VISC.ST,Gruvaktiebolaget Viscaria,SE0021148160,SE,ST,Basic Materials,593.0,2015.0,True,,False
+OMXSTO:XVIVO,XVIVO.ST,Xvivo Perfusion AB,SE0004840718,SE,ST,Health Care,575.0,1292.0,True,,False
+LSE:0GFE,0GFE.LSE,Embracer Group AB Series B,SE0016828511,SE,LSE,Industrials,574.0,157.0,False,,True
+LSE:0KIZ,0KIZ.LSE,New Wave Group AB ser. B,SE0000426546,SE,LSE,Industrials,564.0,48.0,False,,True
+OMXSTO:SVEAF,SVEAF.ST,Sveafastigheter,SE0022243812,SE,ST,Real Estate,559.0,979.0,True,,False
+OMXSTO:INTRUM,INTRUM.ST,Intrum Justitia AB,SE0000936478,SE,ST,Industrials,545.0,7163.0,True,,False
+OMXSTO:ALLIGO_B,ALLIGO-B.ST,Alligo AB Series B,SE0009922305,SE,ST,Industrials,538.0,128.0,False,,False
+OMXSTO:RAY_B,RAY-B.ST,RaySearch Laboratories AB (publ),SE0000135485,SE,ST,Health Care,537.0,1882.0,True,,False
+OMXSTO:GOTL_A,GOTL-A.ST,Gotland Rederi AB Series A,SE0000105371,SE,ST,Industrials,526.0,1.0,False,,False
+OMXSTO:EMIL_B,EMIL-B.ST,Fastighetsbolaget Emilshus AB,SE0016785786,SE,ST,Real Estate,516.0,106.0,False,,False
+OMXSTO:GOTL_B,GOTL-B.ST,Gotland Rederi AB Series B,SE0000105397,SE,ST,Industrials,513.0,3.0,False,,False
+OMXSTO:RVRC,RVRC.ST,RVRC Holding AB,SE0015962485,SE,ST,Consumer Discretionary,508.0,948.0,True,,False
+OMXSTO:MORROW,MORROW.ST,Morrow Bank,SE0026852725,SE,ST,Financial Services,506.0,531.0,True,,False
+OMXSTO:HEM,HEM.ST,Hemnet Group AB,SE0015671995,SE,ST,Communication Services,499.0,2880.0,True,,False
+OMXSTO:VPLAY_B,VPLAY-B.ST,Viaplay Group AB (publ),SE0012116390,SE,ST,Communication Services,496.0,643.0,True,,False
+OMXSTO:STEF_B,STEF-B.ST,Stendörren Fastigheter AB (publ),SE0006543344,SE,ST,Real Estate,492.0,131.0,False,,False
+OMXSTO:ACAST,ACAST.ST,Acast AB,SE0015960935,SE,ST,Communication Services,490.0,746.0,True,,False
+OMXSTO:NYAB,NYAB.ST,NYAB AB,SE0022242434,SE,ST,Industrials,484.0,478.0,True,,False
+OMXSTO:BTS_B,BTS-B.ST,BTS Group AB (publ),SE0000805426,SE,ST,Industrials,469.0,402.0,True,,False
+OMXSTO:EGTX,EGTX.ST,Egetis Therapeutics AB (publ),SE0003815604,SE,ST,Health Care,465.0,1299.0,True,,False
+OMXSTO:NMAN,NMAN.ST,Nederman Holding AB,SE0011204510,SE,ST,Industrials,457.0,246.0,True,,False
+OMXSTO:KARNEL_B,KARNEL-B.ST,Karnell,SE0017832173,SE,ST,Industrials,441.0,724.0,True,,False
+OMXSTO:SIVE,SIVE.ST,Sivers IMA Holding AB,SE0003917798,SE,ST,Information Technology,437.0,13398.0,True,,False
+OMXSTO:NOTE,NOTE.ST,NOTE AB,SE0001161654,SE,ST,Information Technology,436.0,1138.0,True,,False
+OMXSTO:CEVI,CEVI.ST,CellaVision AB,SE0000683484,SE,ST,Health Care,434.0,387.0,True,,False
+OMXSTO:HAYPP,HAYPP.ST,Haypp Grp Ab,SE0016829469,SE,ST,Consumer Staples,431.0,265.0,True,,False
+OMXSTO:COOR,COOR.ST,COOR Service Management AB,SE0007158829,SE,ST,Industrials,429.0,515.0,True,,False
+OMXSTO:PRISMA,PRISMA.ST,Prisma Properties,SE0022062055,SE,ST,Real Estate,428.0,200.0,False,,False
+OMXSTO:FMM_B,FMM-B.ST,FM Mattsson Mora Group AB (publ),SE0018040883,SE,ST,Consumer Discretionary,423.0,166.0,False,,False
+OMXSTO:EPEN,EPEN.ST,Ependion AB,SE0000671711,SE,ST,Consumer Discretionary,419.0,99.0,False,,False
+OMXSTO:HNSA,HNSA.ST,Hansa Biopharma AB,SE0002148817,SE,ST,Health Care,415.0,1706.0,True,,False
+OMXSTO:SBB_B,SBB-B.ST,Samhällsbyggnadsbolaget i Norden AB (publ),SE0009554454,SE,ST,Real Estate,403.0,2046.0,True,,False
+OMXSTO:BHG,BHG.ST,BHG Group AB (publ),SE0010948588,SE,ST,Information Technology,401.0,732.0,True,,False
+OMXSTO:ZZ_B,ZZ-B.ST,Zinzino AB Series B,SE0002480442,SE,ST,Consumer Staples,400.0,617.0,True,,False
+OMXSTO:EAST,EAST.ST,Eastnine AB (publ),SE0022050183,SE,ST,Real Estate,394.0,332.0,True,,False
+OMXSTO:OVZON,OVZON.ST,Ovzon AB,SE0010948711,SE,ST,Communication Services,379.0,1242.0,True,,False
+OMXSTO:FLAT_B,FLAT-B.ST,Flat Capital AB Series B,SE0016609846,SE,ST,Industrials,376.0,218.0,True,,False
+OMXSTO:LINC,LINC.ST,Linc AB,SE0015949433,SE,ST,Industrials,370.0,241.0,True,,False
+OMXSTO:JOMA,JOMA.ST,John Mattson Fastighetsforetagen AB,SE0012481364,SE,ST,Real Estate,361.0,83.0,False,,False
+OMXSTO:NP3_PREF,NP3-PREF.ST,NP3 Fastigheter AB (publ),SE0010820514,SE,ST,Real Estate,359.0,341.0,True,,False
+OMXSTO:TRAC_B,TRAC-B.ST,AB Traction,SE0000391716,SE,ST,Industrials,354.0,31.0,False,,False
+OMXSTO:ENITY,ENITY.ST,Enity,SE0025011554,SE,ST,Financial Services,354.0,857.0,True,,False
+OMXSTO:ITAB,ITAB.ST,ITAB Shop Concept AB ser. B,SE0015962097,SE,ST,Industrials,349.0,268.0,True,,False
+OMXSTO:BMAX,BMAX.ST,Byggmax Group AB,SE0003303627,SE,ST,Consumer Discretionary,344.0,650.0,True,,False
+OMXSTO:IDUN_B,IDUN-B.ST,Idun Industrier AB Series B,SE0013512464,SE,ST,Industrials,338.0,113.0,False,,False
+OMXSTO:HEBA_B,HEBA-B.ST,HEBA Fastighets AB (publ),SE0017911480,SE,ST,Real Estate,334.0,390.0,True,,False
+OMXSTO:SFAST,SFAST.ST,Stenhus Fastigheter I Norden AB,SE0014956819,SE,ST,Real Estate,331.0,115.0,False,,False
+OMXSTO:PACT,PACT.ST,Proact IT Group AB,SE0015961222,SE,ST,Information Technology,326.0,566.0,True,,False
+OMXSTO:LIME,LIME.ST,Lime Technologies AB (publ),SE0011870195,SE,ST,Information Technology,325.0,577.0,True,,False
+OMXSTO:NIVI_B,NIVI-B.ST,Nivika Fastigheter AB Series B,SE0017083272,SE,ST,Real Estate,313.0,135.0,False,,False
+OMXSTO:HUM,HUM.ST,Humana AB (publ),SE0008040653,SE,ST,Health Care,303.0,535.0,True,,False
+OMXSTO:NREST,NREST.ST,Nordrest Holding AB (publ),SE0022088217,SE,ST,Consumer Cyclical,301.0,260.0,True,,False
+OMXSTO:SF,SF.ST,Stillfront Group AB (publ),SE0015346135,SE,ST,Communication Services,297.0,722.0,True,,False
+OMXSTO:MEKO,MEKO.ST,Mekonomen AB,SE0002110064,SE,ST,Consumer Discretionary,297.0,354.0,True,,False
+OMXSTO:TEQ,TEQ.ST,Teqnion AB,SE0012308088,SE,ST,Industrials,296.0,213.0,True,,False
+OMXSTO:REJL_B,REJL-B.ST,Rejlers AB (publ),SE0000123671,SE,ST,Industrials,291.0,485.0,True,,False
+OMXSTO:TRIAN_B,TRIAN-B.ST,Fastighets AB Trianon (publ),SE0018013658,SE,ST,Real Estate,290.0,31.0,False,,False
+OMXSTO:KNOW,KNOW.ST,Know IT AB,SE0000421273,SE,ST,Information Technology,288.0,212.0,True,,False
+OMXSTO:SVED_B,SVED-B.ST,Svedbergs i Dalstorp AB (publ),SE0000407991,SE,ST,Consumer Discretionary,282.0,198.0,False,,False
+OMXSTO:SECARE,SECARE.ST,Swedencare publ AB,SE0015988167,SE,ST,Health Care,281.0,527.0,True,,False
+OMXSTO:DUNI,DUNI.ST,Duni AB,SE0000616716,SE,ST,Consumer Discretionary,278.0,439.0,True,,False
+OMXSTO:VICO,VICO.ST,Vicore Pharma Holding AB (publ),SE0007577895,SE,ST,Health Care,278.0,833.0,True,,False
+OMXSTO:SMCRT,SMCRT.ST,SmartCraft Group AB (publ),SE0027597691,SE,ST,Technology,274.0,36.0,False,,False
+OMXSTO:SUS,SUS.ST,Surgical Science Sweden AB,SE0014428512,SE,ST,Health Care,259.0,700.0,True,,False
+OMXSTO:BESQAB,BESQAB.ST,Besqab,SE0010547786,SE,ST,Real Estate,258.0,70.0,False,,False
+OMXSTO:HUMBLE,HUMBLE.ST,Humble Group AB,SE0006261046,SE,ST,Consumer Staples,247.0,164.0,False,,False
+OMXSTO:BRIN_B,BRIN-B.ST,Brinova Fastigheter AB (publ),SE0008347652,SE,ST,Real Estate,241.0,24.0,False,,False
+OMXSTO:XANO_B,XANO-B.ST,XANO Industri AB (publ),SE0018014151,SE,ST,Industrials,238.0,26.0,False,,False
+OMXSTO:ALM_PREF,ALM-PREF.ST,ALM Equity AB Pfd.,SE0004109627,SE,ST,Real Estate,235.0,148.0,False,,False
+OMXSTO:KFAST_B,KFAST-B.ST,K-Fast Holding AB (publ),SE0016101679,SE,ST,Real Estate,230.0,40.0,False,,False
+OMXSTO:ORRON,ORRON.ST,Orrön Energy AB (publ),SE0000825820,SE,ST,Utilities,229.0,654.0,True,,False
+OMXSTO:CORE_B,CORE-B.ST,Corem Property Group AB (publ),SE0010714287,SE,ST,Real Estate,228.0,627.0,True,,False
+OMXSTO:KABE_B,KABE-B.ST,KABE Group AB (publ.),SE0000107724,SE,ST,Consumer Discretionary,228.0,79.0,False,,False
+OMXSTO:ELTEL,ELTEL.ST,Eltel AB,SE0006509949,SE,ST,Industrials,221.0,138.0,False,,False
+OMXSTO:GOMX,GOMX.ST,GomSpace Group AB,SE0008348304,SE,ST,Industrials,220.0,342.0,True,,False
+OMXSTO:BONAV_B,BONAV-B.ST,Bonava AB (publ),SE0008091581,SE,ST,Real Estate,217.0,279.0,True,,False
+OMXSTO:CORE_PREF,CORE-PREF.ST,Corem Property Group AB (publ),SE0010714311,SE,ST,Real Estate,217.0,260.0,True,,False
+OMXSTO:BONAV_A,BONAV-A.ST,Bonava AB (publ),SE0008091573,SE,ST,Real Estate,216.0,1.0,False,,False
+OMXSTO:NEOBO,NEOBO.ST,NEOBO FASTIGHETER,SE0005034550,SE,ST,Real Estate,213.0,413.0,True,,False
+OMXSTO:STIL,STIL.ST,Stille AB,SE0000998650,SE,ST,Health Care,211.0,129.0,False,,False
+OMXSTO:VNV,VNV.ST,VNV Global AB,SE0014428835,SE,ST,Industrials,211.0,288.0,True,,False
+OMXSTO:AGROUP,AGROUP.ST,Arlandastad Group AB,SE0016276851,SE,ST,Real Estate,210.0,35.0,False,,False
+OMXSTO:DUST,DUST.ST,Dustin Group AB,SE0006625471,SE,ST,Consumer Discretionary,207.0,107.0,False,,False
+OMXSTO:VOLO,VOLO.ST,Volati AB,SE0009143662,SE,ST,Financials,201.0,159.0,False,,False
+OMXSTO:VERT_B,VERT-B.ST,Vertiseit AB Series B,SE0012481133,SE,ST,Information Technology,196.0,16.0,False,,False
+OMXSTO:VSSAB_B,VSSAB-B.ST,Viking Supply Ships AB (publ),SE0010820613,SE,ST,Industrials,194.0,18.0,False,,False
+OMXSTO:FAG,FAG.ST,Fagerhult AB,SE0010048884,SE,ST,Industrials,194.0,365.0,True,,False
+OMXSTO:ELAN_B,ELAN-B.ST,Elanders AB (publ),SE0000119299,SE,ST,Industrials,187.0,30.0,False,,False
+OMXSTO:KEOC,KEOC.ST,Keo Capital AB (publ),SE0008374383,SE,ST,Technology,185.0,455.0,True,,False
+OMXSTO:SFAB,SFAB.ST,Solid FAB,SE0017082548,SE,ST,Financials,182.0,168.0,False,,False
+OMXSTO:ABSO,ABSO.ST,Absolent Group AB,SE0006256558,SE,ST,Industrials,177.0,22.0,False,,False
+OMXSTO:MSON_A,MSON-A.ST,Midsona AB (publ),SE0000565210,SE,ST,Consumer Staples,170.0,0.0,False,,False
+OMXSTO:NANEXA,NANEXA.ST,Nanexa AB,SE0007074166,SE,ST,Health Care,168.0,634.0,True,,False
+OMXSTO:SEYE,SEYE.ST,Smart Eye AB,SE0009268279,SE,ST,Information Technology,163.0,905.0,True,,False
+OMXSTO:MSAB_B,MSAB-B.ST,Micro Systemation AB (publ),SE0000526626,SE,ST,Information Technology,162.0,216.0,True,,False
+OMXSTO:CTT,CTT.ST,CTT Systems AB,SE0000418923,SE,ST,Industrials,162.0,56.0,False,,False
+OMXSTO:BULTEN,BULTEN.ST,Bulten AB,SE0003849223,SE,ST,Consumer Discretionary,161.0,368.0,True,,False
+OMXSTO:RUG,RUG.ST,Rugvista Group AB,SE0015659834,SE,ST,Consumer Discretionary,159.0,109.0,False,,False
+OMXSTO:VEFAB,VEFAB.ST,Vef AB,SE0016128151,SE,ST,Industrials,159.0,138.0,False,,False
+OMXSTO:KJELL,KJELL.ST,Kjell Group AB,SE0016797591,SE,ST,Consumer Discretionary,158.0,286.0,True,,False
+OMXSTO:INISS_B,INISS-B.ST,Inission AB (publ),SE0016275069,SE,ST,Industrials,156.0,199.0,False,,False
+OMXSTO:LYKO_A,LYKO-A.ST,Lyko Group A,SE0010468918,SE,ST,Consumer Staples,156.0,67.0,False,,False
+OMXSTO:CARA,CARA.ST,Carasent ASA,SE0023261599,SE,ST,Healthcare,156.0,143.0,False,,False
+OMXSTO:SIVI,SIVI.ST,Siljansvik AB (publ),SE0000201253,SE,ST,Utilities,155.0,22.0,False,,False
