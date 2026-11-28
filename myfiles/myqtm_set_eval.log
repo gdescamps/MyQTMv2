@@ -1,0 +1,132 @@
+93 mois, 2018-12 → 2026-09
+corrélation de rang mensuelle avec le rendement du mois suivant (moyenne ; t)
+            2019-23  2024-26  ensemble    t
+pred_set      -0.01     0.03      0.00 0.05
+pred_mom6n     0.01     0.00      0.01 0.30
+mom6           0.02     0.00      0.01 0.56
+
+=== sans limitation — univers équipondéré : Sharpe 2019-23 0.80, 2024-26 1.30, ensemble 0.93, 17.8 %/an, DD -36.6 %
+
+sharpe_2019_23
+allocation                          inverse volatilité                égal               
+top                                                 10   20   30   40   10   20   30   40
+classement                                                                               
+modèle ensemble                                   0.36 0.30 0.33 0.30 0.40 0.29 0.31 0.29
+ensemble parmi les 100 plus grosses               0.57 0.43 0.62 0.59 0.56 0.45 0.62 0.58
+ensemble parmi les 50 plus grosses                0.32 0.63 0.67 0.78 0.35 0.66 0.68 0.78
+ensemble + XGBoost futurs leaders                 0.51 0.39 0.45 0.40 0.49 0.40 0.47 0.41
+XGBoost futurs leaders                            0.91 0.86 0.76 0.81 0.89 0.84 0.74 0.79
+momentum 6 mois                                   0.78 0.89 0.87 0.86 0.77 0.87 0.86 0.84
+grosses capitalisations                           0.95 0.95 0.86 0.83 0.91 0.97 0.89 0.85
+
+sharpe_2024_26
+allocation                          inverse volatilité                égal               
+top                                                 10   20   30   40   10   20   30   40
+classement                                                                               
+modèle ensemble                                   1.04 1.02 1.04 1.02 1.17 1.10 1.07 1.05
+ensemble parmi les 100 plus grosses               0.82 0.95 1.03 0.95 0.94 1.00 1.04 1.00
+ensemble parmi les 50 plus grosses                1.08 1.21 1.22 1.39 1.15 1.27 1.32 1.43
+ensemble + XGBoost futurs leaders                 1.33 1.24 1.22 1.17 1.17 1.15 1.24 1.22
+XGBoost futurs leaders                            1.17 0.97 0.85 0.84 1.21 1.06 0.94 0.94
+momentum 6 mois                                   1.13 0.84 0.80 0.76 1.25 0.98 0.95 0.88
+grosses capitalisations                           1.01 1.57 1.49 1.41 0.98 1.42 1.38 1.38
+
+sharpe
+allocation                          inverse volatilité                égal               
+top                                                 10   20   30   40   10   20   30   40
+classement                                                                               
+modèle ensemble                                   0.56 0.51 0.53 0.50 0.63 0.53 0.53 0.51
+ensemble parmi les 100 plus grosses               0.65 0.60 0.75 0.70 0.68 0.63 0.75 0.71
+ensemble parmi les 50 plus grosses                0.56 0.81 0.85 0.96 0.61 0.86 0.89 0.99
+ensemble + XGBoost futurs leaders                 0.78 0.65 0.68 0.64 0.73 0.65 0.72 0.67
+XGBoost futurs leaders                            1.01 0.90 0.79 0.82 1.02 0.93 0.82 0.85
+momentum 6 mois                                   0.93 0.86 0.84 0.82 0.98 0.91 0.89 0.85
+grosses capitalisations                           0.97 1.14 1.04 0.99 0.94 1.12 1.05 1.01
+
+rendement_an_pct
+allocation                          inverse volatilité                    égal                  
+top                                                 10    20    30    40    10    20    30    40
+classement                                                                                      
+modèle ensemble                                  12.23 10.27 10.55  9.66 14.99 11.17 11.03 10.27
+ensemble parmi les 100 plus grosses              12.66 10.81 13.54 11.91 14.38 12.28 14.56 13.08
+ensemble parmi les 50 plus grosses               10.41 14.32 13.98 15.51 12.39 16.59 16.20 17.56
+ensemble + XGBoost futurs leaders                19.24 13.77 13.88 12.08 18.73 15.19 16.28 14.28
+XGBoost futurs leaders                           34.18 24.67 18.27 17.84 36.50 27.83 21.36 20.88
+momentum 6 mois                                  33.75 25.41 21.51 18.77 38.42 29.48 25.83 22.25
+grosses capitalisations                          20.27 19.80 16.67 15.68 22.02 22.09 18.72 17.68
+
+max_dd_pct
+allocation                          inverse volatilité                        égal                     
+top                                                 10     20     30     40     10     20     30     40
+classement                                                                                             
+modèle ensemble                                 -48.26 -47.39 -49.77 -48.74 -48.84 -51.55 -51.47 -50.47
+ensemble parmi les 100 plus grosses             -41.35 -35.75 -33.79 -33.37 -44.91 -36.81 -34.44 -34.02
+ensemble parmi les 50 plus grosses              -39.55 -32.63 -30.79 -29.93 -40.44 -33.83 -32.78 -30.99
+ensemble + XGBoost futurs leaders               -43.84 -40.74 -38.92 -37.49 -47.09 -42.83 -39.10 -38.25
+XGBoost futurs leaders                          -33.31 -30.66 -28.56 -28.18 -34.30 -31.14 -31.02 -30.30
+momentum 6 mois                                 -42.39 -34.01 -31.45 -29.96 -43.77 -36.57 -34.80 -32.28
+grosses capitalisations                         -31.68 -28.09 -28.96 -29.78 -37.88 -29.28 -30.10 -30.91
+
+=== risk-off + garde-fous macro — univers équipondéré : Sharpe 2019-23 1.18, 2024-26 1.30, ensemble 1.22, 14.2 %/an, DD -14.3 %
+
+sharpe_2019_23
+allocation                          inverse volatilité                égal               
+top                                                 10   20   30   40   10   20   30   40
+classement                                                                               
+modèle ensemble                                   0.53 0.59 0.66 0.56 0.54 0.51 0.59 0.51
+ensemble parmi les 100 plus grosses               1.12 0.76 0.98 0.95 1.05 0.77 0.95 0.90
+ensemble parmi les 50 plus grosses                0.68 1.02 1.10 1.14 0.70 1.04 1.12 1.15
+ensemble + XGBoost futurs leaders                 0.64 0.50 0.61 0.58 0.62 0.51 0.59 0.55
+XGBoost futurs leaders                            0.82 0.70 0.61 0.69 0.80 0.69 0.63 0.68
+momentum 6 mois                                   0.56 0.67 0.63 0.67 0.53 0.67 0.63 0.68
+grosses capitalisations                           1.39 1.34 1.14 1.17 1.39 1.39 1.20 1.21
+
+sharpe_2024_26
+allocation                          inverse volatilité                égal               
+top                                                 10   20   30   40   10   20   30   40
+classement                                                                               
+modèle ensemble                                   0.83 0.85 0.89 0.88 0.97 0.93 0.91 0.89
+ensemble parmi les 100 plus grosses               0.60 0.80 0.90 0.81 0.70 0.81 0.87 0.83
+ensemble parmi les 50 plus grosses                0.96 1.15 1.16 1.42 1.00 1.18 1.21 1.38
+ensemble + XGBoost futurs leaders                 1.11 1.02 1.01 0.99 0.92 0.91 1.02 1.02
+XGBoost futurs leaders                            1.06 0.83 0.72 0.70 1.09 0.90 0.80 0.80
+momentum 6 mois                                   0.95 0.69 0.64 0.58 1.06 0.80 0.77 0.69
+grosses capitalisations                           0.86 1.64 1.59 1.47 0.82 1.37 1.35 1.33
+
+sharpe
+allocation                          inverse volatilité                égal               
+top                                                 10   20   30   40   10   20   30   40
+classement                                                                               
+modèle ensemble                                   0.64 0.69 0.75 0.68 0.70 0.67 0.71 0.66
+ensemble parmi les 100 plus grosses               0.89 0.77 0.95 0.89 0.89 0.79 0.91 0.87
+ensemble parmi les 50 plus grosses                0.80 1.07 1.12 1.25 0.82 1.09 1.15 1.24
+ensemble + XGBoost futurs leaders                 0.81 0.69 0.76 0.73 0.74 0.66 0.76 0.73
+XGBoost futurs leaders                            0.90 0.74 0.65 0.68 0.91 0.77 0.69 0.72
+momentum 6 mois                                   0.73 0.65 0.61 0.61 0.77 0.70 0.67 0.66
+grosses capitalisations                           1.13 1.46 1.32 1.29 1.10 1.37 1.26 1.25
+
+rendement_an_pct
+allocation                          inverse volatilité                    égal                  
+top                                                 10    20    30    40    10    20    30    40
+classement                                                                                      
+modèle ensemble                                  10.54 10.25 10.55  9.04 12.35 10.67 10.71  9.45
+ensemble parmi les 100 plus grosses              12.03  9.21 10.80  9.52 13.28 10.31 11.51 10.36
+ensemble parmi les 50 plus grosses               10.06 11.83 11.65 12.31 11.29 13.59 13.52 13.95
+ensemble + XGBoost futurs leaders                15.12 10.92 11.47 10.40 14.56 11.70 12.89 11.78
+XGBoost futurs leaders                           25.60 16.44 12.04 11.84 27.26 18.68 14.57 14.16
+momentum 6 mois                                  21.07 15.18 12.31 10.88 23.89 17.99 15.25 13.36
+grosses capitalisations                          16.55 15.94 12.81 12.27 18.51 17.84 14.36 13.78
+
+max_dd_pct
+allocation                          inverse volatilité                        égal                     
+top                                                 10     20     30     40     10     20     30     40
+classement                                                                                             
+modèle ensemble                                 -30.12 -21.38 -18.53 -18.66 -32.31 -29.15 -26.42 -25.43
+ensemble parmi les 100 plus grosses             -18.45 -17.33 -15.70 -15.47 -19.55 -19.07 -18.78 -18.09
+ensemble parmi les 50 plus grosses              -17.45 -16.59 -14.76 -12.43 -18.92 -19.36 -17.35 -14.99
+ensemble + XGBoost futurs leaders               -29.30 -24.09 -19.44 -18.81 -29.50 -26.28 -22.04 -21.29
+XGBoost futurs leaders                          -32.75 -29.85 -25.71 -22.98 -32.98 -30.12 -27.70 -24.68
+momentum 6 mois                                 -38.13 -34.01 -29.30 -23.36 -38.60 -34.28 -30.25 -26.80
+grosses capitalisations                         -17.43 -12.94 -11.51 -11.34 -21.90 -16.13 -13.85 -12.70
+
+rotation annuelle (×) : {'XGBoost futurs leaders': 6.1, 'ensemble + XGBoost futurs leaders': 8.3, 'ensemble parmi les 100 plus grosses': 7.2, 'ensemble parmi les 50 plus grosses': 5.0, 'grosses capitalisations': 0.9, 'modèle ensemble': 9.5, 'momentum 6 mois': 5.5}

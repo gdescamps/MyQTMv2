@@ -1,0 +1,12 @@
+candidats NYSE + NASDAQ avec cours : 21652
+5109 titres retenus, 7258 séances 1998-01-02 → 2026-11-09
+capitalisation : 343 décisions, 1998-03 → 2026-09
+
+part (%) des 50 titres les plus échangés sans capitalisation connue, par année :
+Traceback (most recent call last):
+  File "/home/greg/data_local/code/MyQTMv2_dev/myfiles/myqtm_index_long.py", line 174, in <module>
+    main()
+  File "/home/greg/data_local/code/MyQTMv2_dev/myfiles/myqtm_index_long.py", line 166, in main
+    print((100 * cover).round(0).astype(int).to_dict())
+          ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'list' object has no attribute 'round'. Did you mean: 'count'?

@@ -2379,7 +2379,8 @@ Mais ajoute un frais standard pour pénaliser le rééquilibrage du portefeuille
 Simplement pour trouver déjà le meilleur compromis de la fréquence de mise à jour du portefeuille 
 
 
+-----------------
 
+1. normaliser le score de confiance de chaque modèle de la même manière 
 
-redonne moi les resultats de l'oracle en daily 
-pour le top 1 ou top10
+2. Tentez de débruiter uniquement. Les features du modèle sur les zones clés de détection des tendances haussières.

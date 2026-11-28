@@ -1,0 +1,58 @@
+2661 titres NASDAQ hors financières ; 343 décisions 1998-03 → 2026-09
+
+--- univers 100 équipondéré
+                 limitation                         signal  exposition_moy_pct  sharpe_2000-09  sharpe_2010-18  sharpe_2019-26  sharpe_2000-26  rendement_an_pct  max_dd_pct  volatilité_pct
+            sans limitation                              —              100.00            0.27            0.90            0.94            0.60             11.28      -54.69           22.36
+risk-off (formule complète)            univers équipondéré               68.73            0.34            0.75            0.95            0.67              7.58      -25.27           12.05
+risk-off + garde-fous macro            univers équipondéré               67.44            0.38            0.75            1.10            0.73              8.29      -25.27           11.95
+risk-off (formule complète) univers pondéré capitalisation               67.22            0.51            0.68            0.89            0.68              7.53      -24.08           11.75
+risk-off + garde-fous macro univers pondéré capitalisation               65.55            0.61            0.68            1.07            0.77              8.51      -24.08           11.56
+
+--- univers 100 pondéré capitalisation (≈ Nasdaq-100)
+                 limitation                         signal  exposition_moy_pct  sharpe_2000-09  sharpe_2010-18  sharpe_2019-26  sharpe_2000-26  rendement_an_pct  max_dd_pct  volatilité_pct
+            sans limitation                              —              100.00            0.08            0.93            1.02            0.56             10.70      -64.69           23.20
+risk-off (formule complète)            univers équipondéré               68.73            0.09            0.80            1.12            0.69              8.41      -32.87           13.10
+risk-off + garde-fous macro            univers équipondéré               67.44            0.11            0.80            1.25            0.74              9.07      -32.87           12.99
+risk-off (formule complète) univers pondéré capitalisation               67.22            0.29            0.75            1.10            0.72              8.46      -18.33           12.49
+risk-off + garde-fous macro univers pondéré capitalisation               65.55            0.33            0.75            1.28            0.79              9.29      -17.63           12.30
+
+--- top 20, inverse volatilité (rotation 1.00×/an)
+                 limitation                         signal  exposition_moy_pct  sharpe_2000-09  sharpe_2010-18  sharpe_2019-26  sharpe_2000-26  rendement_an_pct  max_dd_pct  volatilité_pct
+            sans limitation                              —              100.00            0.12            1.02            1.11            0.64             11.02      -55.59           19.49
+risk-off (formule complète)            univers équipondéré               68.73            0.23            0.87            1.26            0.79              8.43      -23.05           11.09
+risk-off + garde-fous macro            univers équipondéré               67.44            0.23            0.87            1.39            0.84              8.90      -23.05           11.01
+risk-off (formule complète) univers pondéré capitalisation               67.22            0.40            0.83            1.25            0.82              8.48      -15.96           10.71
+risk-off + garde-fous macro univers pondéré capitalisation               65.55            0.41            0.83            1.42            0.87              9.01      -15.96           10.57
+
+--- top 20, égal (rotation 0.74×/an)
+                 limitation                         signal  exposition_moy_pct  sharpe_2000-09  sharpe_2010-18  sharpe_2019-26  sharpe_2000-26  rendement_an_pct  max_dd_pct  volatilité_pct
+            sans limitation                              —              100.00            0.11            1.00            1.10            0.61             11.73      -63.66           22.43
+risk-off (formule complète)            univers équipondéré               68.73            0.22            0.87            1.19            0.77              9.30      -29.09           12.78
+risk-off + garde-fous macro            univers équipondéré               67.44            0.22            0.87            1.32            0.81              9.86      -29.09           12.68
+risk-off (formule complète) univers pondéré capitalisation               67.22            0.40            0.83            1.16            0.80              9.33      -17.53           12.19
+risk-off + garde-fous macro univers pondéré capitalisation               65.55            0.40            0.83            1.33            0.86             10.00      -16.54           12.03
+
+composition top 20 inverse volatilité, fin 2026-10
+symbol  cap_Md  vol63_pct  poids_pct
+  COST  448.90      18.10       9.90
+  AAPL 5071.10      18.80       9.50
+  MSFT 3889.80      21.50       8.30
+   WMT  988.00      28.00       6.40
+  AMZN 2620.50      28.10       6.40
+   TXN  276.80      32.00       5.60
+  GOOG 3424.60      33.00       5.40
+ GOOGL 3444.60      34.30       5.20
+  CSCO  416.70      34.70       5.10
+  NVDA 4991.40      35.60       5.00
+  TSLA 1415.30      39.70       4.50
+  AVGO 1590.00      39.90       4.50
+  META 1578.10      43.40       4.10
+  AMAT  311.70      52.60       3.40
+    MU 1013.00      55.00       3.30
+  LRCX  301.50      58.30       3.10
+   AMD  835.40      60.20       3.00
+  PANW  272.20      62.50       2.90
+  PLTR  473.10      76.00       2.40
+  INTC  335.60      85.60       2.10
+
+exposition risk-off + garde-fous macro au 2026-10-30 : 100 %

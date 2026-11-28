@@ -1,0 +1,630 @@
+articles : 437043 (titre, article), 155 titres, 2020-08-31 20:54:00 → 2026-11-13 18:19:51
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:71: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b["date"] = b["start"] + pd.Timedelta(hours=1)
+/home/greg/data_local/code/MyQTMv2_dev/src/portefolio_strategy/myqtm/hourly.py:72: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+  b.loc[b["start"].dt.strftime("%H:%M") == "15:30", "date"] = b["start"] + pd.Timedelta(minutes=30)
+features horaires : 1536701 lignes (1036692 membres), 157 titres, 386 colonnes, 2020-11-19 13:30:00 → 2026-11-12 16:00:00 ; barres avec ≥ 1 article : 13.7%

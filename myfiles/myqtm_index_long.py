@@ -96,8 +96,8 @@ def build():
     print(f"{m['symbol'].nunique()} titres retenus, {len(opens)} séances {opens.index[0]:%Y-%m-%d} → {opens.index[-1]:%Y-%m-%d}", flush=True)
 
 
-def decisions(m, days, col):
-    """Chaque fin de mois : les 500 premiers titres cotés selon `col` → lignes (date, entry, exit, symbol, …)."""
+def decisions(m, days, col, size=500, min_n=400):
+    """Chaque fin de mois : les `size` premiers titres cotés selon `col` → lignes (date, entry, exit, symbol, …)."""
     last = pd.Series(days, index=days).groupby(days.to_period("M")).last()
     me = {str(k): v for k, v in last.iloc[:-1].items()}
     pos = {d: i for i, d in enumerate(days)}
@@ -111,8 +111,8 @@ def decisions(m, days, col):
         g = g[(d - g["last"]).dt.days <= 7]
         if col == "cap":                                    # rotation minimale : écarte les capitalisations aberrantes
             g = g[g["us_known"] & (g["dvx"] * 252 / g["cap"] >= PC.UNIVERSE_MIN_TURNOVER) & ~g["symbol"].isin(EXCLUDE)]
-        g = g.nlargest(500, col)
-        if len(g) < 400:
+        g = g.nlargest(size, col)
+        if len(g) < min_n:
             continue
         rows.append(g.assign(date=d, entry=days[pos[d] + 1], exit=days[pos[nxt] + 1]))
     return pd.concat(rows, ignore_index=True)
