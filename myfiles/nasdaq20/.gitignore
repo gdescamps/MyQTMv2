@@ -1,0 +1,3 @@
+# régénérables : python myfiles/nasdaq20/count_news.py puis prepare_data.py [--download]
+/data/
+/news/

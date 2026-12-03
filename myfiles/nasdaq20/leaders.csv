@@ -1,0 +1,21 @@
+,name,mean_rank,rank_2016,rank_now,cap_now_bn
+AAPL,Apple Inc.,1.2,1.0,1.0,5246.0
+MSFT,Microsoft Corporation,2.4,3.0,2.0,3670.0
+GOOGL,Alphabet Inc Class A,3.4,2.0,4.0,3401.0
+AMZN,Amazon.com Inc,3.9,4.0,5.0,2777.0
+META,Meta Platforms Inc.,5.8,5.0,7.0,1618.0
+NVDA,NVIDIA Corporation,8.5,21.0,3.0,3655.0
+AVGO,Broadcom Inc,11.1,17.0,8.0,1526.0
+CSCO,Cisco Systems Inc,11.6,8.0,16.0,387.0
+PEP,PepsiCo Inc,13.1,9.0,26.0,198.0
+NFLX,Netflix Inc,14.6,23.0,22.0,256.0
+COST,Costco Wholesale Corp,14.9,19.0,14.0,488.0
+ASML,ASML Holding N.V. New York Registry Shares,15.5,28.0,13.0,508.0
+TSLA,Tesla Inc,15.5,39.0,9.0,1416.0
+INTC,Intel Corporation,16.1,6.0,17.0,305.0
+AMGN,Amgen Inc,18.5,10.0,20.0,259.0
+TXN,Texas Instruments Incorporated,19.4,16.0,19.0,260.0
+ADBE,Adobe Inc.,19.5,25.0,53.0,93.0
+QCOM,Qualcomm Incorporated,19.6,12.0,27.0,192.0
+CMCSA,Comcast Corp,19.8,7.0,52.0,93.0
+TMUS,T-Mobile US Inc,22.9,27.0,31.0,182.0

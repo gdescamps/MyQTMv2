@@ -1,0 +1,113 @@
+19027 ticker-jours à traiter (5 déjà faits)
+200/19027 | news envoyées 679 -> retenues 321 | tokens in 336,350 out 58,864 | ~0.06 $ (tarif API) | erreurs 0
+400/19027 | news envoyées 3,272 -> retenues 1,347 | tokens in 1,109,885 out 230,290 | ~0.23 $ (tarif API) | erreurs 0
+600/19027 | news envoyées 5,863 -> retenues 2,284 | tokens in 1,915,716 out 386,727 | ~0.38 $ (tarif API) | erreurs 0
+800/19027 | news envoyées 8,480 -> retenues 3,300 | tokens in 2,693,738 out 555,645 | ~0.55 $ (tarif API) | erreurs 0
+1000/19027 | news envoyées 10,829 -> retenues 4,182 | tokens in 3,412,066 out 702,941 | ~0.69 $ (tarif API) | erreurs 0
+1200/19027 | news envoyées 13,535 -> retenues 5,145 | tokens in 4,229,340 out 864,300 | ~0.86 $ (tarif API) | erreurs 0
+1400/19027 | news envoyées 15,492 -> retenues 6,034 | tokens in 4,919,774 out 1,013,264 | ~1.00 $ (tarif API) | erreurs 0
+1600/19027 | news envoyées 17,323 -> retenues 6,815 | tokens in 5,575,138 out 1,144,250 | ~1.13 $ (tarif API) | erreurs 0
+1800/19027 | news envoyées 21,951 -> retenues 8,277 | tokens in 7,152,561 out 1,390,752 | ~1.41 $ (tarif API) | erreurs 0
+2000/19027 | news envoyées 26,198 -> retenues 9,603 | tokens in 8,671,432 out 1,612,934 | ~1.67 $ (tarif API) | erreurs 0
+erreur ('AAPL', '2026-11-06') JSONDecodeError Extra data: line 3 column 1 (char 457)
+2200/19027 | news envoyées 29,955 -> retenues 10,912 | tokens in 10,028,507 out 1,835,932 | ~1.92 $ (tarif API) | erreurs 1
+2400/19027 | news envoyées 31,281 -> retenues 11,459 | tokens in 10,521,857 out 1,930,472 | ~2.02 $ (tarif API) | erreurs 1
+2600/19027 | news envoyées 33,948 -> retenues 12,524 | tokens in 11,334,672 out 2,105,552 | ~2.19 $ (tarif API) | erreurs 1
+erreur ('AMZN', '2022-03-27') JSONDecodeError Extra data: line 3 column 1 (char 322)
+2800/19027 | news envoyées 36,759 -> retenues 13,609 | tokens in 12,174,547 out 2,280,315 | ~2.36 $ (tarif API) | erreurs 2
+erreur ('AMZN', '2022-12-05') JSONDecodeError Expecting ':' delimiter: line 1 column 697 (char 696)
+3000/19027 | news envoyées 39,504 -> retenues 14,723 | tokens in 12,961,706 out 2,456,633 | ~2.52 $ (tarif API) | erreurs 3
+3200/19027 | news envoyées 41,918 -> retenues 15,629 | tokens in 13,681,256 out 2,601,629 | ~2.67 $ (tarif API) | erreurs 3
+3400/19027 | news envoyées 44,606 -> retenues 16,584 | tokens in 14,493,072 out 2,755,146 | ~2.83 $ (tarif API) | erreurs 3
+3600/19027 | news envoyées 46,215 -> retenues 17,292 | tokens in 15,100,809 out 2,871,961 | ~2.95 $ (tarif API) | erreurs 3
+3800/19027 | news envoyées 47,915 -> retenues 17,991 | tokens in 15,728,056 out 2,988,381 | ~3.07 $ (tarif API) | erreurs 3
+erreur ('AMZN', '2025-09-15') JSONDecodeError Expecting ',' delimiter: line 1 column 787 (char 786)
+erreur ('AMZN', '2025-11-06') JSONDecodeError Extra data: line 3 column 1 (char 159)
+4000/19027 | news envoyées 52,707 -> retenues 19,369 | tokens in 17,366,152 out 3,214,068 | ~3.34 $ (tarif API) | erreurs 5
+4200/19027 | news envoyées 58,436 -> retenues 20,859 | tokens in 19,393,374 out 3,462,925 | ~3.67 $ (tarif API) | erreurs 5
+4400/19027 | news envoyées 62,589 -> retenues 22,173 | tokens in 20,909,427 out 3,687,968 | ~3.93 $ (tarif API) | erreurs 5
+4600/19027 | news envoyées 62,906 -> retenues 22,380 | tokens in 21,153,829 out 3,728,679 | ~3.98 $ (tarif API) | erreurs 5
+4800/19027 | news envoyées 63,416 -> retenues 22,582 | tokens in 21,455,900 out 3,767,569 | ~4.03 $ (tarif API) | erreurs 5
+5000/19027 | news envoyées 63,930 -> retenues 22,833 | tokens in 21,741,378 out 3,814,504 | ~4.08 $ (tarif API) | erreurs 5
+5200/19027 | news envoyées 64,513 -> retenues 23,114 | tokens in 22,049,726 out 3,865,303 | ~4.14 $ (tarif API) | erreurs 5
+5400/19027 | news envoyées 65,277 -> retenues 23,533 | tokens in 22,410,770 out 3,935,899 | ~4.21 $ (tarif API) | erreurs 5
+erreur ('AVGO', '2025-09-14') JSONDecodeError Extra data: line 3 column 1 (char 332)
+5600/19027 | news envoyées 66,805 -> retenues 24,235 | tokens in 23,035,677 out 4,055,777 | ~4.33 $ (tarif API) | erreurs 6
+5800/19027 | news envoyées 69,181 -> retenues 25,138 | tokens in 23,955,651 out 4,212,486 | ~4.50 $ (tarif API) | erreurs 6
+6000/19027 | news envoyées 71,689 -> retenues 26,062 | tokens in 24,941,730 out 4,375,804 | ~4.68 $ (tarif API) | erreurs 6
+6200/19027 | news envoyées 72,236 -> retenues 26,388 | tokens in 25,285,089 out 4,437,161 | ~4.75 $ (tarif API) | erreurs 6
+6400/19027 | news envoyées 72,679 -> retenues 26,637 | tokens in 25,552,724 out 4,484,785 | ~4.80 $ (tarif API) | erreurs 6
+6600/19027 | news envoyées 73,284 -> retenues 26,904 | tokens in 25,880,377 out 4,533,843 | ~4.85 $ (tarif API) | erreurs 6
+6800/19027 | news envoyées 73,795 -> retenues 27,155 | tokens in 26,172,993 out 4,580,210 | ~4.91 $ (tarif API) | erreurs 6
+7000/19027 | news envoyées 74,346 -> retenues 27,439 | tokens in 26,477,862 out 4,632,212 | ~4.96 $ (tarif API) | erreurs 6
+7200/19027 | news envoyées 74,868 -> retenues 27,725 | tokens in 26,790,498 out 4,684,783 | ~5.02 $ (tarif API) | erreurs 6
+erreur ('CSCO', '2025-12-10') JSONDecodeError Extra data: line 3 column 1 (char 417)
+7400/19027 | news envoyées 75,927 -> retenues 28,175 | tokens in 27,287,198 out 4,764,788 | ~5.11 $ (tarif API) | erreurs 7
+7600/19027 | news envoyées 77,088 -> retenues 28,709 | tokens in 27,817,438 out 4,863,756 | ~5.21 $ (tarif API) | erreurs 7
+7800/19027 | news envoyées 78,205 -> retenues 29,230 | tokens in 28,294,905 out 4,955,670 | ~5.31 $ (tarif API) | erreurs 7
+8000/19027 | news envoyées 80,117 -> retenues 30,131 | tokens in 28,959,870 out 5,108,176 | ~5.45 $ (tarif API) | erreurs 7
+8200/19027 | news envoyées 82,126 -> retenues 31,011 | tokens in 29,641,829 out 5,254,968 | ~5.59 $ (tarif API) | erreurs 7
+8400/19027 | news envoyées 84,181 -> retenues 31,936 | tokens in 30,305,512 out 5,406,070 | ~5.73 $ (tarif API) | erreurs 7
+8600/19027 | news envoyées 86,429 -> retenues 32,976 | tokens in 31,035,223 out 5,574,968 | ~5.89 $ (tarif API) | erreurs 7
+8800/19027 | news envoyées 88,475 -> retenues 33,886 | tokens in 31,728,069 out 5,725,773 | ~6.04 $ (tarif API) | erreurs 7
+9000/19027 | news envoyées 90,102 -> retenues 34,725 | tokens in 32,344,615 out 5,866,249 | ~6.17 $ (tarif API) | erreurs 7
+9200/19027 | news envoyées 92,131 -> retenues 35,645 | tokens in 33,087,525 out 6,018,322 | ~6.32 $ (tarif API) | erreurs 7
+9400/19027 | news envoyées 97,704 -> retenues 37,364 | tokens in 35,004,363 out 6,299,535 | ~6.65 $ (tarif API) | erreurs 7
+9600/19027 | news envoyées 103,727 -> retenues 39,181 | tokens in 37,123,908 out 6,600,174 | ~7.01 $ (tarif API) | erreurs 7
+9800/19027 | news envoyées 107,197 -> retenues 40,476 | tokens in 38,363,990 out 6,819,801 | ~7.25 $ (tarif API) | erreurs 7
+10000/19027 | news envoyées 109,087 -> retenues 41,374 | tokens in 38,966,763 out 6,966,505 | ~7.38 $ (tarif API) | erreurs 7
+10200/19027 | news envoyées 109,794 -> retenues 41,705 | tokens in 39,317,940 out 7,024,227 | ~7.44 $ (tarif API) | erreurs 7
+10400/19027 | news envoyées 110,967 -> retenues 42,228 | tokens in 39,791,648 out 7,114,005 | ~7.54 $ (tarif API) | erreurs 7
+10600/19027 | news envoyées 112,136 -> retenues 42,822 | tokens in 40,257,685 out 7,215,011 | ~7.63 $ (tarif API) | erreurs 7
+10800/19027 | news envoyées 115,124 -> retenues 43,930 | tokens in 41,320,681 out 7,401,322 | ~7.83 $ (tarif API) | erreurs 7
+erreur ('META', '2025-10-11') JSONDecodeError Extra data: line 3 column 1 (char 501)
+11000/19027 | news envoyées 119,848 -> retenues 45,283 | tokens in 42,985,138 out 7,630,436 | ~8.11 $ (tarif API) | erreurs 8
+11200/19027 | news envoyées 124,683 -> retenues 46,774 | tokens in 44,691,755 out 7,888,038 | ~8.41 $ (tarif API) | erreurs 8
+11400/19027 | news envoyées 126,001 -> retenues 47,267 | tokens in 45,233,599 out 7,976,158 | ~8.51 $ (tarif API) | erreurs 8
+11600/19027 | news envoyées 127,510 -> retenues 47,875 | tokens in 45,767,682 out 8,081,233 | ~8.62 $ (tarif API) | erreurs 8
+erreur ('MSFT', '2022-01-06') JSONDecodeError Extra data: line 3 column 1 (char 411)
+erreur ('MSFT', '2022-03-09') JSONDecodeError Extra data: line 3 column 1 (char 111)
+11800/19027 | news envoyées 129,118 -> retenues 48,526 | tokens in 46,348,938 out 8,192,223 | ~8.73 $ (tarif API) | erreurs 10
+12000/19027 | news envoyées 131,180 -> retenues 49,322 | tokens in 47,002,842 out 8,327,505 | ~8.86 $ (tarif API) | erreurs 10
+12200/19027 | news envoyées 133,678 -> retenues 50,228 | tokens in 47,790,377 out 8,479,600 | ~9.02 $ (tarif API) | erreurs 10
+12400/19027 | news envoyées 135,909 -> retenues 51,080 | tokens in 48,526,131 out 8,620,348 | ~9.16 $ (tarif API) | erreurs 10
+12600/19027 | news envoyées 137,524 -> retenues 51,798 | tokens in 49,133,228 out 8,741,961 | ~9.28 $ (tarif API) | erreurs 10
+12800/19027 | news envoyées 139,342 -> retenues 52,569 | tokens in 49,839,183 out 8,874,384 | ~9.42 $ (tarif API) | erreurs 10
+13000/19027 | news envoyées 144,443 -> retenues 53,873 | tokens in 51,651,907 out 9,093,922 | ~9.71 $ (tarif API) | erreurs 10
+13200/19027 | news envoyées 150,231 -> retenues 55,441 | tokens in 53,721,185 out 9,363,462 | ~10.05 $ (tarif API) | erreurs 10
+13400/19027 | news envoyées 153,274 -> retenues 56,220 | tokens in 54,891,997 out 9,500,176 | ~10.24 $ (tarif API) | erreurs 10
+13600/19027 | news envoyées 154,244 -> retenues 56,659 | tokens in 55,265,630 out 9,576,741 | ~10.31 $ (tarif API) | erreurs 10
+13800/19027 | news envoyées 155,676 -> retenues 57,296 | tokens in 55,749,311 out 9,681,192 | ~10.42 $ (tarif API) | erreurs 10
+14000/19027 | news envoyées 157,106 -> retenues 57,967 | tokens in 56,214,545 out 9,790,347 | ~10.52 $ (tarif API) | erreurs 10
+14200/19027 | news envoyées 158,188 -> retenues 58,466 | tokens in 56,614,547 out 9,874,459 | ~10.60 $ (tarif API) | erreurs 10
+14400/19027 | news envoyées 159,253 -> retenues 58,953 | tokens in 57,026,382 out 9,957,759 | ~10.68 $ (tarif API) | erreurs 10
+14600/19027 | news envoyées 159,849 -> retenues 59,288 | tokens in 57,345,944 out 10,016,812 | ~10.74 $ (tarif API) | erreurs 10
+14800/19027 | news envoyées 160,755 -> retenues 59,754 | tokens in 57,738,834 out 10,096,191 | ~10.82 $ (tarif API) | erreurs 10
+erreur ('NFLX', '2025-12-06') JSONDecodeError Expecting value: line 1 column 1118 (char 1117)
+15000/19027 | news envoyées 162,438 -> retenues 60,447 | tokens in 58,400,615 out 10,215,340 | ~10.95 $ (tarif API) | erreurs 11
+15200/19027 | news envoyées 164,196 -> retenues 61,224 | tokens in 59,097,007 out 10,353,289 | ~11.09 $ (tarif API) | erreurs 11
+15400/19027 | news envoyées 164,847 -> retenues 61,637 | tokens in 59,458,744 out 10,430,000 | ~11.16 $ (tarif API) | erreurs 11
+15600/19027 | news envoyées 165,386 -> retenues 61,941 | tokens in 59,755,782 out 10,486,337 | ~11.22 $ (tarif API) | erreurs 11
+15800/19027 | news envoyées 166,738 -> retenues 62,549 | tokens in 60,242,620 out 10,590,211 | ~11.32 $ (tarif API) | erreurs 11
+16000/19027 | news envoyées 168,065 -> retenues 63,159 | tokens in 60,717,475 out 10,695,153 | ~11.42 $ (tarif API) | erreurs 11
+16200/19027 | news envoyées 169,204 -> retenues 63,728 | tokens in 61,126,586 out 10,790,734 | ~11.51 $ (tarif API) | erreurs 11
+16400/19027 | news envoyées 171,638 -> retenues 64,619 | tokens in 61,836,705 out 10,934,493 | ~11.65 $ (tarif API) | erreurs 11
+erreur ('NVDA', '2024-04-18') JSONDecodeError Expecting ':' delimiter: line 1 column 693 (char 692)
+16600/19027 | news envoyées 174,749 -> retenues 65,682 | tokens in 62,754,787 out 11,104,848 | ~11.83 $ (tarif API) | erreurs 12
+16800/19027 | news envoyées 178,107 -> retenues 66,809 | tokens in 63,755,117 out 11,283,705 | ~12.02 $ (tarif API) | erreurs 12
+17000/19027 | news envoyées 182,046 -> retenues 68,047 | tokens in 64,944,119 out 11,489,722 | ~12.24 $ (tarif API) | erreurs 12
+erreur ('NVDA', '2025-11-22') JSONDecodeError Extra data: line 3 column 1 (char 338)
+17200/19027 | news envoyées 189,038 -> retenues 69,766 | tokens in 67,243,343 out 11,778,262 | ~12.61 $ (tarif API) | erreurs 13
+17400/19027 | news envoyées 196,965 -> retenues 71,316 | tokens in 69,957,153 out 12,040,803 | ~13.02 $ (tarif API) | erreurs 13
+17600/19027 | news envoyées 201,441 -> retenues 72,418 | tokens in 71,544,463 out 12,232,753 | ~13.27 $ (tarif API) | erreurs 13
+17800/19027 | news envoyées 201,903 -> retenues 72,654 | tokens in 71,832,326 out 12,278,652 | ~13.32 $ (tarif API) | erreurs 13
+18000/19027 | news envoyées 202,432 -> retenues 72,901 | tokens in 72,117,926 out 12,324,769 | ~13.37 $ (tarif API) | erreurs 13
+18200/19027 | news envoyées 202,938 -> retenues 73,143 | tokens in 72,405,062 out 12,369,802 | ~13.43 $ (tarif API) | erreurs 13
+18400/19027 | news envoyées 203,391 -> retenues 73,381 | tokens in 72,687,547 out 12,415,326 | ~13.48 $ (tarif API) | erreurs 13
+erreur ('PEP', '2025-02-18') JSONDecodeError Extra data: line 3 column 1 (char 137)
+18600/19027 | news envoyées 204,038 -> retenues 73,712 | tokens in 73,029,927 out 12,477,193 | ~13.54 $ (tarif API) | erreurs 14
+18800/19027 | news envoyées 204,894 -> retenues 74,098 | tokens in 73,455,080 out 12,549,903 | ~13.62 $ (tarif API) | erreurs 14
+erreur ('PEP', '2026-06-22') JSONDecodeError Expecting value: line 1 column 1 (char 0)
+19000/19027 | news envoyées 205,681 -> retenues 74,516 | tokens in 73,859,948 out 12,629,005 | ~13.70 $ (tarif API) | erreurs 15
+erreur ('NVDA', '2025-10-30') PermissionDeniedError Error code: 403 - {'message': 'Signature expired: 20261203T154805Z is now earlier than 20261203T155219Z (20261203T155719Z - 5 min.)'}
+19027/19027 | news envoyées 205,769 -> retenues 74,565 | tokens in 73,908,174 out 12,638,188 | ~13.71 $ (tarif API) | erreurs 16
