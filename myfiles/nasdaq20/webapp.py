@@ -168,9 +168,59 @@ def resample_daily(s, unit):
     return s.resample(UNITS[unit]).last() if UNITS.get(unit) else s
 
 
-METRIC_COLORS = ["#b8860b", "#2e8b57", "#6a5acd", "#a0522d", "#c71585", "#008b8b", "#808000", "#696969",
+METRIC_COLORS = ["#6a1b9a", "#2e8b57", "#6a5acd", "#a0522d", "#c71585", "#008b8b", "#808000", "#696969",
                  "#cd5c5c", "#4b0082", "#d2691e"]   # distinctes de PALETTE (réservée aux cours)
-DEFAULT_VISIBLE = {"FCF / capi"}          # métriques visibles au premier affichage (les autres : clic sur la légende)
+DEFAULT_VISIBLE = {"FCF / capi", "Résultat net / capi"}
+# ratios avec une échelle graduée visible, à gauche ; les séries macro gardent une échelle invisible (valeur au
+# survol) ; l'axe des cours (base 100) est gradué à droite en progression depuis le début de la période
+AXIS_STEP = 0.058                     # largeur (fraction du graphique) réservée à chaque échelle affichée à gauche
+# unité des échelles de gauche (les autres séries macro sont sans unité : NFCI, règle de Sahm)
+METRIC_UNIT = {"FCF / capi": " %", "Résultat net / capi": " %", "Pente 10 ans − 2 ans": " pt", "Pente 2 ans − 3 mois": " pt",
+               "Taux 10 ans nominal": " %", "Taux 10 ans réel": " %", "Spread crédit BAA − 10 ans": " pt",
+               "Inflation IPC 1 an": " %", "Inflation sous-jacente 1 an": " %"}
+PERF_TICKS = [-90, -75, -50, -40, -30, -20, -10, -5, 0, 5, 10, 20, 30, 40, 50, 75, 100, 150, 200, 300, 400, 500,
+              750, 1000, 1500, 2000, 3000, 5000, 10000]
+
+
+def fr_pct(v, fmt="+.1f"):
+    return format(v, fmt).replace(".", ",") + " %"
+
+
+def perf_axis(p, log):
+    """Graduations de l'axe des cours (base 100) exprimées en progression depuis le début de la période : valeurs
+    rondes de PERF_TICKS, 0 % d'abord, puis les plus proches de 0, en gardant un écart minimal (≈ 8 graduations)."""
+    lo, hi = float(p.min().min()), float(p.max().max())
+    pos = (lambda v: np.log10(100 + v)) if log else (lambda v: 100 + v)
+    gap = (pos(hi - 100) - pos(lo - 100)) / 8
+    vals = []
+    for v in sorted((t for t in PERF_TICKS if lo - 100 <= t <= hi - 100), key=abs):
+        if all(abs(pos(v) - pos(w)) >= gap for w in vals):
+            vals.append(v)
+    vals = sorted(vals) or [0]
+    return [100 + v for v in vals], ["0 %" if v == 0 else fr_pct(v, "+.0f") for v in vals]
+
+
+def perf_labels(fig, p, series, log):
+    """Étiquette à droite du bout de chaque courbe : performance sur la période et rendement annualisé."""
+    rng = np.log10(float(p.max().max()) / float(p.min().min())) or 1.0
+    ends = []
+    for col, name, color in series:
+        y = p[col].dropna()
+        if len(y) < 2:
+            continue
+        total = y.iloc[-1] / y.iloc[0] - 1
+        days = (y.index[-1] - y.index[0]).total_seconds() / 86400
+        cagr = (1 + total) ** (365.25 / days) - 1 if days > 0 and total > -1 else np.nan
+        ends.append([y.iloc[-1], name, color, total, cagr, days])
+    ends.sort(key=lambda e: e[0])
+    for k, (last, name, color, total, cagr, days) in enumerate(ends):
+        shift = 0
+        if len(ends) == 2 and abs(np.log10(ends[1][0] / ends[0][0])) < 0.08 * rng:   # étiquettes trop proches
+            shift = -16 if k == 0 else 16
+        an = "" if cagr != cagr else f"{fr_pct(cagr * 100)}/an" + (" annualisé" if days < 360 else "")
+        fig.add_annotation(xref="paper", x=1, xanchor="left", xshift=50, yref="y", yshift=shift, showarrow=False,
+                           y=np.log10(last) if log else last, align="left", font=dict(size=12, color=color),
+                           text=f"<b>{name} {fr_pct(total * 100)}</b><br><span style='font-size:11px'>{an}</span>")
 
 
 def build_figure(st):
@@ -178,39 +228,56 @@ def build_figure(st):
     échelle verticale invisible (valeur au survol), pastilles de news sur une bande en bas. La légende rend
     chaque métrique visible / invisible ; uirevision conserve ce choix d'un rafraîchissement à l'autre."""
     sel, unit, start, end = st["tickers"], st["unit"], st["start"], st["end"]
-    idx = st["index"] if not (unit == "Heure" and st["index"] == "IXIC") else "QQQ"
+    idx = st["index"] if not (unit == "Heure" and st["index"] == "IXIC") else "QQQ"     # "none" = pas d'indice
     fig = go.Figure()
-    layout = dict(yaxis=dict(domain=[0.1, 1], gridcolor=GRID, zeroline=False, title=dict(text="cours, base 100", font=dict(size=11))))
-    p = prices(sel + [idx], start, end, unit)
+    # cours en base 100 ; l'échelle de droite les affiche en progression depuis le début de la période (0 %)
+    layout = dict(yaxis=dict(domain=[0.1, 1], side="right", showgrid=True, gridcolor=GRID, zeroline=False))
+    shown = st.get("vis", {})            # visibilité choisie dans la légende (nom de trace -> bool)
+
+    def is_vis(name, default=True):
+        return shown.get(name, default)
+    p = prices(sel + ([idx] if idx in INDEX else []), start, end, unit)
+    series = []
     for k, t in enumerate(sel):
         if t in p:
             fig.add_trace(go.Scatter(x=p.index, y=p[t], name=t, uid=t, mode="lines", line=dict(width=1.8, color=PALETTE[k % 8]),
-                                     legendgroup="cours", legendgrouptitle_text="Cours",
-                                     hovertemplate=f"{t} %{{y:.1f}}<extra></extra>"))
+                                     visible=True if is_vis(t) else "legendonly",
+                                     legendgroup="cours", legendgrouptitle_text="Cours", customdata=p[t] - 100,
+                                     hovertemplate=f"{t} %{{customdata:+.1f}} %<extra></extra>"))
+            series.append((t, t, PALETTE[k % 8]))
     if idx in p:
         fig.add_trace(go.Scatter(x=p.index, y=p[idx], name=INDEX[idx], uid="index", mode="lines", legendgroup="cours",
-                                 line=dict(width=2.4, color=INK, dash="dot"), hovertemplate=f"{INDEX[idx]} %{{y:.1f}}<extra></extra>"))
-    if st["log"] and len(p):
-        span = float(p.max().max() / p.min().min())
-        layout["yaxis"].update(type="log", tickformat=".0f", dtick="D2" if span > 4 else None)
+                                 visible=True if is_vis(INDEX[idx]) else "legendonly",
+                                 line=dict(width=2.4, color=INK, dash="dot"), customdata=p[idx] - 100,
+                                 hovertemplate=f"{INDEX[idx]} %{{customdata:+.1f}} %<extra></extra>"))
+        series.append((idx, "QQQ" if idx == "QQQ" else "Composite", INK))
+    if len(p):
+        tv, tt = perf_axis(p, st["log"])
+        layout["yaxis"].update(tickvals=tv, ticktext=tt, type="log" if st["log"] else "linear")
+        fig.add_shape(type="line", xref="x domain", x0=0, x1=1, yref="y", y0=100, y1=100,
+                      line=dict(color="#888", width=1.2, dash="dash"))
+        perf_labels(fig, p, series, st["log"])
 
     # métriques superposées : une échelle propre (invisible) par métrique, partagée entre les titres sélectionnés
     metrics = []
-    for col, name in (("fcf_yield", "FCF / capi"), ("sales_yield", "CA / capi")):
+    for col, name in (("fcf_yield", "FCF / capi"), ("earnings_yield", "Résultat net / capi")):
         for t in sel:
             v = VAL[VAL.ticker == t].set_index("date")[col].loc[start:end] * 100
             metrics.append((name, f"{name} {t}" if len(sel) > 1 else name, resample_daily(v, unit), "%", "valorisation", None))
     for m in MACRO_NAMES:
         s = MACRO[MACRO.series == m].set_index("date")["value"].loc[pd.Timestamp(start) - pd.Timedelta(days=40):end]
         metrics.append((m, m, resample_daily(s, unit) if unit == "Heure" else s, "", "macro US", MACRO_THR.get(m)))
-    axes = {}
+    # chaque métrique a sa propre échelle ; celles des métriques affichées sont graduées à gauche, côte à côte
+    axes, vis_axes = {}, []
     for key, label, s, u, group, thr in metrics:
         if key not in axes:
             axes[key] = f"y{len(axes) + 3}"
-            layout[f"yaxis{len(axes) + 2}"] = dict(overlaying="y", side="right", visible=False, autorange=True)
         ya = axes[key]
         color = METRIC_COLORS[list(axes).index(key) % len(METRIC_COLORS)]
-        vis = True if key in DEFAULT_VISIBLE else "legendonly"
+        on = is_vis(label, key in DEFAULT_VISIBLE)
+        if on and key not in vis_axes:
+            vis_axes.append(key)
+        vis = True if on else "legendonly"
         dash = None if label == key or label.endswith(sel[0]) else "dot"
         fig.add_trace(go.Scatter(x=s.index, y=s, name=label, uid=label, yaxis=ya, mode="lines", visible=vis,
                                  line=dict(width=1.3, color=color, shape="hv", dash=dash), legendgroup=label,
@@ -219,6 +286,16 @@ def build_figure(st):
             fig.add_trace(go.Scatter(x=[s.index[0], pd.Timestamp(end) + pd.Timedelta(days=1)], y=[thr, thr], yaxis=ya,
                                      mode="lines", visible=vis, legendgroup=label, showlegend=False, uid=f"{label} seuil",
                                      line=dict(width=1, color=color, dash="dash"), hoverinfo="skip"))
+    x0 = AXIS_STEP * len(vis_axes)
+    layout["xaxis"] = dict(domain=[x0, 1])
+    for key, ya in axes.items():
+        ax = dict(overlaying="y", side="left", visible=False, autorange=True)
+        if key in vis_axes:
+            color = METRIC_COLORS[list(axes).index(key) % len(METRIC_COLORS)]
+            ax.update(visible=True, anchor="free", position=x0 - AXIS_STEP * vis_axes.index(key),
+                      ticksuffix=METRIC_UNIT.get(key, ""), tickformat=".2~f", zeroline=False, showgrid=False,
+                      tickfont=dict(color=color, size=10), title=dict(text=key, font=dict(size=10, color=color), standoff=2))
+        layout["yaxis" + ya[1:]] = ax
 
     # bande des news (bas du graphique) + pression des news (barres, échelle propre)
     if st["show_news"] and sel:
@@ -265,7 +342,7 @@ def build_figure(st):
     zoom = f"zoom-{st['period']}-{unit}-{','.join(sel)}-{st['zoom_rev']}"
     fig.update_xaxes(uirevision=zoom)
     fig.update_yaxes(uirevision=zoom)
-    fig.update_layout(height=720, margin=dict(l=55, r=20, t=10, b=30), plot_bgcolor="white", paper_bgcolor="white",
+    fig.update_layout(height=720, margin=dict(l=40, r=200, t=10, b=30), plot_bgcolor="white", paper_bgcolor="white",
                       hovermode="x unified", uirevision="metrics", hoverlabel=dict(namelength=-1),
                       legend=dict(orientation="h", y=-0.06, x=0, yanchor="top", font=dict(size=11), groupclick="toggleitem"),
                       font=dict(family="Inter, system-ui, sans-serif", size=12, color=INK))
@@ -292,12 +369,13 @@ def index_page(tickers: str = "NVDA", period: str = "1Y", unit: str = None, inde
     """Paramètres d'URL facultatifs : /?tickers=NVDA,AAPL&period=1M (unité automatique, ou &unit=Jour pour forcer)"""
     period = period if period in PERIODS else "1Y"
     last = max(DAILY.index[-1], HOURLY.index[-1].normalize())
-    st = {"tickers": [t for t in tickers.split(",") if t in TICK] or ["NVDA"], "index": index if index in INDEX else "QQQ",
+    st = {"tickers": [t for t in tickers.split(",") if t in TICK][:1] or ["NVDA"],
+          "index": index if index in INDEX or index == "none" else "QQQ",
           "period": period, "unit": unit if unit in UNITS else AUTO_UNIT[period],
           "start": (last - PERIODS[period]).date(), "end": last.date(),
           "cats": list(CATS), "show_news": True, "only_haiku": False, "min_impact": 0, "news_first_only": True,
           "only_relevant": True, "hide_dups": True, "sort_impact": False, "color_by": "dir",
-          "log": True, "zoom_rev": 0}
+          "log": True, "zoom_rev": 0, "vis": {}, "names": []}
     ui.add_head_html("<style>body{background:#fafafa} .q-chip{font-size:11px}</style>")
 
     with ui.header().classes("bg-white text-black shadow-sm items-center"):
@@ -305,11 +383,11 @@ def index_page(tickers: str = "NVDA", period: str = "1Y", unit: str = None, inde
         ui.label("cours · valorisation · macro · news").classes("text-sm text-gray-500")
 
     with ui.left_drawer(value=True).classes("bg-white").props("width=320 bordered"):
-        ui.label("Titres").classes("font-semibold")
-        tsel = ui.select({t: f"{t} — {LEADERS.loc[t, 'name']}" for t in TICK}, multiple=True, value=st["tickers"]) \
-            .props("use-chips dense outlined").classes("w-full")
-        ui.label("Le 1er titre porte les news.").classes("text-xs text-gray-500")
-        isel = ui.select(INDEX, value=st["index"], label="Indice").props("dense outlined").classes("w-full")
+        ui.label("Titre").classes("font-semibold")
+        tsel = ui.select({t: f"{t} — {LEADERS.loc[t, 'name']}" for t in TICK}, value=st["tickers"][0]) \
+            .props("dense outlined").classes("w-full")
+        isel = ui.select({"none": "Aucun", **INDEX}, value=st["index"], label="Nasdaq en parallèle") \
+            .props("dense outlined").classes("w-full")
         ui.separator()
         ui.label("Période").classes("font-semibold")
         psel = ui.toggle(list(PERIODS), value=st["period"]).props("dense spread no-caps").classes("w-full")
@@ -374,7 +452,7 @@ def index_page(tickers: str = "NVDA", period: str = "1Y", unit: str = None, inde
             <q-td :props="props"><q-badge :style="{background: props.row.color}">{{ props.row.category }}</q-badge></q-td>''')
 
     def read_controls():
-        st.update(tickers=list(tsel.value or [])[:8], index=isel.value, unit=usel.value,
+        st.update(tickers=[tsel.value] if tsel.value else [], index=isel.value, unit=usel.value,
                   show_news=nsw.value, only_haiku=hsw.value, cats=list(csel.value or []),
                   min_impact=isl.value, only_relevant=rsw.value, hide_dups=dsw.value, sort_impact=osw.value,
                   color_by=csw.value, log=lsw.value)
@@ -411,9 +489,28 @@ def index_page(tickers: str = "NVDA", period: str = "1Y", unit: str = None, inde
         read_controls()
         if not st["tickers"]:
             return
-        plot.figure = json.loads(build_figure(st).to_json())   # Timestamp -> ISO (orjson de NiceGUI)
-        plot.update()
+        redraw()
         refresh_news(None)
+
+    def redraw():
+        fig = build_figure(st)
+        st["names"] = [t.name if t.showlegend is not False else None for t in fig.data]
+        plot.figure = json.loads(fig.to_json())   # Timestamp -> ISO (orjson de NiceGUI)
+        plot.update()
+
+    def on_restyle(e):
+        """Clic (ou double-clic) dans la légende : mémorise les courbes affichées et redessine pour que les échelles
+        de gauche suivent les métriques visibles. args = [{"visible": valeur ou liste}, [index des courbes]]."""
+        args = e.args if isinstance(e.args, list) else []
+        if len(args) < 2 or not isinstance(args[0], dict) or "visible" not in args[0]:
+            return
+        vis, idxs = args[0]["visible"], args[1]
+        idxs = idxs if isinstance(idxs, list) else [idxs]
+        vals = vis if isinstance(vis, list) else [vis] * len(idxs)
+        for i, v in zip(idxs, vals):
+            if isinstance(i, int) and i < len(st["names"]) and st["names"][i]:
+                st["vis"][st["names"][i]] = v is True
+        redraw()
 
     def on_period(e):
         unit = AUTO_UNIT[e.value]
@@ -433,6 +530,7 @@ def index_page(tickers: str = "NVDA", period: str = "1Y", unit: str = None, inde
             refresh_news(pts[0].get("x"))
 
     plot.on("plotly_click", on_click)
+    plot.on("plotly_restyle", on_restyle)
     for w in (tsel, isel, usel, nsw, hsw, csel, isl, rsw, dsw, osw, csw, lsw):
         w.on_value_change(refresh)
     psel.on_value_change(on_period)

@@ -2,7 +2,8 @@
 
   daily.parquet      cours quotidiens (adjusted_close EODHD) des 20 leaders + QQQ (Nasdaq-100) + IXIC (Composite)
   hourly.parquet     barres 1 h (clôture, ajustée des splits) des 20 + QQQ, depuis 2020-10 (début EODHD), index UTC
-  valuation.parquet  par titre et par jour : capitalisation, FCF TTM / capi, CA TTM / capi
+  valuation.parquet  par titre et par jour : capitalisation, FCF TTM / capi, résultat net TTM / capi (inverse du PER),
+                     CA TTM / capi
                      (TTM = somme des 4 derniers trimestres, rendus disponibles 45 jours après la clôture du trimestre
                      pour ne pas utiliser un chiffre pas encore publié ; ASML convertie EUR -> USD au taux FRED)
   macro.parquet      séries macro du tableau myfiles/yield_curve_vs_nasdaq.py (format long : series, date, value)
@@ -133,6 +134,7 @@ def valuation(px_daily):
             "ocf": pd.to_numeric(cf.get("totalCashFromOperatingActivities"), errors="coerce"),
             "capex": pd.to_numeric(cf.get("capitalExpenditures"), errors="coerce"),
             "rev": pd.to_numeric(inc.get("totalRevenue"), errors="coerce"),
+            "ni": pd.to_numeric(inc.get("netIncome"), errors="coerce"),          # résultat net (toutes charges déduites)
             "cur": inc.get("currency_symbol"),
         })
         q.index = pd.to_datetime(q.index)
@@ -140,9 +142,9 @@ def valuation(px_daily):
         q["fcf"] = q["fcf"].fillna(q["ocf"] - q["capex"].abs())
         if (q["cur"] == "EUR").any():
             fx = eurusd.reindex(q.index, method="ffill")
-            for c in ("fcf", "rev"):
+            for c in ("fcf", "rev", "ni"):
                 q[c] = np.where(q["cur"] == "EUR", q[c] * fx, q[c])
-        ttm = q[["fcf", "rev"]].rolling(4, min_periods=4).sum()
+        ttm = q[["fcf", "rev", "ni"]].rolling(4, min_periods=4).sum()
         ttm.index = ttm.index + PUB_LAG
         sh = pd.Series({pd.Timestamp(v["dateFormatted"]): float(v["shares"])
                         for v in d["outstandingShares"]["quarterly"].values()}).sort_index()
@@ -154,6 +156,7 @@ def valuation(px_daily):
         tt = ttm.reindex(idx.union(ttm.index)).ffill().reindex(idx)
         rows.append(pd.DataFrame({"ticker": t, "date": idx, "market_cap": cap.values,
                                   "fcf_yield": (tt["fcf"] / cap).values, "sales_yield": (tt["rev"] / cap).values,
+                                  "earnings_yield": (tt["ni"] / cap).values, "ni_ttm": tt["ni"].values,
                                   "fcf_ttm": tt["fcf"].values, "rev_ttm": tt["rev"].values}))
     return pd.concat(rows, ignore_index=True)
 
@@ -216,7 +219,7 @@ if __name__ == "__main__":
     print("hourly", hh.shape, hh.index[[0, -1]].tolist())
     v = valuation(dd)
     v.to_parquet(D / "valuation.parquet")
-    print(v.groupby("ticker")[["fcf_yield", "sales_yield"]].last().round(3).to_string())
+    print(v.groupby("ticker")[["fcf_yield", "earnings_yield", "sales_yield"]].last().round(3).to_string())
     m = macro()
     m.to_parquet(D / "macro.parquet")
     print("macro", m.groupby("series").date.max().to_dict())
